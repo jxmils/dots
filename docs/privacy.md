@@ -6,17 +6,17 @@ Dotlings is provided by Jason Miller. This policy explains the information used 
 
 ## Information you choose to provide
 
-You choose a first name or nickname, names for your companions, a preferred companion, and one of the available moods. You do not create a separate Dotlings account, enter an email address or phone number, upload contacts, or give the app access to your location, camera or microphone.
+You choose a first name or nickname, names for your companions, a preferred companion, and one of the available moods. You can also leave a short message for your circle. Friends can read it in Dotlings and on their Home Screen and Lock Screen widgets. You do not create a separate Dotlings account, enter an email address or phone number, upload contacts, or give the app access to your location, camera or microphone.
 
-Your device stores your companion collection, names, current mood, check-in dates, streak progress, earned eggs, used streak restores, friend list and widget preferences. A generated identifier distinguishes your shared companion from other companions. Widgets use a shared on-device copy of the information needed to display your selected friend's latest received mood.
+Your device stores your companion collection, names, current mood and message, check-in dates, streak progress, earned eggs, used streak restores, friend list and widget preferences. A generated identifier distinguishes your shared companion from other companions. Widgets use a shared on-device copy of the information needed to display your selected friend's latest received mood.
 
 ## When you invite a friend
 
 New friend invitations use Apple’s CloudKit. Both people sign in to iCloud on their iPhones. Dotlings uses its own storage allowance for these connections. Each iPhone keeps the keys for its connections in its Keychain.
 
-Each link is for one friend. Send it privately. It gives access to an encrypted snapshot of your chosen name, pet, mood and update time. The first friend who accepts shares these details back with you. Later updates are encrypted separately for that pair of devices. Apple stores the encrypted records and the account and timing information needed to run the service. Unused invitations expire after seven days.
+Each link is for one friend. Send it privately. It gives access to an encrypted snapshot of your chosen name, pet, mood and update time. The first friend who accepts shares these details back with you. Messages are shared after acceptance. Later updates are encrypted separately for that pair of devices. Apple stores the encrypted records and the account and timing information needed to run the service. Unused invitations expire after seven days.
 
-Earlier iCloud invitations still use Apple’s CloudKit. For those connections, your shared companion and latest mood use your private iCloud database. [Apple’s privacy policy](https://www.apple.com/legal/privacy/).
+Earlier iCloud invitations still use Apple’s CloudKit. For those connections, your shared companion, mood and optional message use your private iCloud database. [Apple’s privacy policy](https://www.apple.com/legal/privacy/).
 
 ## How information is used
 

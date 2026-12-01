@@ -45,7 +45,7 @@ struct MoodEntry: TimelineEntry {
 
 struct MoodProvider: AppIntentTimelineProvider {
     func placeholder(in context: Context) -> MoodEntry {
-        MoodEntry(date: Date(), friend: Companion(id: "preview", ownerName: "Sam", petName: "Pip", mood: .happy, updatedAt: Date(), kind: .pillow))
+        MoodEntry(date: Date(), friend: Companion(id: "preview", ownerName: "Sam", petName: "Pip", mood: .happy, updatedAt: Date(), kind: .pillow, message: "Tea after work?"))
     }
     func snapshot(for configuration: FriendMoodIntent, in context: Context) async -> MoodEntry {
         if context.isPreview { return placeholder(in: context) }
@@ -100,25 +100,19 @@ struct MoodWidgetView: View {
             case .accessoryInline:
                 FriendWidgetView(friend: entry.friend, inline: true)
             case .systemSmall:
-                VStack(alignment: .leading, spacing: 5) {
-                    HStack {
-                        Text(entry.friend?.ownerName ?? "Your little circle").font(DotsStyle.round(15, weight: .bold)).lineLimit(1)
-                        Spacer(); Image(systemName: "heart.fill").font(.system(size: 10)).foregroundStyle(DotsStyle.plum)
-                    }
-                    if let friend = entry.friend {
-                        CompanionView(mood: friend.mood, kind: friend.kind).frame(maxWidth: .infinity, maxHeight: .infinity)
-                        HStack { Text(friend.mood.title); Spacer(); Text(friend.updatedAt, style: .relative) }.font(.system(size: 10)).lineLimit(1)
-                    } else {
-                        Spacer(); Text("A small hello goes a long way.").font(DotsStyle.round(14)); Spacer()
-                        Text("Add a friend in Dotlings").font(.caption2)
-                    }
-                }.foregroundStyle(DotsStyle.ink)
+                HomeFriendWidgetView(friend: entry.friend)
             default:
                 FriendWidgetView(friend: entry.friend)
             }
         }
         .containerBackground(for: .widget) { DotsStyle.paper }
-        .widgetURL(URL(string: "dots://friends"))
+        .privacySensitive(entry.friend?.message != nil)
+        .widgetURL({
+            var url = URLComponents()
+            url.scheme = "dots"; url.host = "friends"
+            if let id = entry.friend?.id { url.queryItems = [URLQueryItem(name: "id", value: id)] }
+            return url.url
+        }())
     }
 }
 
@@ -128,7 +122,7 @@ struct DotsWidget: Widget {
     var body: some WidgetConfiguration {
         AppIntentConfiguration(kind: kind, intent: FriendMoodIntent.self, provider: MoodProvider()) { MoodWidgetView(entry: $0) }
             .configurationDisplayName("A little closer")
-            .description("A small glimpse of how a friend is feeling.")
+            .description("See a friend’s mood and their latest message.")
             .supportedFamilies([.accessoryCircular, .accessoryRectangular, .accessoryInline, .systemSmall])
     }
 }

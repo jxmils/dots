@@ -103,6 +103,8 @@ Check invitations from Messages and the manual paste flow on two signed-in iPhon
 
 ### Friend mood alerts
 
+Circle messages travel inside the existing encrypted friend card after a connection is accepted. For older iCloud shares, deploy the optional String field `Companion.message` from `Friends/Dotlings.ckdb` before distributing the message feature. Clearing the message removes it on the next successful refresh.
+
 The app offers **Friend mood notifications** under **Your profile → Your circle**. For the public friend-link flow, deploy the queryable String field `DotlingFriendSlot.moodTopic` from `Friends/Dotlings.ckdb` before distributing this build. The topic is derived from the friend's opaque slot ID. It contains no name or mood. New clients set it when they publish an encrypted update. Older private iCloud shares use the existing shared-database subscription.
 
 To test, connect two iPhones on separate iCloud accounts, enable notifications on the receiving phone and allow the iOS prompt. On the sending phone choose Sick, Studious, then Working Out, allowing each change to sync. Check with the receiver in the foreground and background. Each alert should open My circle. Repeating a mood, renaming the pet or cycling the local test friend should stay quiet. Turning alerts off should also keep the phone quiet. iOS can delay or combine background updates.

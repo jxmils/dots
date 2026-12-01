@@ -10,6 +10,7 @@ DEFINE SCHEMA
         companionID     STRING,
         kind            STRING,
         mood            STRING,
+        message         STRING,
         ownerName       STRING,
         petName         STRING,
         updatedAt       TIMESTAMP,

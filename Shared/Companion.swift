@@ -94,6 +94,16 @@ struct Companion: Codable, Identifiable, Equatable {
     var zoneName: String?
     var zoneOwner: String?
     var recordName: String?
+    var message: String?
+
+    static let messageLimit = 40
+
+    static func cleanMessage(_ text: String?) -> String? {
+        guard let text else { return nil }
+        let singleLine = text.split(whereSeparator: \.isWhitespace).joined(separator: " ")
+        let result = String(singleLine.prefix(messageLimit)).trimmingCharacters(in: .whitespaces)
+        return result.isEmpty ? nil : result
+    }
 }
 
 enum TestBuild {

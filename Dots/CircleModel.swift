@@ -128,6 +128,16 @@ final class CircleModel {
         Task { await refresh() }
     }
 
+    func setMessage(_ text: String) {
+        let message = Companion.cleanMessage(text)
+        guard storageAvailable, !deleting, var companion = state.companion, companion.message != message else { return }
+        companion.message = message
+        companion.updatedAt = Date()
+        state.companion = companion
+        persist()
+        Task { await refresh() }
+    }
+
     func rename(owner: String, pet: String) {
         let owner = String(owner.trimmingCharacters(in: .whitespacesAndNewlines).prefix(24))
         let pet = String(pet.trimmingCharacters(in: .whitespacesAndNewlines).prefix(24))

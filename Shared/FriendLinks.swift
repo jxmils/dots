@@ -168,7 +168,9 @@ private struct DeviceCircleKeys: CircleKeys {
     private struct Card: Codable, Equatable {
         let owner: String, pet: String, kind: CompanionKind, mood: Mood, date: Date
         let activity: Mood?
-        init(_ companion: Companion) {
+        let message: String?
+        init(_ companion: Companion, includeMessage: Bool = true) {
+            message = includeMessage ? companion.message : nil
             owner = companion.ownerName; pet = companion.petName; kind = companion.kind
             mood = companion.mood.legacySharingMood; date = companion.updatedAt
             activity = mood == companion.mood ? nil : companion.mood
@@ -181,7 +183,7 @@ private struct DeviceCircleKeys: CircleKeys {
             return try JSONDecoder().decode(Self.self, from: data)
         }
         func friend(_ id: String) -> Companion {
-            Companion(id: "friend:" + id, ownerName: owner, petName: pet, mood: activity ?? mood, updatedAt: date, kind: kind)
+            Companion(id: "friend:" + id, ownerName: owner, petName: pet, mood: activity ?? mood, updatedAt: date, kind: kind, message: Companion.cleanMessage(message))
         }
     }
     func invite(_ pet: Companion) async throws -> FriendInvite {
@@ -190,7 +192,7 @@ private struct DeviceCircleKeys: CircleKeys {
         let seed = SymmetricKey(size: .bits256).withUnsafeBytes { Data($0) }
         let invite = FriendInvite(seed: seed, senderKey: privateKey.publicKey.rawRepresentation)
         let route = CircleRoute(invite: invite, sender: true, secret: privateKey.rawRepresentation)
-        let preview = try Card(pet).encrypted(invite.previewKey, id: route.own)
+        let preview = try Card(pet, includeMessage: false).encrypted(invite.previewKey, id: route.own)
         try store(route, account: account)
         try await transport.write(.init(key: invite.senderKey, preview: preview), name: route.own, replacing: nil)
         return invite

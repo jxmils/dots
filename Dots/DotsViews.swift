@@ -76,7 +76,7 @@ struct DotsRoot: View {
         .alert("Add this friend to your circle?", isPresented: Binding(get: { model.incomingInvite != nil && model.state.companion != nil && !welcoming }, set: { if !$0 { model.incomingInvite = nil } }), presenting: model.incomingInvite) { invite in
             Button("Connect & share my mood") { tab = .friends; Task { await model.acceptLink(invite) } }
             Button("Cancel", role: .cancel) {}
-        } message: { _ in Text("You’ll both see each other’s name, Dotling and latest mood. Either of you can disconnect at any time.") }
+        } message: { _ in Text("You’ll both see each other’s name, Dotling, latest mood and optional message. Either of you can disconnect at any time.") }
         .sheet(item: $friend) { FriendDetail(friend: $0) }
         .sheet(isPresented: $model.showSharing) {
             if let share = model.share { CloudSharingView(share: share, model: model) }
@@ -130,7 +130,11 @@ struct DotsRoot: View {
             if ["connect", "invite"].contains(url.host ?? "") {
                 model.error = "This link came from an earlier test version. Ask your friend to send a new invitation."
             }
-            if url.host == "friends" { tab = .friends }
+            if url.host == "friends" {
+                tab = .friends
+                let id = URLComponents(url: url, resolvingAgainstBaseURL: false)?.queryItems?.first { $0.name == "id" }?.value
+                friend = model.state.friends.first { $0.id == id }
+            }
         }
     }
     @ViewBuilder private var page: some View {
@@ -168,6 +172,7 @@ struct DotsTabBar: View {
 struct CompanionHome: View {
     @Environment(CircleModel.self) private var model
     var onCircle: () -> Void
+    @State private var editingMessage = false
     var body: some View {
         if let companion = model.state.companion {
             VStack(alignment: .leading, spacing: 18) {
@@ -188,7 +193,15 @@ struct CompanionHome: View {
                         if companion.mood != .workingOut { Text("Feeling") }
                         Text(companion.mood == .workingOut ? "Working out" : companion.mood.title.lowercased()).fontWeight(.semibold)
                     }.font(DotsStyle.round(14)).foregroundStyle(DotsStyle.muted).padding(.top, 3)
-                    Spacer().frame(height: 14)
+                    Button { editingMessage = true } label: {
+                        Label(companion.message ?? "Leave a message", systemImage: companion.message == nil ? "bubble.left" : "square.and.pencil")
+                            .font(DotsStyle.round(15, weight: .semibold)).multilineTextAlignment(.center)
+                            .padding(.horizontal, 16).padding(.vertical, 12)
+                            .foregroundStyle(DotsStyle.ink).background(.white.opacity(0.85), in: Capsule())
+                    }
+                    .accessibilityHint("Edit the message your circle sees.")
+                    .padding(.top, 10)
+                    .sheet(isPresented: $editingMessage) { CircleMessageEditor(initial: companion.message) }
                 }.frame(maxWidth: .infinity).padding(.bottom, 5)
 
                 VStack(alignment: .leading, spacing: 13) {
@@ -238,6 +251,51 @@ struct CompanionHome: View {
                 }.buttonStyle(QuietPressStyle())
             }
         }
+    }
+}
+
+struct CircleMessageEditor: View {
+    @Environment(CircleModel.self) private var model
+    @Environment(\.dismiss) private var dismiss
+    @FocusState private var focused: Bool
+    @State private var draft: String
+    let initial: String?
+
+    init(initial: String?) {
+        self.initial = initial
+        _draft = State(initialValue: initial ?? "")
+    }
+
+    var body: some View {
+        NavigationStack {
+            VStack(alignment: .leading, spacing: 12) {
+                Text("Your circle can see this beside your mood, including on their widgets and Lock Screens.")
+                    .font(.subheadline).foregroundStyle(DotsStyle.muted)
+                TextField("What’s on your mind?", text: $draft, axis: .vertical)
+                    .focused($focused).lineLimit(2...3).padding(14)
+                    .background(.white, in: RoundedRectangle(cornerRadius: 16))
+                    .accessibilityLabel("Message to your circle")
+                    .onChange(of: draft) { _, value in
+                        if value.count > Companion.messageLimit { draft = String(value.prefix(Companion.messageLimit)) }
+                    }
+                HStack {
+                    if initial != nil {
+                        Button("Remove message", role: .destructive) { model.setMessage(""); dismiss() }
+                    }
+                    Spacer()
+                    Text("\(draft.count)/\(Companion.messageLimit)").monospacedDigit().foregroundStyle(DotsStyle.muted)
+                }.font(.footnote)
+                Spacer()
+            }.padding(20).background(DotsStyle.paper).navigationTitle("Message to your circle")
+                .navigationBarTitleDisplayMode(.inline)
+                .toolbar {
+                    ToolbarItem(placement: .cancellationAction) { Button("Cancel") { dismiss() } }
+                    ToolbarItem(placement: .confirmationAction) {
+                        Button("Save") { model.setMessage(draft); dismiss() }
+                            .disabled(Companion.cleanMessage(draft) == initial)
+                    }
+                }
+        }.presentationDetents([.medium, .large]).onAppear { focused = true }
     }
 }
 
@@ -303,7 +361,7 @@ struct CircleView: View {
                     CircleFriendCard(friend: friend, scope: dragScope, onFriend: onFriend)
                 }
             }
-            Label("Only people you invite can see your mood.", systemImage: "lock.fill")
+            Label("Your mood and message are shared with your circle.", systemImage: "lock.fill")
                 .font(DotsStyle.round(11)).foregroundStyle(DotsStyle.muted)
             if let date = model.state.lastSyncedAt {
                 HStack(spacing: 3) { Text("Last checked"); Text(date, style: .relative) }
@@ -345,6 +403,9 @@ struct CircleFriendCard: View {
                         }
                     }
                     Text(friend.mood.title).font(DotsStyle.round(13)).foregroundStyle(DotsStyle.muted)
+                    if let message = friend.message {
+                        Text(verbatim: message).font(.subheadline).foregroundStyle(DotsStyle.ink).multilineTextAlignment(.leading)
+                    }
                     Text(friend.updatedAt, style: .relative).font(DotsStyle.round(10)).foregroundStyle(DotsStyle.muted)
                 }
                 Spacer()
@@ -440,7 +501,7 @@ struct WidgetSettingsView: View {
                 Label("Add to my Lock Screen", systemImage: "plus").font(DotsStyle.round(15, weight: .bold))
                     .frame(maxWidth: .infinity).padding(18).foregroundStyle(.white).background(DotsStyle.plum, in: Capsule())
             }
-            Text("Widgets show the latest mood received. Your iPhone decides when to refresh them; updates may take a little while.")
+            Text("Widgets show the latest mood and message received. Your iPhone decides when to refresh them; updates may take a little while.")
                 .font(DotsStyle.round(11)).foregroundStyle(DotsStyle.muted)
         }
     }
@@ -459,6 +520,9 @@ struct FriendDetail: View {
                 CompanionView(mood: friend.mood, kind: friend.kind, animate: true).frame(width: 240, height: 240)
                 Text(friend.ownerName).font(DotsStyle.round(30, weight: .bold))
                 MoodBadge(mood: friend.mood)
+                if let message = friend.message {
+                    Text(verbatim: message).font(.title3.weight(.medium)).multilineTextAlignment(.center)
+                }
                 Text(friend.id == TestFriend.id ? "Only on this device · changes mood every 5 seconds" : "\(friend.petName) is keeping them company.").font(DotsStyle.round(14)).foregroundStyle(DotsStyle.muted)
                 HStack { Text(friend.id == TestFriend.id ? "Mood updated" : "Mood shared"); Text(friend.updatedAt, style: .relative) }.font(.caption).foregroundStyle(DotsStyle.muted)
                 Button {
@@ -542,7 +606,7 @@ struct SettingsView: View {
                     }
                     Button("Check for mood updates") { Task { await model.refresh() } }.disabled(model.syncing || !model.state.sharingEnabled)
                 } header: { Text("Your circle") } footer: {
-                    Text("Send each friend their own link. When a friend accepts, you both share your names, Dotlings and latest moods. Unused links expire after seven days. You can turn off a link at any time.")
+                    Text("Send each friend their own link. When a friend accepts, you both share your names, Dotlings, latest moods and messages. Unused links expire after seven days. You can turn off a link at any time.")
                 }
                 Section("Widgets") { Button("How to add a Lock Screen widget") { model.showSettings = false; DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { model.showWidgetGuide = true } } }
                 Section("Help & privacy") {
@@ -551,7 +615,7 @@ struct SettingsView: View {
                 }
                 Section {
                     Text("Dotlings doesn't guess your feelings. You choose what to share, and you never have to check in.")
-                    Text("Your companions, collection, streak and preferences are saved on this device. A recovery copy in this iPhone’s Keychain keeps your hatched pets and progress for a reinstall. If you connect friends, your current name, companion and mood are shared with the people you invite. Sign in to iCloud to share. New friend links use Dotlings’ storage allowance. Dotlings has no ads, analytics, chat or public directory.")
+                    Text("Your companions, collection, streak and preferences are saved on this device. A recovery copy in this iPhone’s Keychain keeps your hatched pets and progress for a reinstall. If you connect friends, your current name, companion, mood and optional message are shared with the people you invite. Sign in to iCloud to share. New friend links use Dotlings’ storage allowance. Dotlings has no ads, analytics, chat or public directory.")
                 } header: { Text("A small, private space") }
                 Section {
                     Button("Delete my companion & shared mood", role: .destructive) { confirmDelete = true }

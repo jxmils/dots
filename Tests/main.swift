@@ -42,7 +42,9 @@ private final class TestCircleKeys: CircleKeys {
         FriendLinks(transport: TestCircleTransport(id: id, db: db), keys: TestCircleKeys())
     }
     let alice = client("alice"), bob = client("bob"), chris = client("chris")
-    let invite = try await alice.invite(a)
+    var sender = a
+    sender.message = "See you soon"
+    let invite = try await alice.invite(sender)
     precondition(FriendInvite(url: invite.url)?.id == invite.id)
     do { try await alice.accept(invite, companion: a); preconditionFailure("Self invite accepted") }
     catch LinkError.selfInvite {}
@@ -52,7 +54,8 @@ private final class TestCircleKeys: CircleKeys {
     catch LinkError.denied {}
     let firstA = try await alice.friends(), firstB = try await bob.friends()
     precondition(firstA.map(\.mood) == [b.mood] && firstB.map(\.mood) == [a.mood])
-    var newA = a, newB = b
+    precondition(firstB[0].message == nil, "Invite preview must omit personal messages")
+    var newA = sender, newB = b
     newA.mood = .studious; newA.updatedAt = Date()
     newB.mood = .sick; newB.updatedAt = Date()
     try await alice.publish(newA)
@@ -60,6 +63,14 @@ private final class TestCircleKeys: CircleKeys {
     let changedA = try await alice.friends(), changedB = try await bob.friends()
     precondition(changedA.map(\.mood) == [.sick] && changedB.map(\.mood) == [.studious])
     precondition(db.records.values.allSatisfy { $0.content.mood != nil && $0.content.preview == nil })
+    precondition(changedB[0].message == "See you soon")
+    newA.message = nil; newA.updatedAt = newA.updatedAt.addingTimeInterval(1)
+    try await alice.publish(newA)
+    let cleared = try await bob.friends()
+    precondition(cleared[0].message == nil && cleared[0].mood == .studious)
+    precondition(Companion.cleanMessage("  Tea\nafter work? ") == "Tea after work?")
+    precondition(Companion.cleanMessage(" \t") == nil)
+    precondition(Companion.cleanMessage(String(repeating: "🧑🏽‍🍳", count: 45))?.count == Companion.messageLimit)
     let alicePasses = try await alice.sent()
     precondition(alicePasses.first?.accepted == true)
     try await bob.leave(changedB[0])
@@ -250,7 +261,15 @@ private final class TestCircleKeys: CircleKeys {
         let model = CircleModel(store: modelStore)
         model.adopt(owner: " Jason ", name: " Cloud ", kind: .pillow)
         precondition(model.state.companion?.ownerName == "Jason" && model.state.companion?.petName == "Cloud")
+        let beforeMessage = model.state.collection
+        model.setMessage("  Tea after work? ")
+        let savedMessage = try modelStore.load()
+        precondition(savedMessage.companion?.message == "Tea after work?" && savedMessage.collection == beforeMessage)
         model.setMood(.sleepy)
+        precondition(model.state.companion?.message == "Tea after work?")
+        model.setMessage("")
+        let clearedMessage = try modelStore.load()
+        precondition(clearedMessage.companion?.message == nil && clearedMessage.companion?.mood == .sleepy)
         let earnedBeforePurchase = model.state.collection
         model.applyCollectionAccess(true)
         precondition(model.availableCollection.owned.count == 29 && model.state.collection == earnedBeforePurchase)

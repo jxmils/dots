@@ -44,7 +44,11 @@ else
   if [[ "${DOTLINGS_CAPTURE_HATCH:-0}" == "1" ]]; then
     DOTLINGS_HATCH_PREVIEW=1 "$TMP/render" "$OUT"
   fi
-  test -s "$OUT/preview.png"
+  if [[ "${DOTLINGS_MESSAGE_PREVIEW:-0}" == "1" ]]; then
+    test -s "$OUT/circle-message.png"
+  else
+    test -s "$OUT/preview.png"
+  fi
 fi
 test -s Dots/Assets.xcassets/AppIcon.appiconset/AppIcon.png
 sips -g hasAlpha Dots/Assets.xcassets/AppIcon.appiconset/AppIcon.png | grep -q 'hasAlpha: no'

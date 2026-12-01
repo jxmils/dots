@@ -16,6 +16,35 @@ import CoreText
         try FileManager.default.createDirectory(at: out, withIntermediateDirectories: true)
         CTFontManagerRegisterFontsForURL(URL(fileURLWithPath: "Brand/Fonts/Nunito-ExtraBold.ttf") as CFURL, .process, nil)
         CompanionArt.directory = URL(fileURLWithPath: FileManager.default.currentDirectoryPath).appendingPathComponent("Resources")
+        if ProcessInfo.processInfo.environment["DOTLINGS_MESSAGE_PREVIEW"] == "1" {
+            let friend = Companion(id: "preview", ownerName: "Sam", petName: "Sky", mood: .calm,
+                                   updatedAt: Date().addingTimeInterval(-120), kind: .blue, message: "Saved you a seat by the window.")
+            let model = CircleModel(previewState: CircleState(friends: [friend]))
+            let preview = VStack(alignment: .leading, spacing: 20) {
+                VStack(alignment: .leading, spacing: 8) {
+                    Text("My circle").font(DotsStyle.round(21, weight: .bold))
+                    CircleFriendCard(friend: friend, scope: UUID(), onFriend: { _ in }).environment(model)
+                }
+                HStack(alignment: .top, spacing: 18) {
+                    VStack(alignment: .leading, spacing: 9) {
+                        Text("Home Screen").font(DotsStyle.round(15, weight: .bold))
+                        HomeFriendWidgetView(friend: friend).padding(14).frame(width: 155, height: 155)
+                            .background(DotsStyle.paper, in: RoundedRectangle(cornerRadius: 22))
+                    }
+                    VStack(alignment: .leading, spacing: 9) {
+                        Text("Lock Screen").font(DotsStyle.round(15, weight: .bold))
+                        VStack(spacing: 6) {
+                            Text("9:41").font(.system(size: 48, weight: .light, design: .rounded))
+                            FriendWidgetView(friend: friend).frame(width: 150, height: 65)
+                        }.foregroundStyle(.white).frame(width: 174, height: 155)
+                            .background(DotsStyle.plum.gradient, in: RoundedRectangle(cornerRadius: 22))
+                    }
+                }
+            }.foregroundStyle(DotsStyle.ink).padding(20).frame(width: 395)
+                .background(Color(red: 0.92, green: 0.90, blue: 0.94))
+            try save(preview, to: out.appendingPathComponent("circle-message.png"), scale: 2)
+            return
+        }
         if ProcessInfo.processInfo.environment["DOTLINGS_HATCH_PREVIEW"] == "1" {
             let kinds: [CompanionKind] = [.lavender, .dusk, .bonsai, .coconut]
             let frames = kinds.map { CompanionArt.eggFrames(kind: $0) }

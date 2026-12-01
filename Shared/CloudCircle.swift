@@ -50,6 +50,7 @@ final class CloudCircle {
            record["petName"] as? String == companion.petName,
            record["mood"] as? String == companion.mood.rawValue,
            record["kind"] as? String == companion.kind.rawValue,
+           record["message"] as? String == companion.message,
            let savedDate = record["updatedAt"] as? Date,
            abs(savedDate.timeIntervalSince(companion.updatedAt)) < 0.001 { return }
         record["companionID"] = companion.id as CKRecordValue
@@ -57,6 +58,9 @@ final class CloudCircle {
         record["petName"] = companion.petName as CKRecordValue
         record["mood"] = companion.mood.rawValue as CKRecordValue
         record["kind"] = companion.kind.rawValue as CKRecordValue
+        if companion.message != nil || record["message"] != nil {
+            record["message"] = companion.message as CKRecordValue?
+        }
         record["updatedAt"] = companion.updatedAt as CKRecordValue
         let result = try await database.modifyRecords(saving: [record], deleting: [], savePolicy: .changedKeys)
         _ = try result.saveResults[ownID]?.get()
@@ -129,7 +133,8 @@ final class CloudCircle {
         return Companion(id: "\(zone.ownerName)|\(zone.zoneName)|\(record.recordID.recordName)",
                          ownerName: owner, petName: pet, mood: mood, updatedAt: updatedAt,
                          kind: CompanionKind(rawValue: record["kind"] as? String ?? "") ?? .lavender,
-                         zoneName: zone.zoneName, zoneOwner: zone.ownerName, recordName: record.recordID.recordName)
+                         zoneName: zone.zoneName, zoneOwner: zone.ownerName, recordName: record.recordID.recordName,
+                         message: Companion.cleanMessage(record["message"] as? String))
     }
 
     func leave(_ friend: Companion) async throws {

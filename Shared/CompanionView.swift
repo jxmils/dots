@@ -254,25 +254,73 @@ struct MoodBadge: View {
     }
 }
 
+struct HomeFriendWidgetView: View {
+    let friend: Companion?
+    var body: some View {
+        Group {
+            if let friend, let message = friend.message {
+                VStack(alignment: .leading, spacing: 6) {
+                    HStack(spacing: 7) {
+                        CompanionView(mood: friend.mood, kind: friend.kind).frame(width: 35, height: 35)
+                        VStack(alignment: .leading, spacing: 1) {
+                            Text(friend.ownerName).font(DotsStyle.round(15, weight: .bold)).lineLimit(1)
+                            Text(friend.mood.title).font(.caption).foregroundStyle(DotsStyle.muted).lineLimit(1)
+                        }
+                    }
+                    Spacer(minLength: 0)
+                    ViewThatFits(in: .vertical) {
+                        Text(verbatim: message).font(.system(.body, design: .rounded, weight: .semibold))
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text(verbatim: message).font(.system(.subheadline, design: .rounded, weight: .semibold))
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text(verbatim: message).font(.footnote.weight(.semibold))
+                    }.frame(maxWidth: .infinity, alignment: .leading)
+                }
+            } else {
+                VStack(alignment: .leading, spacing: 5) {
+                    HStack {
+                        Text(friend?.ownerName ?? "Your little circle").font(DotsStyle.round(15, weight: .bold)).lineLimit(1)
+                        Spacer(); Image(systemName: "heart.fill").font(.system(size: 10)).foregroundStyle(DotsStyle.plum)
+                    }
+                    if let friend {
+                        CompanionView(mood: friend.mood, kind: friend.kind).frame(maxWidth: .infinity, maxHeight: .infinity)
+                        HStack { Text(friend.mood.title); Spacer(); Text(friend.updatedAt, style: .relative) }.font(.system(size: 10)).lineLimit(1)
+                    } else {
+                        Spacer(); Text("A small hello goes a long way.").font(DotsStyle.round(14)); Spacer()
+                        Text("Add a friend in Dotlings").font(.caption2)
+                    }
+                }
+            }
+        }.foregroundStyle(DotsStyle.ink)
+    }
+}
+
 struct FriendWidgetView: View {
     var friend: Companion?
     var circular = false
     var inline = false
     var body: some View {
         if inline {
-            Label(friend.map { "\($0.ownerName) · \($0.mood.title)" } ?? "Open Dotlings to add a friend", systemImage: friend?.mood.symbol ?? "heart")
+            Label(friend.map { "\($0.ownerName) · \($0.message ?? $0.mood.title)" } ?? "Open Dotlings to add a friend", systemImage: friend?.mood.symbol ?? "heart")
                 .font(.system(size: 12, weight: .medium, design: .rounded)).lineLimit(1)
         } else if circular {
             VStack(spacing: 1) {
                 if let friend {
                     CompanionView(mood: friend.mood, kind: friend.kind).frame(width: 44, height: 44)
                         .overlay(alignment: .bottomTrailing) {
-                            Image(systemName: friend.mood.symbol).font(.system(size: 10, weight: .semibold))
+                            Image(systemName: friend.message == nil ? friend.mood.symbol : "bubble.left.fill").font(.system(size: 10, weight: .semibold))
                                 .foregroundStyle(friend.mood.color)
                         }
                 } else { Image(systemName: "person.2").font(.system(size: 20, weight: .medium)) }
                 Text(friend?.ownerName ?? "Dotlings").font(.system(size: 10, weight: .semibold)).lineLimit(1)
-            }.accessibilityLabel(friend.map { "\($0.ownerName) is \($0.mood.statusPhrase)" } ?? "No friend selected")
+            }.accessibilityLabel(friend.map { "\($0.ownerName) is \($0.mood.statusPhrase). \($0.message ?? "")" } ?? "No friend selected")
+        } else if let friend, let message = friend.message {
+            VStack(alignment: .leading, spacing: 1) {
+                Label(friend.ownerName, systemImage: "bubble.left.fill")
+                    .font(.caption.weight(.semibold)).lineLimit(1)
+                Text(verbatim: message).font(.system(.subheadline, design: .rounded, weight: .semibold))
+                    .lineLimit(3).multilineTextAlignment(.leading)
+            }.frame(maxWidth: .infinity, alignment: .leading).accessibilityElement(children: .combine)
         } else if let friend {
             HStack(spacing: 8) {
                 CompanionView(mood: friend.mood, kind: friend.kind).frame(width: 48, height: 48)
