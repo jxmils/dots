@@ -315,12 +315,22 @@ struct FriendWidgetView: View {
                 Text(friend?.ownerName ?? "Dotlings").font(.system(size: 10, weight: .semibold)).lineLimit(1)
             }.accessibilityLabel(friend.map { "\($0.ownerName) is \($0.mood.statusPhrase). \($0.message ?? "")" } ?? "No friend selected")
         } else if let friend, let message = friend.message {
-            VStack(alignment: .leading, spacing: 1) {
-                Label(friend.ownerName, systemImage: "bubble.left.fill")
-                    .font(.caption.weight(.semibold)).lineLimit(1)
-                Text(verbatim: message).font(.system(.subheadline, design: .rounded, weight: .semibold))
-                    .lineLimit(3).multilineTextAlignment(.leading)
-            }.frame(maxWidth: .infinity, alignment: .leading).accessibilityElement(children: .combine)
+            HStack(spacing: 6) {
+                VStack(spacing: 0) {
+                    CompanionView(mood: friend.mood, kind: friend.kind)
+                        .frame(width: 41, height: 37).accessibilityHidden(true)
+                    Text(friend.mood.title).font(.system(size: 10, weight: .semibold, design: .rounded))
+                        .lineLimit(2).multilineTextAlignment(.center)
+                }.frame(width: 49)
+                VStack(alignment: .leading, spacing: 1) {
+                    Text(friend.ownerName).font(.caption2.weight(.bold)).lineLimit(1)
+                    ViewThatFits(in: .vertical) {
+                        Text(verbatim: message).font(.system(size: 14, weight: .medium, design: .rounded))
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text(verbatim: message).font(.system(size: 12, weight: .medium, design: .rounded)).lineLimit(3)
+                    }
+                }.frame(maxWidth: .infinity, alignment: .leading)
+            }.accessibilityElement(children: .combine)
         } else if let friend {
             HStack(spacing: 8) {
                 CompanionView(mood: friend.mood, kind: friend.kind).frame(width: 48, height: 48)
