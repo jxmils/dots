@@ -167,11 +167,13 @@ private struct DeviceCircleKeys: CircleKeys {
     }
     private struct Card: Codable, Equatable {
         let owner: String, pet: String, kind: CompanionKind, mood: Mood, date: Date
+        let character: String?
         let activity: Mood?
         let message: String?
         init(_ companion: Companion, includeMessage: Bool = true) {
             message = includeMessage ? companion.message : nil
-            owner = companion.ownerName; pet = companion.petName; kind = companion.kind
+            owner = companion.ownerName; pet = companion.petName; kind = companion.kind.hasMoodPoses ? .pillow : companion.kind
+            character = companion.kind.hasMoodPoses ? companion.kind.rawValue : nil
             mood = companion.mood.legacySharingMood; date = companion.updatedAt
             activity = mood == companion.mood ? nil : companion.mood
         }
@@ -183,7 +185,7 @@ private struct DeviceCircleKeys: CircleKeys {
             return try JSONDecoder().decode(Self.self, from: data)
         }
         func friend(_ id: String) -> Companion {
-            Companion(id: "friend:" + id, ownerName: owner, petName: pet, mood: activity ?? mood, updatedAt: date, kind: kind, message: Companion.cleanMessage(message))
+            Companion(id: "friend:" + id, ownerName: owner, petName: pet, mood: activity ?? mood, updatedAt: date, kind: character.flatMap(CompanionKind.init(rawValue:)) ?? kind, message: Companion.cleanMessage(message))
         }
     }
     func invite(_ pet: Companion) async throws -> FriendInvite {

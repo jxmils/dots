@@ -1,0 +1,23 @@
+{
+  "prompt": "Illustrate a production 2D game sprite atlas of the EXACT attached single Dotling character. Its official name is {name}. Keep the attached approved short plush fur, shape, body proportions, colors, signature details and eye construction. EVERY cell has the SAME mood and outfit: {mood}. Show expression clearly even in moving poses. Flat fully TRANSPARENT background. Precisely 20 small full-body, well-separated poses, in exactly FOUR horizontal rows of FIVE equal cells each. All figures are same scale, centered inside cells with wide completely transparent gutters, plenty of padding. No captions, panel borders, shadow, text, icons, decorations or floating effects. Precisely follow pose order reading left to right. Row 1: front resting mood portrait; half-closed eyelids; blink with eyes fully closed; arm halfway raised; friendly high wave. Row 2: side right mid-stride; side left mid-stride; crouch for hop; raised arms at top of hop; worried, disappointed dip. Row 3: patient waiting slightly tilted; thoughtfully furrowed brow; inspecting forward; glance up; glance upper right. Row 4: glance right; glance lower right; glance down; glance lower left; glance left and slightly upward. Preserve identical props and keep identity recognizable throughout. Don't mirror asymmetrical features. All limbs, accessories and leaves must fit in the slot. High quality soft render, consistent lighting and fuzzy details, visually readable as small app stickers.",
+  "moods": {
+    "happy": "Happy and bright-eyed, warm small smile",
+    "calm": "Calm, tranquil relaxed brow and soft contented smile",
+    "sleepy": "Sleepy, drooping eyelids and drowsy expression",
+    "sad": "A little low, small downturned closed mouth and concerned brows",
+    "overwhelmed": "Overwhelmed, pinched worried brows and tentative expression",
+    "focused": "Focused, attentive eyes and concentrated brow",
+    "sick": "Sick, tired eyes, tiny classic glass thermometer in corner of mouth in every pose",
+    "studious": "Studious, small round glasses and one open little book held near belly in every pose",
+    "workingOut": "Working out, cute terrycloth sweatband and tiny pastel dumbbells in paws in every pose"
+  },
+  "names": [
+    "Bao",
+    "Frond",
+    "Prickle",
+    "Wisp",
+    "Clover",
+    "Teddy",
+    "Miette"
+  ]
+}

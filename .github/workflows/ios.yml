@@ -46,6 +46,7 @@ jobs:
           plutil -lint build/Dots.xcarchive/Products/Applications/Dots.app/PlugIns/DotsWidget.appex/PrivacyInfo.xcprivacy
           test -d build/Dots.xcarchive/Products/Applications/Dots.app/MoodMotion
           diff -qr Resources/MoodMotion build/Dots.xcarchive/Products/Applications/Dots.app/MoodMotion
+          diff -qr Resources/MoodPoses build/Dots.xcarchive/Products/Applications/Dots.app/MoodPoses
           for image in Resources/*.png; do
             name=$(basename "$image" .png)
             test -s "build/Dots.xcarchive/Products/Applications/Dots.app/$name.png"
@@ -73,7 +74,7 @@ jobs:
     env:
       APPLE_TEAM_ID: ${{ vars.APPLE_TEAM_ID || 'KY3DU2D7QL' }}
       APPLE_APP_ID: ${{ vars.APPLE_APP_ID || '6825127572' }}
-      APPLE_APP_VERSION: '1.0.3'
+      APPLE_APP_VERSION: '1.0.4'
       APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
       APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
       PYTHONDONTWRITEBYTECODE: '1'

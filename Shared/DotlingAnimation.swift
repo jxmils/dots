@@ -60,6 +60,22 @@ enum DotlingAnimation: String, CaseIterable, Identifiable {
         }
     }
 
+    // Positions on each illustrated five-column mood sheet, in playback order.
+    var moodPoseIndices: [Int] {
+        switch self {
+        case .idle: [0, 0, 1, 2, 1, 0]
+        case .moveRight: [0, 14, 15, 5, 16, 15, 5, 0]
+        case .moveLeft: [0, 19, 18, 6, 19, 18, 6, 0]
+        case .wave: [0, 3, 4, 3]
+        case .jump: [0, 7, 8, 7, 0]
+        case .disappointed: [0, 11, 9, 1, 2, 1, 9, 0]
+        case .waiting: [0, 10, 1, 10, 13, 0]
+        case .thinking: [0, 11, 1, 2, 10, 0]
+        case .reviewing: [0, 12, 18, 1, 12, 0]
+        case .lookAround: [13, 13, 14, 14, 15, 15, 16, 16, 17, 17, 18, 18, 6, 6, 19, 19]
+        }
+    }
+
     func frame(at elapsed: Double) -> Int {
         var time = max(0, elapsed).truncatingRemainder(dividingBy: duration)
         for (index, hold) in durations.enumerated() {
@@ -301,6 +317,13 @@ struct DotlingSignature {
         case .storm: .init(title: "Storm sway", style: .rock, duration: 1.9, amount: 0.65)
         case .bowling: .init(title: "Tiny roll", style: .rock, duration: 2.0, amount: 1.3)
         case .coffee: .init(title: "Coffee nod", style: .nod, duration: 1.6, amount: 0.004)
+        case .bao: .init(title: "Dumpling wobble", style: .rock, duration: 1.7, amount: 0.8)
+        case .frond: .init(title: "Leaf rustle", style: .leaves, duration: 1.9, amount: 0.008, foliageHeight: 0.4)
+        case .prickle: .init(title: "Flower sway", style: .rock, duration: 2.0, amount: 0.7)
+        case .wisp: .init(title: "Ghost float", style: .drift, duration: 2.4, amount: 0.009)
+        case .clover: .init(title: "Bunny nod", style: .nod, duration: 1.5, amount: 0.006)
+        case .teddy: .init(title: "Bear hug sway", style: .rock, duration: 2.1, amount: 0.8)
+        case .miette: .init(title: "Macaron bob", style: .nod, duration: 1.7, amount: 0.005)
         case .coconut: .init(title: "Coconut rock", style: .rock, duration: 2.3, amount: 0.9)
         }
     }

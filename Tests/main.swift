@@ -56,11 +56,12 @@ private final class TestCircleKeys: CircleKeys {
     precondition(firstA.map(\.mood) == [b.mood] && firstB.map(\.mood) == [a.mood])
     precondition(firstB[0].message == nil, "Invite preview must omit personal messages")
     var newA = sender, newB = b
-    newA.mood = .studious; newA.updatedAt = Date()
+    newA.mood = .studious; newA.kind = .miette; newA.updatedAt = Date()
     newB.mood = .sick; newB.updatedAt = Date()
     try await alice.publish(newA)
     try await bob.publish(newB)
     let changedA = try await alice.friends(), changedB = try await bob.friends()
+    precondition(changedB.map(\.kind) == [.miette], "An encrypted friend card must retain the new character")
     precondition(changedA.map(\.mood) == [.sick] && changedB.map(\.mood) == [.studious])
     precondition(db.records.values.allSatisfy { $0.content.mood != nil && $0.content.preview == nil })
     precondition(changedB[0].message == "See you soon")
@@ -150,7 +151,7 @@ private final class TestCircleKeys: CircleKeys {
                          && abs(reaction.phase(at: reaction.duration - 0.001)) < 0.00001,
                          "Reactions ease in and out without snapping")
         }
-        print("Circle arrangement persistence, refresh, migration, latest-widget isolation and 29 reaction boundaries passed")
+        print("Circle arrangement persistence, refresh, migration, latest-widget isolation and signature reaction boundaries passed")
         var localTest = CircleState(companion: a, friends: [b])
         precondition(localTest.testFriendStartedAt == nil && !localTest.updateTestFriend(at: now))
         precondition(TestFriend.interval == 5)
@@ -272,7 +273,15 @@ private final class TestCircleKeys: CircleKeys {
         precondition(clearedMessage.companion?.message == nil && clearedMessage.companion?.mood == .sleepy)
         let earnedBeforePurchase = model.state.collection
         model.applyCollectionAccess(true)
-        precondition(model.availableCollection.owned.count == 29 && model.state.collection == earnedBeforePurchase)
+        precondition(Set(model.availableCollection.owned) == Set(CompanionKind.allCases) && model.state.collection == earnedBeforePurchase)
+        // Restore the existing non-consumable on a returning installation.
+        let returningBuyer = CircleModel(store: modelStore)
+        returningBuyer.applyCollectionAccess(true)
+        for kind in CompanionKind.allCases where kind.hasMoodPoses {
+            returningBuyer.activate(kind)
+            precondition(returningBuyer.state.companion?.kind == kind)
+            precondition(returningBuyer.state.collection.owned == earnedBeforePurchase.owned)
+        }
         model.activate(.coffee)
         let paidSelection = try modelStore.load()
         precondition(paidSelection.companion?.kind == .coffee && !paidSelection.collection.owned.contains(.coffee))
@@ -286,11 +295,11 @@ private final class TestCircleKeys: CircleKeys {
         precondition(model.state.friends.isEmpty && !model.state.cloudEnabled, "New installs must have no fake friends or implicit sharing")
         model.rename(owner: "  ", pet: "")
         precondition(model.state.companion?.ownerName == "Jason", "Blank rename must preserve the existing name")
-        precondition(CompanionKind.allCases.count == 29, "The collection must contain all 29 creatures")
+        precondition(CompanionKind.allCases.count == 36, "The collection must contain all 36 creatures")
         var progress = CollectionProgress()
         precondition(progress.hatch(.pillow, free: true), "The first hatch must be free")
         precondition(progress.displayOrder.first == .pillow, "Owned creatures must appear before locked creatures")
-        precondition(Set(progress.displayOrder) == Set(CompanionKind.allCases) && progress.displayOrder.count == 29,
+        precondition(Set(progress.displayOrder) == Set(CompanionKind.allCases) && progress.displayOrder.count == CompanionKind.allCases.count,
                      "Collection ordering must preserve every creature exactly once")
         precondition(!progress.hatch(.blue, free: true), "The free hatch must not repeat")
         for day in 1...5 { progress.checkIn(on: day) }
@@ -504,7 +513,7 @@ private final class TestCircleKeys: CircleKeys {
                          "Random emotes must vary without excluding any other movement")
         }
         for kind in CompanionKind.allCases {
-            for mood in [Mood.sick, .studious, .workingOut] {
+            for mood in (kind.hasMoodPoses ? Mood.allCases : [.sick, .studious, .workingOut]) {
                 for action in DotlingAnimation.allCases {
                     autoreleasepool {
                         let frames = CompanionArt.motionFrames(action, kind: kind, mood: mood)
@@ -518,7 +527,7 @@ private final class TestCircleKeys: CircleKeys {
                 }
             }
         }
-        print("All 870 pet, mood and movement combinations loaded through the native animation player")
+        print("All illustrated pet, mood and movement combinations loaded through the native animation player")
         for motion in DotlingAnimation.allCases {
             for index in motion.durations.indices {
                 guard let image = CompanionArt.motionImage(motion, frame: index)?.cgImage else {
@@ -614,7 +623,7 @@ private final class TestCircleKeys: CircleKeys {
             precondition(sequence.last?.stage == .nest && sequence.allSatisfy { $0.milliseconds > 0 })
             if reduced { precondition(sequence.count == 2, "Reduce Motion must skip rocking and rising") }
         }
-        print("Egg warming, three-tap reveal, repeat-tap protection, exact joins and all 29 character hatches passed")
+        print("Egg warming, three-tap reveal, repeat-tap protection, exact joins and all character hatches passed")
         precondition(CompanionTouchLayout.frames.count == CompanionKind.allCases.count, "Every pet needs aligned touch artwork")
         for kind in CompanionKind.allCases {
             guard let layout = CompanionTouchLayout.frames[kind.touchAsset] else { fatalError("Missing touch layout") }

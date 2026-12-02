@@ -49,6 +49,7 @@ enum CompanionArt {
     // Match each resting portrait to the approved Happy animation's canvas,
     // silhouette envelope and planted baseline. Never scale an active reaction.
     static func displayImage(_ mood: Mood, kind: CompanionKind) -> UIImage? {
+        if kind.hasMoodPoses { return registeredPortrait(mood, kind: kind) }
         let key = (directory?.path ?? "bundle") + "/display/" + kind.rawValue + "/" + mood.rawValue
         if let cached = cache.object(forKey: key as NSString) { return cached }
         guard let anchor = motionImage(.idle, frame: 0, kind: kind) else { return image(mood, kind: kind) }
@@ -108,9 +109,21 @@ enum CompanionArt {
             : frame(index, asset: kind.touchAsset)
     }
     static func motionImage(_ motion: DotlingAnimation, frame index: Int, kind: CompanionKind = .dusk) -> UIImage? {
-        frame(index, asset: motion.asset(for: kind), columns: motion.durations.count, rows: 1)
+        if kind.hasMoodPoses {
+            guard motion.moodPoseIndices.indices.contains(index) else { return nil }
+            return moodPose(motion.moodPoseIndices[index], kind: kind, mood: .happy)
+        }
+        return frame(index, asset: motion.asset(for: kind), columns: motion.durations.count, rows: 1)
     }
     static func motionFrames(_ motion: DotlingAnimation, kind: CompanionKind, mood: Mood = .happy) -> [UIImage] {
+        if kind.hasMoodPoses {
+            var selected: [Int: UIImage] = [:]
+            for index in Set(motion.moodPoseIndices) {
+                guard let image = moodPose(index, kind: kind, mood: mood) else { return [] }
+                selected[index] = image
+            }
+            return motion.moodPoseIndices.compactMap { selected[$0] }
+        }
         switch mood {
         case .sick, .studious, .workingOut:
             func illustratedStrip(_ action: String) -> [UIImage] {
@@ -134,6 +147,26 @@ enum CompanionArt {
             return stripFrames(asset: motion.asset(for: kind), columns: motion.durations.count)
         }
     }
+    // Portrait atlases also serve the widget. Only the app needs the moving poses.
+    private static func registeredPortrait(_ mood: Mood, kind: CompanionKind) -> UIImage? {
+        guard let cell = image(mood, kind: kind)?.cgImage,
+              let crop = cell.cropping(to: CGRect(x: 64, y: 48, width: 384, height: 416))
+        else { return nil }
+        return UIImage(cgImage: crop)
+    }
+
+    private static func moodPose(_ index: Int, kind: CompanionKind, mood: Mood) -> UIImage? {
+        if index == 0 { return registeredPortrait(mood, kind: kind) }
+        let name = "\(kind.rawValue)-\(mood.rawValue)-\(index)"
+        let key = ((directory?.path ?? "bundle") + "/MoodPoses/" + name) as NSString
+        if let cached = cache.object(forKey: key) { return cached }
+        let url = directory?.appendingPathComponent("MoodPoses/\(name).webp")
+            ?? Bundle.main.url(forResource: name, withExtension: "webp", subdirectory: "MoodPoses")
+        guard let url, let image = UIImage(contentsOfFile: url.path) else { return nil }
+        cache.setObject(image, forKey: key, cost: 384 * 416 * 4)
+        return image
+    }
+
     private static func stripFrames(asset: String, columns: Int) -> [UIImage] {
         let url = directory?.appendingPathComponent(asset + ".png")
             ?? Bundle.main.url(forResource: asset, withExtension: "png")

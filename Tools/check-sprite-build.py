@@ -88,3 +88,28 @@ for filename, entry in motion_sources.items():
         mood_files.add(name)
 assert mood_files == {p.name for p in (ROOT / "Resources/MoodMotion").iterdir() if not p.name.startswith(".")}
 print("Verified all ten illustrated movements for 29 Dotlings in three moods, including eight gaze directions")
+
+# The December characters draw gestures from their own illustrated mood sheets.
+season = ROOT / "Art/NewCompanions/December-2026"
+recipe = json.loads((season / "PoseSources/recipe.json").read_text())
+records = json.loads((season / "manifest.json").read_text())
+assert set(records) == {name.lower() for name in recipe["names"]} and not set(records) & kinds
+assert len(recipe["moods"]) == 9
+bundled = set()
+for name in recipe["names"]:
+    kind = name.lower()
+    entry = records[kind]
+    assert set(entry["sources"]) == {f"{name}-{m}.png" for m in [*recipe["moods"], "hatch", "reveal"]}
+    for source, digest in entry["sources"].items():
+        assert hashlib.sha256((season / "PoseSources" / source).read_bytes()).hexdigest() == digest
+    sprites = {f"MoodPoses/{kind}-{m}-{i}.webp" for m in recipe["moods"] for i in range(1,20)}
+    stills = {f"Companion{name}Atlas.png", f"Companion{name}TouchAtlas.png", f"EggHatch{name}Strip.png"}
+    assert set(entry["files"]) == sprites | stills
+    for path, digest in entry["files"].items():
+        assert hashlib.sha256((ROOT / "Resources" / path).read_bytes()).hexdigest() == digest, path
+    bundled.update(sprites)
+assert bundled == {str(p.relative_to(ROOT / "Resources")) for p in (ROOT / "Resources/MoodPoses").glob("*.webp")}
+app_resources = {project[project[i]["fileRef"]]["path"] for phase in targets["Dots"]["buildPhases"]
+                 if project[phase]["isa"] == "PBXResourcesBuildPhase" for i in project[phase]["files"]}
+assert "Resources/MoodPoses" in app_resources
+print(f"Verified nine illustrated moods, movement drawings and personalized hatches for {len(records)} additional Dotlings")

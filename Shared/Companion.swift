@@ -59,6 +59,14 @@ enum CompanionKind: String, Codable, CaseIterable, Identifiable {
     case lavender, blue, pillow
     case pebble, sprout, twinkle, pudding, bean, ember, moss, luna, bubble, snow, sunny, dusk, petal, nimbus, toast, puff, ripple
     case onion, cumulus, bonsai, droplet, drizzle, storm, bowling, coffee, coconut
+    case bao, frond, prickle, wisp, clover, teddy, miette
+
+    var hasMoodPoses: Bool {
+        switch self {
+        case .bao, .frond, .prickle, .wisp, .clover, .teddy, .miette: true
+        default: false
+        }
+    }
     var id: String { rawValue }
     var title: String {
         switch self {

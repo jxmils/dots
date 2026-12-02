@@ -104,7 +104,7 @@ import CoreText
                 if tick == 15 { try save(scene, to: out.appendingPathComponent("signature-reactions.png"), scale: 1) }
             }
             precondition(CGImageDestinationFinalize(gif))
-            print("Rendered all 29 signature reactions with the app's Canvas renderer")
+            print("Rendered all signature reactions with the app's Canvas renderer")
             return
         }
         if ProcessInfo.processInfo.environment["DOTLINGS_MOTION_PREVIEW"] == "1" {

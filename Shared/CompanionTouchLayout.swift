@@ -3,7 +3,19 @@ import Foundation
 
 enum CompanionTouchLayout {
     // source x, y, width, height; destination x, y; uniform scale shared by all six poses
-    static let frames: [String: [[CGFloat]]] = [
+    static let frames: [String: [[CGFloat]]] = {
+        var result = legacyFrames
+        var cells: [[CGFloat]] = []
+        for index in 0..<6 {
+            let x = CGFloat((index % 3) * 512)
+            let y = CGFloat((index / 3) * 512)
+            cells.append([x, y, 512, 512, 0, 0, 1])
+        }
+        for kind in CompanionKind.allCases where kind.hasMoodPoses { result[kind.touchAsset] = cells }
+        return result
+    }()
+
+    private static let legacyFrames: [String: [[CGFloat]]] = [
         "CompanionBeanTouchAtlas": [
             [13, 54, 505, 442, 24.3514, 57.6083, 0.923963],
             [518, 54, 502, 442, 25.7373, 57.6083, 0.923963],

@@ -76,6 +76,13 @@
 		12F8532EB5D8FA81CF2868D0 /* CompanionStormMotionReviewing.png in Resources */ = {isa = PBXBuildFile; fileRef = A2A6EA5835809E1D468D102C /* CompanionStormMotionReviewing.png */; };
 		130119365DCE53637B71B050 /* CompanionPebbleMotionWave.png in Resources */ = {isa = PBXBuildFile; fileRef = 27099EA4D563AA1A5FD7B446 /* CompanionPebbleMotionWave.png */; };
 		139BB9FBA98A40A3B49C0BC1 /* CompanionCoconutAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 13BE51C978E5D50C1170A88D /* CompanionCoconutAtlas.png */; };
+		B6A68871F53ED3E1D9641D66 /* CompanionBaoAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 8286C39761F03756EB8BCBC5 /* CompanionBaoAtlas.png */; };
+		4833F23454EB97B94E3AB13D /* CompanionFrondAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 686FFCF648A8A15212AFC290 /* CompanionFrondAtlas.png */; };
+		F60F8F8183421112FBA82682 /* CompanionPrickleAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 8E0B25FDA22F902B82244E99 /* CompanionPrickleAtlas.png */; };
+		10D2F148295742FA3CDE722B /* CompanionWispAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 252DDDBC2B71D473CB21D916 /* CompanionWispAtlas.png */; };
+		3D6242051FF1B25B9E85C00C /* CompanionCloverAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 9C57953108D5CE52EE1DA9B3 /* CompanionCloverAtlas.png */; };
+		2ACEA42F9EE3CF8A1482E17C /* CompanionTeddyAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 760F89F00F3CB0906E943C18 /* CompanionTeddyAtlas.png */; };
+		8B1FA39335210E802931542D /* CompanionMietteAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = FE8E69809EBF2B5855647C8E /* CompanionMietteAtlas.png */; };
 		145F17D9ECD8DFEEED70D014 /* CompanionBonsaiAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 559EA39F544EF74358E2A1C9 /* CompanionBonsaiAtlas.png */; };
 		14803DA559687577EFC98870 /* CompanionOnionMotionThinking.png in Resources */ = {isa = PBXBuildFile; fileRef = F4D72A60176EE533DDD9CBE8 /* CompanionOnionMotionThinking.png */; };
 		14863E4858FFF909899E6BCF /* CompanionBowlingMotionWave.png in Resources */ = {isa = PBXBuildFile; fileRef = FB5E3D3186C4C5238128AE98 /* CompanionBowlingMotionWave.png */; };
@@ -213,6 +220,13 @@
 		3D7F2EEADA5A7C98B01B5338 /* CompanionPebbleMotionJump.png in Resources */ = {isa = PBXBuildFile; fileRef = 27118ED6F6C5677B00367535 /* CompanionPebbleMotionJump.png */; };
 		3DCF567242344130B4FE2468 /* CompanionStormAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = E039D7ADCFB21947495B9397 /* CompanionStormAtlas.png */; };
 		3E4D2CD31F52E7489AA3E456 /* CompanionCoconutTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = B20A9E432CB568B8BE911313 /* CompanionCoconutTouchAtlas.png */; };
+		E85A2A489AA0C573CF7FCBF3 /* CompanionBaoTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = E2E94BD999CF9AA96CB0D58B /* CompanionBaoTouchAtlas.png */; };
+		57628653F27BA51D71C669EC /* CompanionFrondTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 309E22F06A836AEF8DE831F1 /* CompanionFrondTouchAtlas.png */; };
+		75B1464D648A7AA1F724C5B2 /* CompanionPrickleTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = D38B1C4A22800D5F26E63828 /* CompanionPrickleTouchAtlas.png */; };
+		B0AEF54205B36272A423E5E9 /* CompanionWispTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 7ABE56ED520F42033B1143B7 /* CompanionWispTouchAtlas.png */; };
+		7FCEEE6F9EAFDC7C744E1888 /* CompanionCloverTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = F0DE54914B9413607BB49DCA /* CompanionCloverTouchAtlas.png */; };
+		113211F0AE01CADAC33EED6A /* CompanionTeddyTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 011E0A66876DB29B608C891C /* CompanionTeddyTouchAtlas.png */; };
+		D6CE500ED143E7D2AC6038F9 /* CompanionMietteTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 2B84C6CB93C2681C511BD98E /* CompanionMietteTouchAtlas.png */; };
 		3E6DE1004FA7BA47BCB908BF /* CompanionPetalMotionWaiting.png in Resources */ = {isa = PBXBuildFile; fileRef = 6934685CD7976536B894E3F0 /* CompanionPetalMotionWaiting.png */; };
 		3E9EC0F416CAE73E6A267397 /* CircleModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33C42E536493631C68BF2E41 /* CircleModel.swift */; };
 		3EE565B707045A93B1E41428 /* CompanionCumulusMotionLookAround.png in Resources */ = {isa = PBXBuildFile; fileRef = EC0C760AD1C927326662ACB5 /* CompanionCumulusMotionLookAround.png */; };
@@ -489,6 +503,7 @@
 		9A28D1F218349BA28056F8EB /* CompanionBeanTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = C9A3AC43FA12F96EA4A8AAF8 /* CompanionBeanTouchAtlas.png */; };
 		9A4C9E5D39687D597A9429C6 /* CompanionNimbusMotionLookAround.png in Resources */ = {isa = PBXBuildFile; fileRef = 582934E070FEF7F2C8FF3B19 /* CompanionNimbusMotionLookAround.png */; };
 		9B0AA83E6571A013847BDA72 /* MoodMotion in Resources */ = {isa = PBXBuildFile; fileRef = DF5BD1BA9C557E19E140D591 /* MoodMotion */; };
+		D9E44A29D238A1B9E0D9EDBA /* MoodPoses in Resources */ = {isa = PBXBuildFile; fileRef = 7A0A3DC2F925B8E510B48BD7 /* MoodPoses */; };
 		9B136CAD01F034FC1F4AC18B /* CompanionSnowAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = BBD308A76298837ECFBD0FC3 /* CompanionSnowAtlas.png */; };
 		9B1EFD76C8A469812EA67D88 /* CompanionLunaMotionWaiting.png in Resources */ = {isa = PBXBuildFile; fileRef = EC9384BBAD8E7D6E3000556E /* CompanionLunaMotionWaiting.png */; };
 		9B2ED9113518F7FB2918C499 /* CompanionLunaMotionMoveLeft.png in Resources */ = {isa = PBXBuildFile; fileRef = C24D0C7E59CB597A999DC309 /* CompanionLunaMotionMoveLeft.png */; };
@@ -505,6 +520,13 @@
 		9DD862302A6DF97FB321BBE1 /* CompanionPillowMotionMoveRight.png in Resources */ = {isa = PBXBuildFile; fileRef = DA98C3DCE1467B84B77A59DD /* CompanionPillowMotionMoveRight.png */; };
 		9DDFC9A6BE91ACAF6C138126 /* CompanionNimbusMotionIdle.png in Resources */ = {isa = PBXBuildFile; fileRef = F6BFA61DFBB326818429E039 /* CompanionNimbusMotionIdle.png */; };
 		9DECFCCA4FCD3B06B86BB9BB /* CompanionCoconutAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = EAE96E49EBE884EBF870B2D0 /* CompanionCoconutAtlas.png */; };
+		C490C7BEFC71FC763295D727 /* CompanionBaoAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = C43B780FE4DB371C579240B4 /* CompanionBaoAtlas.png */; };
+		EE36C645EFDDAD293FC8E858 /* CompanionFrondAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 8D468D533A9D68C59488667F /* CompanionFrondAtlas.png */; };
+		2589F7A01B14C5740A3D29D5 /* CompanionPrickleAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 63D0ABB9A890829ACDF4F497 /* CompanionPrickleAtlas.png */; };
+		82430F454AE0077B2EC80B4E /* CompanionWispAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 4967591600B1678EA4946A0D /* CompanionWispAtlas.png */; };
+		5EB92A7253E41D09D6154000 /* CompanionCloverAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = C1020F1E75CE609B7D568CC5 /* CompanionCloverAtlas.png */; };
+		2B5EDCC839DCAC74BC7BDF77 /* CompanionTeddyAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 96ABB263DF6FFCFEC5263DF0 /* CompanionTeddyAtlas.png */; };
+		76A77BB60DE4D3314423540F /* CompanionMietteAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 28C65B5E37524B29C8C2CB75 /* CompanionMietteAtlas.png */; };
 		9E372DB4ADF2C6CB57A9D6D3 /* CompanionPuddingMotionWave.png in Resources */ = {isa = PBXBuildFile; fileRef = 8187F2A3283FDEE9090EFBB3 /* CompanionPuddingMotionWave.png */; };
 		9E76484F1DECE8B167D89F2D /* CompanionSproutMotionWave.png in Resources */ = {isa = PBXBuildFile; fileRef = 3BC91800FAA89549CD64B108 /* CompanionSproutMotionWave.png */; };
 		9EE0A6F93CF0C35FAF452413 /* EggHatchRippleStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 45483448B8BFD3F7C7EA7F27 /* EggHatchRippleStrip.png */; };
@@ -545,6 +567,13 @@
 		A87B98C1EA820331806AB464 /* CompanionMossMotionMoveRight.png in Resources */ = {isa = PBXBuildFile; fileRef = 391D9A5A25DBB03888D12793 /* CompanionMossMotionMoveRight.png */; };
 		A884EDA264A934D851CBBC8F /* CompanionPuffMotionWaiting.png in Resources */ = {isa = PBXBuildFile; fileRef = 0EEEFC93E2D858E423808997 /* CompanionPuffMotionWaiting.png */; };
 		A8E07BD4875DB30260215553 /* EggHatchCoconutStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 6B77EF9FFA3F4418AF93866A /* EggHatchCoconutStrip.png */; };
+		0710BEC5FF224D74A7DE8A15 /* EggHatchBaoStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = D002010A5896C23616163BEB /* EggHatchBaoStrip.png */; };
+		EDBC258DAFCD26C8DF3E6D14 /* EggHatchFrondStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 2C04975905845A8CA1A6F4AD /* EggHatchFrondStrip.png */; };
+		E6FDC5D7B009AF1B0DA1693B /* EggHatchPrickleStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 061D52208CFCD2268C312C0C /* EggHatchPrickleStrip.png */; };
+		38FCCA1BCB8572FF201E50E4 /* EggHatchWispStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = AFC854C2D58FDB098850102E /* EggHatchWispStrip.png */; };
+		7078BF576CC7E25F2A554B8E /* EggHatchCloverStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = E67B0DD36E1362EA13F0F0F6 /* EggHatchCloverStrip.png */; };
+		BDF69E2D174C7A70E6300E60 /* EggHatchTeddyStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = F42C856293F78EE193D1356A /* EggHatchTeddyStrip.png */; };
+		4C565060E7D94B71E0189F2A /* EggHatchMietteStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = F66657198203231CA3408EBE /* EggHatchMietteStrip.png */; };
 		A963CC5ABB8CF8B355ED3CCC /* EggCrackingStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = B53F4CFF67F9341E430229FC /* EggCrackingStrip.png */; };
 		A9CF27DBB18786CD10C62EF5 /* CompanionToastMotionJump.png in Resources */ = {isa = PBXBuildFile; fileRef = B25DC29B3CCC2D93A10F15D0 /* CompanionToastMotionJump.png */; };
 		AB7090DCB00087DD4662A3C3 /* CompanionCoffeeAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 67B3A86674FB4D0FF35C7ACF /* CompanionCoffeeAtlas.png */; };
@@ -596,6 +625,13 @@
 		B9EC26D3262724D32DB84EFA /* CompanionDuskMotionWave.png in Resources */ = {isa = PBXBuildFile; fileRef = 39138977DDEC3696010DF6A9 /* CompanionDuskMotionWave.png */; };
 		BA2EDDA614455E79A233224C /* CompanionLunaMotionThinking.png in Resources */ = {isa = PBXBuildFile; fileRef = 8EF5F201E0B2738F834C5AC2 /* CompanionLunaMotionThinking.png */; };
 		BB26C5C58FF9ADD4093851B0 /* EggHatchCoconutStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 6B77EF9FFA3F4418AF93866A /* EggHatchCoconutStrip.png */; };
+		771B6C545568B43CC66C8359 /* EggHatchBaoStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = D002010A5896C23616163BEB /* EggHatchBaoStrip.png */; };
+		F2C02C70D828708FF7BBB5F6 /* EggHatchFrondStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 2C04975905845A8CA1A6F4AD /* EggHatchFrondStrip.png */; };
+		8BAF47C0DF30FF56D4D36B10 /* EggHatchPrickleStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = 061D52208CFCD2268C312C0C /* EggHatchPrickleStrip.png */; };
+		65325801BE202EF0C7313006 /* EggHatchWispStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = AFC854C2D58FDB098850102E /* EggHatchWispStrip.png */; };
+		46E364B8F2DB5D8467ECECBF /* EggHatchCloverStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = E67B0DD36E1362EA13F0F0F6 /* EggHatchCloverStrip.png */; };
+		ECB61543435E7AE83BAF920E /* EggHatchTeddyStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = F42C856293F78EE193D1356A /* EggHatchTeddyStrip.png */; };
+		2632EF89D081FE58AC84F344 /* EggHatchMietteStrip.png in Resources */ = {isa = PBXBuildFile; fileRef = F66657198203231CA3408EBE /* EggHatchMietteStrip.png */; };
 		BB47861E5860F8545543914E /* CompanionLavenderMotionWave.png in Resources */ = {isa = PBXBuildFile; fileRef = 461FF12CD3EEAB5083F571B5 /* CompanionLavenderMotionWave.png */; };
 		BCB8D421BCB9DDAB9CC4F9D9 /* CompanionPuffMotionReviewing.png in Resources */ = {isa = PBXBuildFile; fileRef = 20D7D4732369A7A3DA9378F2 /* CompanionPuffMotionReviewing.png */; };
 		BD54B41DBBD00652CB8ED355 /* CompanionMossMotionJump.png in Resources */ = {isa = PBXBuildFile; fileRef = FDF895E93712C6F151AA011F /* CompanionMossMotionJump.png */; };
@@ -663,6 +699,13 @@
 		D075312657F892C436E289B2 /* CompanionSunnyMotionIdle.png in Resources */ = {isa = PBXBuildFile; fileRef = D4AE8CB21508276CE6F2D804 /* CompanionSunnyMotionIdle.png */; };
 		D0B078E189B4F3CA7908040C /* CompanionEmberMotionLookAround.png in Resources */ = {isa = PBXBuildFile; fileRef = B45EB2B720F24A2178C922CD /* CompanionEmberMotionLookAround.png */; };
 		D0CB7C9650E87416916577C5 /* CompanionCoconutTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = B20A9E432CB568B8BE911313 /* CompanionCoconutTouchAtlas.png */; };
+		924337733C80684E08FE3252 /* CompanionBaoTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = E2E94BD999CF9AA96CB0D58B /* CompanionBaoTouchAtlas.png */; };
+		9043D9EA1139BA6F199572C5 /* CompanionFrondTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 309E22F06A836AEF8DE831F1 /* CompanionFrondTouchAtlas.png */; };
+		42F49CAC045B1A07BC415867 /* CompanionPrickleTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = D38B1C4A22800D5F26E63828 /* CompanionPrickleTouchAtlas.png */; };
+		499402002B132C1D0E5A9180 /* CompanionWispTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 7ABE56ED520F42033B1143B7 /* CompanionWispTouchAtlas.png */; };
+		26A2F8AE5FEAFAC2F4C6E393 /* CompanionCloverTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = F0DE54914B9413607BB49DCA /* CompanionCloverTouchAtlas.png */; };
+		ACC9982D4DF15307163FD159 /* CompanionTeddyTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 011E0A66876DB29B608C891C /* CompanionTeddyTouchAtlas.png */; };
+		E437D9118E1578AA1C6D116F /* CompanionMietteTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 2B84C6CB93C2681C511BD98E /* CompanionMietteTouchAtlas.png */; };
 		D0DC3A959A13CAADBB477718 /* CompanionPetalMotionJump.png in Resources */ = {isa = PBXBuildFile; fileRef = 5D814DA8A00DB133D1ED3C8C /* CompanionPetalMotionJump.png */; };
 		D114A8B9EEBB24DB6A0BB906 /* CompanionDrizzleTouchAtlas.png in Resources */ = {isa = PBXBuildFile; fileRef = 98C6A5AE38AC3CB853BE2114 /* CompanionDrizzleTouchAtlas.png */; };
 		D16F4A2E087A03420B74A6EA /* CompanionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85964D08310238C28CA0E447 /* CompanionView.swift */; };
@@ -865,6 +908,13 @@
 		132C44A66E1EB4C72E6C8542 /* CompanionDuskTouchAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionDuskTouchAtlas.png; path = Resources/CompanionDuskTouchAtlas.png; sourceTree = "<group>"; };
 		13B7EADFFF780E595BADA84D /* CompanionTouchLayout.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CompanionTouchLayout.swift; path = Shared/CompanionTouchLayout.swift; sourceTree = "<group>"; };
 		13BE51C978E5D50C1170A88D /* CompanionCoconutAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionCoconutAtlas.png; path = Resources/CompanionCoconutAtlas.png; sourceTree = "<group>"; };
+		8286C39761F03756EB8BCBC5 /* CompanionBaoAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionBaoAtlas.png; path = Resources/CompanionBaoAtlas.png; sourceTree = "<group>"; };
+		686FFCF648A8A15212AFC290 /* CompanionFrondAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionFrondAtlas.png; path = Resources/CompanionFrondAtlas.png; sourceTree = "<group>"; };
+		8E0B25FDA22F902B82244E99 /* CompanionPrickleAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionPrickleAtlas.png; path = Resources/CompanionPrickleAtlas.png; sourceTree = "<group>"; };
+		252DDDBC2B71D473CB21D916 /* CompanionWispAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionWispAtlas.png; path = Resources/CompanionWispAtlas.png; sourceTree = "<group>"; };
+		9C57953108D5CE52EE1DA9B3 /* CompanionCloverAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionCloverAtlas.png; path = Resources/CompanionCloverAtlas.png; sourceTree = "<group>"; };
+		760F89F00F3CB0906E943C18 /* CompanionTeddyAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionTeddyAtlas.png; path = Resources/CompanionTeddyAtlas.png; sourceTree = "<group>"; };
+		FE8E69809EBF2B5855647C8E /* CompanionMietteAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionMietteAtlas.png; path = Resources/CompanionMietteAtlas.png; sourceTree = "<group>"; };
 		1467D0C9A3A9B0678DAC9291 /* CompanionBlueTouchAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionBlueTouchAtlas.png; path = Resources/CompanionBlueTouchAtlas.png; sourceTree = "<group>"; };
 		153608F797E808DE05C6077E /* CompanionDropletMotionLookAround.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionDropletMotionLookAround.png; path = Resources/CompanionDropletMotionLookAround.png; sourceTree = "<group>"; };
 		160FAC1F595C6C7A88BC5D9C /* CompanionOnionMotionJump.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionOnionMotionJump.png; path = Resources/CompanionOnionMotionJump.png; sourceTree = "<group>"; };
@@ -1013,6 +1063,13 @@
 		6AFC1D1BB4AFE9CC66E85B94 /* CompanionSproutMotionMoveRight.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionSproutMotionMoveRight.png; path = Resources/CompanionSproutMotionMoveRight.png; sourceTree = "<group>"; };
 		6B760A24DDD2FC872C74DAE2 /* CompanionMossMotionDisappointed.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionMossMotionDisappointed.png; path = Resources/CompanionMossMotionDisappointed.png; sourceTree = "<group>"; };
 		6B77EF9FFA3F4418AF93866A /* EggHatchCoconutStrip.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = EggHatchCoconutStrip.png; path = Resources/EggHatchCoconutStrip.png; sourceTree = "<group>"; };
+		D002010A5896C23616163BEB /* EggHatchBaoStrip.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = EggHatchBaoStrip.png; path = Resources/EggHatchBaoStrip.png; sourceTree = "<group>"; };
+		2C04975905845A8CA1A6F4AD /* EggHatchFrondStrip.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = EggHatchFrondStrip.png; path = Resources/EggHatchFrondStrip.png; sourceTree = "<group>"; };
+		061D52208CFCD2268C312C0C /* EggHatchPrickleStrip.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = EggHatchPrickleStrip.png; path = Resources/EggHatchPrickleStrip.png; sourceTree = "<group>"; };
+		AFC854C2D58FDB098850102E /* EggHatchWispStrip.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = EggHatchWispStrip.png; path = Resources/EggHatchWispStrip.png; sourceTree = "<group>"; };
+		E67B0DD36E1362EA13F0F0F6 /* EggHatchCloverStrip.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = EggHatchCloverStrip.png; path = Resources/EggHatchCloverStrip.png; sourceTree = "<group>"; };
+		F42C856293F78EE193D1356A /* EggHatchTeddyStrip.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = EggHatchTeddyStrip.png; path = Resources/EggHatchTeddyStrip.png; sourceTree = "<group>"; };
+		F66657198203231CA3408EBE /* EggHatchMietteStrip.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = EggHatchMietteStrip.png; path = Resources/EggHatchMietteStrip.png; sourceTree = "<group>"; };
 		6BAD709D3F8964FD18BB53F7 /* CompanionCoconutMotionJump.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionCoconutMotionJump.png; path = Resources/CompanionCoconutMotionJump.png; sourceTree = "<group>"; };
 		6BC251424DE8924CC2693BE8 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = Shared/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		6BFCC0EB3B8BF165832CB684 /* CompanionCoconutMotionMoveLeft.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionCoconutMotionMoveLeft.png; path = Resources/CompanionCoconutMotionMoveLeft.png; sourceTree = "<group>"; };
@@ -1121,6 +1178,13 @@
 		B14434793EA1F641BDA46B14 /* CompanionAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionAtlas.png; path = Resources/CompanionAtlas.png; sourceTree = "<group>"; };
 		B1BB9454CAA2EA098DF2285B /* CompanionNimbusMotionMoveRight.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionNimbusMotionMoveRight.png; path = Resources/CompanionNimbusMotionMoveRight.png; sourceTree = "<group>"; };
 		B20A9E432CB568B8BE911313 /* CompanionCoconutTouchAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionCoconutTouchAtlas.png; path = Resources/CompanionCoconutTouchAtlas.png; sourceTree = "<group>"; };
+		E2E94BD999CF9AA96CB0D58B /* CompanionBaoTouchAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionBaoTouchAtlas.png; path = Resources/CompanionBaoTouchAtlas.png; sourceTree = "<group>"; };
+		309E22F06A836AEF8DE831F1 /* CompanionFrondTouchAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionFrondTouchAtlas.png; path = Resources/CompanionFrondTouchAtlas.png; sourceTree = "<group>"; };
+		D38B1C4A22800D5F26E63828 /* CompanionPrickleTouchAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionPrickleTouchAtlas.png; path = Resources/CompanionPrickleTouchAtlas.png; sourceTree = "<group>"; };
+		7ABE56ED520F42033B1143B7 /* CompanionWispTouchAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionWispTouchAtlas.png; path = Resources/CompanionWispTouchAtlas.png; sourceTree = "<group>"; };
+		F0DE54914B9413607BB49DCA /* CompanionCloverTouchAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionCloverTouchAtlas.png; path = Resources/CompanionCloverTouchAtlas.png; sourceTree = "<group>"; };
+		011E0A66876DB29B608C891C /* CompanionTeddyTouchAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionTeddyTouchAtlas.png; path = Resources/CompanionTeddyTouchAtlas.png; sourceTree = "<group>"; };
+		2B84C6CB93C2681C511BD98E /* CompanionMietteTouchAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionMietteTouchAtlas.png; path = Resources/CompanionMietteTouchAtlas.png; sourceTree = "<group>"; };
 		B25DC29B3CCC2D93A10F15D0 /* CompanionToastMotionJump.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionToastMotionJump.png; path = Resources/CompanionToastMotionJump.png; sourceTree = "<group>"; };
 		B3BED48F64231033995EAF4F /* CompanionDrizzleMotionDisappointed.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionDrizzleMotionDisappointed.png; path = Resources/CompanionDrizzleMotionDisappointed.png; sourceTree = "<group>"; };
 		B45EB2B720F24A2178C922CD /* CompanionEmberMotionLookAround.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionEmberMotionLookAround.png; path = Resources/CompanionEmberMotionLookAround.png; sourceTree = "<group>"; };
@@ -1203,6 +1267,7 @@
 		DE95E93504AC4F16CEBCA47A /* CompanionCoffeeMotionDisappointed.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionCoffeeMotionDisappointed.png; path = Resources/CompanionCoffeeMotionDisappointed.png; sourceTree = "<group>"; };
 		DF1CE9AD273220FDB7A50EEA /* EggHatchPebbleStrip.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = EggHatchPebbleStrip.png; path = Resources/EggHatchPebbleStrip.png; sourceTree = "<group>"; };
 		DF5BD1BA9C557E19E140D591 /* MoodMotion */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; name = MoodMotion; path = Resources/MoodMotion; sourceTree = "<group>"; };
+		7A0A3DC2F925B8E510B48BD7 /* MoodPoses */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; name = MoodPoses; path = Resources/MoodPoses; sourceTree = "<group>"; };
 		DFA33B0751EC3A5676B3BC29 /* FriendLinks.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FriendLinks.swift; path = Shared/FriendLinks.swift; sourceTree = "<group>"; };
 		DFF4DA76E25B9AA10156EBF7 /* CompanionMossMotionWave.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionMossMotionWave.png; path = Resources/CompanionMossMotionWave.png; sourceTree = "<group>"; };
 		E004D50DAB488C3BC6AB4333 /* CompanionLavenderMotionThinking.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionLavenderMotionThinking.png; path = Resources/CompanionLavenderMotionThinking.png; sourceTree = "<group>"; };
@@ -1223,6 +1288,13 @@
 		EA2C0C43961C030ADCCF88E9 /* CompanionTwinkleAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionTwinkleAtlas.png; path = Resources/CompanionTwinkleAtlas.png; sourceTree = "<group>"; };
 		EA3293759DF9CAFCCBA619C8 /* CompanionBonsaiMotionJump.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionBonsaiMotionJump.png; path = Resources/CompanionBonsaiMotionJump.png; sourceTree = "<group>"; };
 		EAE96E49EBE884EBF870B2D0 /* CompanionCoconutAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionCoconutAtlas.png; path = Resources/CompanionCoconutAtlas.png; sourceTree = "<group>"; };
+		C43B780FE4DB371C579240B4 /* CompanionBaoAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionBaoAtlas.png; path = Resources/CompanionBaoAtlas.png; sourceTree = "<group>"; };
+		8D468D533A9D68C59488667F /* CompanionFrondAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionFrondAtlas.png; path = Resources/CompanionFrondAtlas.png; sourceTree = "<group>"; };
+		63D0ABB9A890829ACDF4F497 /* CompanionPrickleAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionPrickleAtlas.png; path = Resources/CompanionPrickleAtlas.png; sourceTree = "<group>"; };
+		4967591600B1678EA4946A0D /* CompanionWispAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionWispAtlas.png; path = Resources/CompanionWispAtlas.png; sourceTree = "<group>"; };
+		C1020F1E75CE609B7D568CC5 /* CompanionCloverAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionCloverAtlas.png; path = Resources/CompanionCloverAtlas.png; sourceTree = "<group>"; };
+		96ABB263DF6FFCFEC5263DF0 /* CompanionTeddyAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionTeddyAtlas.png; path = Resources/CompanionTeddyAtlas.png; sourceTree = "<group>"; };
+		28C65B5E37524B29C8C2CB75 /* CompanionMietteAtlas.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionMietteAtlas.png; path = Resources/CompanionMietteAtlas.png; sourceTree = "<group>"; };
 		EB2EECE1C78ADF26DC018189 /* CompanionSunnyMotionMoveRight.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionSunnyMotionMoveRight.png; path = Resources/CompanionSunnyMotionMoveRight.png; sourceTree = "<group>"; };
 		EB8E95539187426EEAC2103D /* CompanionSunnyMotionLookAround.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionSunnyMotionLookAround.png; path = Resources/CompanionSunnyMotionLookAround.png; sourceTree = "<group>"; };
 		EBD12AF637B2B2EAB8E2F966 /* CompanionPuffMotionMoveLeft.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; name = CompanionPuffMotionMoveLeft.png; path = Resources/CompanionPuffMotionMoveLeft.png; sourceTree = "<group>"; };
@@ -1341,6 +1413,13 @@
 				5BBA140C495B2A64B4E1B829 /* CompanionBowlingAtlas.png */,
 				A6399C78622B47D10E1B9EF9 /* CompanionBubbleAtlas.png */,
 				13BE51C978E5D50C1170A88D /* CompanionCoconutAtlas.png */,
+				8286C39761F03756EB8BCBC5 /* CompanionBaoAtlas.png */,
+				686FFCF648A8A15212AFC290 /* CompanionFrondAtlas.png */,
+				8E0B25FDA22F902B82244E99 /* CompanionPrickleAtlas.png */,
+				252DDDBC2B71D473CB21D916 /* CompanionWispAtlas.png */,
+				9C57953108D5CE52EE1DA9B3 /* CompanionCloverAtlas.png */,
+				760F89F00F3CB0906E943C18 /* CompanionTeddyAtlas.png */,
+				FE8E69809EBF2B5855647C8E /* CompanionMietteAtlas.png */,
 				67B3A86674FB4D0FF35C7ACF /* CompanionCoffeeAtlas.png */,
 				007FC0602F3780485B612719 /* CompanionCumulusAtlas.png */,
 				11F40498573F09A94B366D19 /* CompanionDrizzleAtlas.png */,
@@ -1371,6 +1450,13 @@
 				658FF73CC1D073066E995B8F /* CompanionBowlingAtlas.png */,
 				4BC016FA39225157E6081F72 /* CompanionBubbleAtlas.png */,
 				EAE96E49EBE884EBF870B2D0 /* CompanionCoconutAtlas.png */,
+				C43B780FE4DB371C579240B4 /* CompanionBaoAtlas.png */,
+				8D468D533A9D68C59488667F /* CompanionFrondAtlas.png */,
+				63D0ABB9A890829ACDF4F497 /* CompanionPrickleAtlas.png */,
+				4967591600B1678EA4946A0D /* CompanionWispAtlas.png */,
+				C1020F1E75CE609B7D568CC5 /* CompanionCloverAtlas.png */,
+				96ABB263DF6FFCFEC5263DF0 /* CompanionTeddyAtlas.png */,
+				28C65B5E37524B29C8C2CB75 /* CompanionMietteAtlas.png */,
 				F645417BEC6E7138C1CD7192 /* CompanionCoffeeAtlas.png */,
 				A41211E5450F16CF004BE7B0 /* CompanionCumulusAtlas.png */,
 				72F3BC9065D157D913174891 /* CompanionDrizzleAtlas.png */,
@@ -1422,6 +1508,13 @@
 				78623B44AB438A01FB92A9C3 /* CompanionTwinkleTouchAtlas.png */,
 				010C0E40110FE8B9887BEFE5 /* CompanionBowlingTouchAtlas.png */,
 				B20A9E432CB568B8BE911313 /* CompanionCoconutTouchAtlas.png */,
+				E2E94BD999CF9AA96CB0D58B /* CompanionBaoTouchAtlas.png */,
+				309E22F06A836AEF8DE831F1 /* CompanionFrondTouchAtlas.png */,
+				D38B1C4A22800D5F26E63828 /* CompanionPrickleTouchAtlas.png */,
+				7ABE56ED520F42033B1143B7 /* CompanionWispTouchAtlas.png */,
+				F0DE54914B9413607BB49DCA /* CompanionCloverTouchAtlas.png */,
+				011E0A66876DB29B608C891C /* CompanionTeddyTouchAtlas.png */,
+				2B84C6CB93C2681C511BD98E /* CompanionMietteTouchAtlas.png */,
 				C1AB7BD7895F8AAD47EC0A79 /* CompanionCoffeeTouchAtlas.png */,
 				7855C0BA4CA5CFBA7E09A76E /* CompanionStormTouchAtlas.png */,
 				13B7EADFFF780E595BADA84D /* CompanionTouchLayout.swift */,
@@ -1755,8 +1848,16 @@
 				061520891A5B16A3E9A36614 /* EggHatchBowlingStrip.png */,
 				ED58E4FC6D8CD6F19A66495E /* EggHatchCoffeeStrip.png */,
 				6B77EF9FFA3F4418AF93866A /* EggHatchCoconutStrip.png */,
+				D002010A5896C23616163BEB /* EggHatchBaoStrip.png */,
+				2C04975905845A8CA1A6F4AD /* EggHatchFrondStrip.png */,
+				061D52208CFCD2268C312C0C /* EggHatchPrickleStrip.png */,
+				AFC854C2D58FDB098850102E /* EggHatchWispStrip.png */,
+				E67B0DD36E1362EA13F0F0F6 /* EggHatchCloverStrip.png */,
+				F42C856293F78EE193D1356A /* EggHatchTeddyStrip.png */,
+				F66657198203231CA3408EBE /* EggHatchMietteStrip.png */,
 				DFA33B0751EC3A5676B3BC29 /* FriendLinks.swift */,
 				DF5BD1BA9C557E19E140D591 /* MoodMotion */,
+				7A0A3DC2F925B8E510B48BD7 /* MoodPoses */,
 			);
 			sourceTree = "<group>";
 		};
@@ -1839,6 +1940,13 @@
 				7ED2BA69AC79B41B4ED9CD95 /* CompanionBowlingAtlas.png in Resources */,
 				0A42F2F09F2EABFF912BD97E /* CompanionBubbleAtlas.png in Resources */,
 				139BB9FBA98A40A3B49C0BC1 /* CompanionCoconutAtlas.png in Resources */,
+				B6A68871F53ED3E1D9641D66 /* CompanionBaoAtlas.png in Resources */,
+				4833F23454EB97B94E3AB13D /* CompanionFrondAtlas.png in Resources */,
+				F60F8F8183421112FBA82682 /* CompanionPrickleAtlas.png in Resources */,
+				10D2F148295742FA3CDE722B /* CompanionWispAtlas.png in Resources */,
+				3D6242051FF1B25B9E85C00C /* CompanionCloverAtlas.png in Resources */,
+				2ACEA42F9EE3CF8A1482E17C /* CompanionTeddyAtlas.png in Resources */,
+				8B1FA39335210E802931542D /* CompanionMietteAtlas.png in Resources */,
 				AB7090DCB00087DD4662A3C3 /* CompanionCoffeeAtlas.png in Resources */,
 				DDEF431C41E4CB4C7A2E0CB9 /* CompanionCumulusAtlas.png in Resources */,
 				CBC3BB8887095985907596CF /* CompanionDrizzleAtlas.png in Resources */,
@@ -1890,6 +1998,13 @@
 				3AAA0ECD073782005240D938 /* CompanionTwinkleTouchAtlas.png in Resources */,
 				EA3FCC759C3A43F591EC183F /* CompanionBowlingTouchAtlas.png in Resources */,
 				D0CB7C9650E87416916577C5 /* CompanionCoconutTouchAtlas.png in Resources */,
+				924337733C80684E08FE3252 /* CompanionBaoTouchAtlas.png in Resources */,
+				9043D9EA1139BA6F199572C5 /* CompanionFrondTouchAtlas.png in Resources */,
+				42F49CAC045B1A07BC415867 /* CompanionPrickleTouchAtlas.png in Resources */,
+				499402002B132C1D0E5A9180 /* CompanionWispTouchAtlas.png in Resources */,
+				26A2F8AE5FEAFAC2F4C6E393 /* CompanionCloverTouchAtlas.png in Resources */,
+				ACC9982D4DF15307163FD159 /* CompanionTeddyTouchAtlas.png in Resources */,
+				E437D9118E1578AA1C6D116F /* CompanionMietteTouchAtlas.png in Resources */,
 				11FCCDCA2CE07390E7670AC6 /* CompanionCoffeeTouchAtlas.png in Resources */,
 				823810411A139259B930C408 /* CompanionStormTouchAtlas.png in Resources */,
 				54628AB9C083C40BD00D8009 /* EggWakeAtlas.png in Resources */,
@@ -2217,7 +2332,15 @@
 				09550248BE0921708F12015B /* EggHatchBowlingStrip.png in Resources */,
 				9D4AEC6C37FAEF3E39762F33 /* EggHatchCoffeeStrip.png in Resources */,
 				A8E07BD4875DB30260215553 /* EggHatchCoconutStrip.png in Resources */,
+				0710BEC5FF224D74A7DE8A15 /* EggHatchBaoStrip.png in Resources */,
+				EDBC258DAFCD26C8DF3E6D14 /* EggHatchFrondStrip.png in Resources */,
+				E6FDC5D7B009AF1B0DA1693B /* EggHatchPrickleStrip.png in Resources */,
+				38FCCA1BCB8572FF201E50E4 /* EggHatchWispStrip.png in Resources */,
+				7078BF576CC7E25F2A554B8E /* EggHatchCloverStrip.png in Resources */,
+				BDF69E2D174C7A70E6300E60 /* EggHatchTeddyStrip.png in Resources */,
+				4C565060E7D94B71E0189F2A /* EggHatchMietteStrip.png in Resources */,
 				9B0AA83E6571A013847BDA72 /* MoodMotion in Resources */,
+				D9E44A29D238A1B9E0D9EDBA /* MoodPoses in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -2232,6 +2355,13 @@
 				D902AECCA39DC713FB299126 /* CompanionBowlingAtlas.png in Resources */,
 				17EF499678B0678BA9FDCA1D /* CompanionBubbleAtlas.png in Resources */,
 				9DECFCCA4FCD3B06B86BB9BB /* CompanionCoconutAtlas.png in Resources */,
+				C490C7BEFC71FC763295D727 /* CompanionBaoAtlas.png in Resources */,
+				EE36C645EFDDAD293FC8E858 /* CompanionFrondAtlas.png in Resources */,
+				2589F7A01B14C5740A3D29D5 /* CompanionPrickleAtlas.png in Resources */,
+				82430F454AE0077B2EC80B4E /* CompanionWispAtlas.png in Resources */,
+				5EB92A7253E41D09D6154000 /* CompanionCloverAtlas.png in Resources */,
+				2B5EDCC839DCAC74BC7BDF77 /* CompanionTeddyAtlas.png in Resources */,
+				76A77BB60DE4D3314423540F /* CompanionMietteAtlas.png in Resources */,
 				8712FD2AD96026FFB2FD7EA8 /* CompanionCoffeeAtlas.png in Resources */,
 				046EBD0A9DA59D10B7142B90 /* CompanionCumulusAtlas.png in Resources */,
 				3BD2F1D0D8B26C9ABF924759 /* CompanionDrizzleAtlas.png in Resources */,
@@ -2281,6 +2411,13 @@
 				C3D2E24529EBF8686167AC97 /* CompanionTwinkleTouchAtlas.png in Resources */,
 				128889F5DEE5C1E56B112207 /* CompanionBowlingTouchAtlas.png in Resources */,
 				3E4D2CD31F52E7489AA3E456 /* CompanionCoconutTouchAtlas.png in Resources */,
+				E85A2A489AA0C573CF7FCBF3 /* CompanionBaoTouchAtlas.png in Resources */,
+				57628653F27BA51D71C669EC /* CompanionFrondTouchAtlas.png in Resources */,
+				75B1464D648A7AA1F724C5B2 /* CompanionPrickleTouchAtlas.png in Resources */,
+				B0AEF54205B36272A423E5E9 /* CompanionWispTouchAtlas.png in Resources */,
+				7FCEEE6F9EAFDC7C744E1888 /* CompanionCloverTouchAtlas.png in Resources */,
+				113211F0AE01CADAC33EED6A /* CompanionTeddyTouchAtlas.png in Resources */,
+				D6CE500ED143E7D2AC6038F9 /* CompanionMietteTouchAtlas.png in Resources */,
 				0702FE50BCA28F8BBA69E0C0 /* CompanionCoffeeTouchAtlas.png in Resources */,
 				C090BA70ED5D41C6CC4D3C66 /* CompanionStormTouchAtlas.png in Resources */,
 				1F7DA4318F4B96E4DC2C0A70 /* EggWakeAtlas.png in Resources */,
@@ -2608,6 +2745,13 @@
 				944D90E8088EA554CCF3F3FA /* EggHatchBowlingStrip.png in Resources */,
 				2912516825A5F3A56CC988C5 /* EggHatchCoffeeStrip.png in Resources */,
 				BB26C5C58FF9ADD4093851B0 /* EggHatchCoconutStrip.png in Resources */,
+				771B6C545568B43CC66C8359 /* EggHatchBaoStrip.png in Resources */,
+				F2C02C70D828708FF7BBB5F6 /* EggHatchFrondStrip.png in Resources */,
+				8BAF47C0DF30FF56D4D36B10 /* EggHatchPrickleStrip.png in Resources */,
+				65325801BE202EF0C7313006 /* EggHatchWispStrip.png in Resources */,
+				46E364B8F2DB5D8467ECECBF /* EggHatchCloverStrip.png in Resources */,
+				ECB61543435E7AE83BAF920E /* EggHatchTeddyStrip.png in Resources */,
+				2632EF89D081FE58AC84F344 /* EggHatchMietteStrip.png in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -2682,7 +2826,7 @@
 				INFOPLIST_FILE = Dots/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
-				MARKETING_VERSION = 1.0.3;
+				MARKETING_VERSION = 1.0.4;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jasonmiller.dots;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = NO;
@@ -2705,7 +2849,7 @@
 				INFOPLIST_FILE = DotsWidget/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
-				MARKETING_VERSION = 1.0.3;
+				MARKETING_VERSION = 1.0.4;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jasonmiller.dots.widget;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -2789,7 +2933,7 @@
 				INFOPLIST_FILE = DotsWidget/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
-				MARKETING_VERSION = 1.0.3;
+				MARKETING_VERSION = 1.0.4;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jasonmiller.dots.widget;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -2867,7 +3011,7 @@
 				INFOPLIST_FILE = Dots/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
-				MARKETING_VERSION = 1.0.3;
+				MARKETING_VERSION = 1.0.4;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jasonmiller.dots;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = NO;

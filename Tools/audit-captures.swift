@@ -8,7 +8,7 @@ let expected = [
     "low": ["coco", "low"],
     "friends": ["your little circle", "sam"],
     "widget": ["lock screen preview"],
-    "collection": ["dotling collection", "little by little", "6 of 29", "next hatch"],
+    "collection": ["dotling collection", "little by little", "6 of 36", "next hatch"],
     "hatch": ["warm the shell"],
     "name": ["meet coco"],
     "profile": ["your profile", "coco"]

@@ -1,0 +1,43 @@
+{
+  "tool": "Built-in image generator",
+  "styleReference": "../../CollectionMotion/v001/blue/reference.png",
+  "common": "Make an original new Dotlings iPhone companion portrait. Use the first image as a style reference for the family resemblance: same velvety extremely short fine nap, glossy dark cocoa eyes with a single tiny studio catchlight, no white sclera, soft rosy cheeks, sweet tiny mouth. Full-body single squishy collectible pet, both eyes visible, softly flattened base, broadly rounded silhouette, simple face that reads at 48 pixels. Give this specific pet its own entirely different color and shape. No blue top curl unless requested. Gentle diffuse daylight, front-on slightly above eye level, enough tonal contrast to read on cream or purple UI. Square composition, centered complete silhouette, 10% clear margin on every side. Transparent PNG, isolated, no backdrop, cast shadow, lettering, logos or sticker border. Character brief: ",
+  "characters": [
+    {
+      "id": "bao",
+      "name": "Bao",
+      "brief": "An ivory steamed bao dumpling; make six big dough pleats twisting into one pinched crown. Gently plump low dome, warm peach shadow in the folds; no basket or extra food."
+    },
+    {
+      "id": "plant",
+      "name": "Frond",
+      "brief": "A living rounded speckled ivory planter with the face on the POT. An abundant but tidy fan of bright fern-green succulent rosettes grows directly out of its open rim. Two little empty arms resting at sides. Use the pot photo for the planter shape and foliage. Absolutely no guitar, instrument, strap or anything in its hands."
+    },
+    {
+      "id": "cactus",
+      "name": "Prickle",
+      "brief": "A soft plump sage-green prickly pear. Main rounded oval pad IS its fuzzy body, with widely spaced clusters of tiny cream embroidered dots, a shorter paddle arm on one side and a higher paddle on the other, one small coral-pink flower on the raised paddle. No pot or sharp needles."
+    },
+    {
+      "id": "ghost",
+      "name": "Wisp",
+      "brief": "A friendly miniature moon-white ghost with the silhouette of the illustrated ghost reference: round dome, two drooping mitten-like side nubs, three soft scallops along the floating hem, a whisper of icy blue along its underside. Give it velvety volume and Dotling eyes. No spooky holes, legs or dark outline."
+    },
+    {
+      "id": "bunny",
+      "name": "Clover",
+      "brief": "A tiny buttercream bunny based on the bunny drawing: squat pear silhouette, two short rounded ears with peach-pink centers, one ear tips slightly inward. Tiny paws cuddle a single miniature apricot carrot with sage leaf tips against the lower tummy. Planted pillowy footless base; little soft x nose-mouth detail."
+    },
+    {
+      "id": "teddy",
+      "name": "Teddy",
+      "brief": "A tiny cinnamon-brown teddy bear. A compact plump, almost head-and-body-in-one plush shape, pair of small round teddy ears, oat-colored oval muzzle, small cocoa embroidered nose above a tiny smile, two little rounded side arms. No clothes, bow, belly button, dangling legs or props."
+    },
+    {
+      "id": "macaron",
+      "name": "Miette",
+      "brief": "A single raspberry-pink French macaron sandwich resting horizontally as a squat oval character, one upper pillowy pink shell with the face on it, a visible pale vanilla buttercream stripe and lower shell with softly ruffled baked edges. Slightly oblique front view just enough to see the domed top. Petite attached pink arm nubs. No sprinkles, berries, plates, decoration or other cookies.",
+      "revision": "Recolor only Miette's raspberry-pink macaron shells and tiny attached arms to a much lighter, delicate pastel ballet-slipper blush pink, strawberry-milk pink (#F7CBD5 in midtones), with gentle pale rose shadows. Keep the identical Dotling silhouette, squat proportions, frontal pose, very short fuzzy fabric, dark cocoa eyes and highlights, smile, visibly rosier cheeks, vanilla buttercream filling, ruffled edges, transparent cutout and framing. No other design changes, scenery, shadow on floor, accessories or text."
+    }
+  ]
+}

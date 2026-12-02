@@ -25,7 +25,7 @@ shared = Dir[File.join(root, 'Shared/*.swift')].sort.map { |path| project.main_g
     s['CODE_SIGN_STYLE'] = 'Automatic'
     s['ICLOUD_CONTAINER_ENVIRONMENT'] = configuration.name == 'Release' ? 'Production' : 'Development'
     s['APS_ENVIRONMENT'] = configuration.name == 'Release' ? 'production' : 'development' if folder == 'Dots'
-    s['MARKETING_VERSION'] = '1.0.3'
+    s['MARKETING_VERSION'] = '1.0.4'
     s['CURRENT_PROJECT_VERSION'] = '1'
     s['TARGETED_DEVICE_FAMILY'] = '1'
     s['SUPPORTS_MACCATALYST'] = 'NO'
@@ -42,6 +42,11 @@ project.files.select { |file| file.path&.end_with?('Foundation.framework') }.eac
 end
 app.resources_build_phase.add_file_reference(project.main_group.new_file('Dots/Assets.xcassets'))
 app.resources_build_phase.add_file_reference(project.main_group.new_file('Brand/Fonts/Nunito-ExtraBold.ttf'))
+%w[MoodMotion MoodPoses].each do |folder|
+  reference = project.main_group.new_file("Resources/#{folder}")
+  reference.last_known_file_type = 'folder'
+  app.resources_build_phase.add_file_reference(reference)
+end
 app.add_dependency(widget)
 embed = app.new_copy_files_build_phase('Embed App Extensions')
 embed.dst_subfolder_spec = '13'
