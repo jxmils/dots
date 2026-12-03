@@ -29,6 +29,7 @@ swiftc -typecheck -parse-as-library "${IOS[@]}" ${FLAGS[@]+"${FLAGS[@]}"} Shared
 echo '== Plists and project'
 plutil -lint Dots/Info.plist DotsWidget/Info.plist Dots/*.entitlements DotsWidget/*.entitlements Dots.xcodeproj/project.pbxproj
 python3 Tools/check-sprite-build.py
+"${DOTLINGS_ART_PYTHON:-python3}" Tools/check-character-identity.py
 echo '== Behavior and artwork checks'
 swiftc -parse-as-library "${IOS[@]}" ${FLAGS[@]+"${FLAGS[@]}"} Shared/*.swift Dots/RestoreBudget.swift Dots/CircleModel.swift Tests/main.swift -o "$TMP/checks"
 "$TMP/checks"

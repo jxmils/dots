@@ -17,6 +17,11 @@ jobs:
           xc=$(ls -d /Applications/Xcode_26.*.app | sort -V | tail -1)
           sudo xcode-select -s "$xc"
           xcodebuild -version
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install image decoder for character checks
+        run: python3 -m pip install Pillow==11.3.0
       - name: Check behavior and artwork on the headless runner
         run: |
           set -o pipefail
@@ -74,7 +79,7 @@ jobs:
     env:
       APPLE_TEAM_ID: ${{ vars.APPLE_TEAM_ID || 'KY3DU2D7QL' }}
       APPLE_APP_ID: ${{ vars.APPLE_APP_ID || '6825127572' }}
-      APPLE_APP_VERSION: '1.0.4'
+      APPLE_APP_VERSION: '1.0.5'
       APP_STORE_CONNECT_KEY_ID: ${{ secrets.APP_STORE_CONNECT_KEY_ID }}
       APP_STORE_CONNECT_ISSUER_ID: ${{ secrets.APP_STORE_CONNECT_ISSUER_ID }}
       PYTHONDONTWRITEBYTECODE: '1'

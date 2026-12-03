@@ -1,6 +1,6 @@
 # Character artwork and playback
 
-The app uses transparent 2D PNG sprites for all 29 companions, all nine moods and all 12 egg stages.
+The app uses transparent 2D PNG sprites for all 36 companions, all nine moods and all 12 egg stages.
 Home, friend details, profile, collection, hatching and widgets share `CompanionArt` and `CompanionView`.
 There is no live 3D character view or model resource in either target. App identifiers, saved names,
 owned pets, mood choices, sharing, widgets, streak rewards and lifetime restores keep their existing format.
@@ -32,6 +32,8 @@ disappointed, waiting, thinking, reviewing, and a 16-direction look sequence. Th
 The older Dusk trial is preserved for provenance. Widgets display still images.
 
 Sick, Studious and Working Out occupy the third row of each character’s mood atlas. Sick holds a thermometer at the mouth. Studious wears reading glasses and holds an open book. Working Out wears a headband and holds a pair of small dumbbells. All three use the same resting scale, gestures and timing as the other moods. Their movements are painted with the matching props throughout. Exact prompts and export settings are in `Art/MoodPortraits/v001/`.
+
+The seven December companions use the [approved-portrait workflow](../Art/NewCompanions/December-2026/README.md). Each mood, gesture and hatch starts with the same character. The build checks the decoded eye pixels and silhouette against the approved portrait before signing. The older 29 companions retain their original artwork.
 
 ## Interaction
 

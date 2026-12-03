@@ -99,9 +99,9 @@ bundled = set()
 for name in recipe["names"]:
     kind = name.lower()
     entry = records[kind]
-    assert set(entry["sources"]) == {f"{name}-{m}.png" for m in [*recipe["moods"], "hatch", "reveal"]}
-    for source, digest in entry["sources"].items():
-        assert hashlib.sha256((season / "PoseSources" / source).read_bytes()).hexdigest() == digest
+    assert entry["reference"] == hashlib.sha256((season / f"{name}.png").read_bytes()).hexdigest()
+    assert entry["accessories"] == hashlib.sha256((season / "Accessories.png").read_bytes()).hexdigest()
+    assert entry["shell"] == hashlib.sha256((season / "OpenShell.png").read_bytes()).hexdigest()
     sprites = {f"MoodPoses/{kind}-{m}-{i}.webp" for m in recipe["moods"] for i in range(1,20)}
     stills = {f"Companion{name}Atlas.png", f"Companion{name}TouchAtlas.png", f"EggHatch{name}Strip.png"}
     assert set(entry["files"]) == sprites | stills

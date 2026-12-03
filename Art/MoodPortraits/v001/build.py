@@ -15,6 +15,11 @@ CELL = 512
 def export_pose(path):
     with Image.open(path) as source:
         rgba = source.convert("RGBA")
+    return register_portrait(rgba)
+
+
+def register_portrait(rgba, canvas=(CELL, CELL), envelope=(480, 462), baseline=488):
+    """Place one complete portrait on a fixed canvas without stretching."""
     alpha = rgba.getchannel("A")
     min_alpha, max_alpha = alpha.getextrema()
     if min_alpha > 3 or max_alpha < 245:
@@ -25,9 +30,9 @@ def export_pose(path):
     x, y, right, bottom = bounds
     portrait = rgba.crop((max(0, x - 3), max(0, y - 3),
                           min(rgba.width, right + 3), min(rgba.height, bottom + 3)))
-    portrait.thumbnail((480, 462), Image.Resampling.LANCZOS)
-    cell = Image.new("RGBA", (CELL, CELL))
-    cell.paste(portrait, ((CELL - portrait.width) // 2, 488 - portrait.height))
+    portrait.thumbnail(envelope, Image.Resampling.LANCZOS)
+    cell = Image.new("RGBA", canvas)
+    cell.paste(portrait, ((canvas[0] - portrait.width) // 2, baseline - portrait.height))
     return cell
 
 
