@@ -1,0 +1,4293 @@
+{
+  "bao": {
+    "activity": {
+      "disappointed": {
+        "source": "07055ac2ef5e887f14dd8a9fc30cc43dae8f96b25a2a1aa42b386c3d10b47400",
+        "strips": {
+          "bao-sick-disappointed.webp": "0e18d229df491eccedbfc2517efc8fd26fde618f90eda15e0d1c289ced553f5b",
+          "bao-studious-disappointed.webp": "4e0e2b171d5d9968388852225ac213c0c933aa7c8c4c3c5ad6941a11a760410e",
+          "bao-workingOut-disappointed.webp": "dc577f600e0a07bcae0e3cb81812b2d89ca29245167c6840d87d253cc095f086"
+        }
+      },
+      "idle": {
+        "source": "2891a44b506b8c7ce576dce9500953c439efeac66fe0ec252faa054998fec622",
+        "strips": {
+          "bao-sick-idle.webp": "fab9fbbe22beb59d2851a1f2aede0555f4b42c63fc4981c6a66a4eca07ad8b64",
+          "bao-studious-idle.webp": "967d12986e52cf4c8383760436be02489850caaaf3659c887e6ffcb10380f534",
+          "bao-workingOut-idle.webp": "9ed7d81706b8ef98ee3498f0c3592de6249e70a81972962605d3fa6e4e082336"
+        }
+      },
+      "jump": {
+        "source": "536a9fb104f1e10868309e9dff04a07ff17ead84ab0a3a5000c57d69fd65e2bc",
+        "strips": {
+          "bao-sick-jump.webp": "e54361ee474a9d2ef1acab6a59bc6d62774b5dee9c8b23bbf5c291a2e7ea88c3",
+          "bao-studious-jump.webp": "50bf3b25fbaffd4f1ea05b7dec95d1c330ecd8a3b99ad98b5067a96313aaf124",
+          "bao-workingOut-jump.webp": "d6254c53034d0c2f632b85faac420ee380f8c997fdfbddb71fca5135015f8c3a"
+        }
+      },
+      "lookAround": {
+        "source": "1bfa116851a8234f0883101fc3c1cec0e5882a40da4160db7d18eba8f051ebcd",
+        "strips": {
+          "bao-sick-lookAround.webp": "aeaed4d84497b684e8a334c770a2fc06ac3a5a6c7d8f40acfc6bba6fbae921b1",
+          "bao-studious-lookAround.webp": "729a82d927767cc53dde6198952b153e4f5219fd162648fb211ab412f41bb9f1",
+          "bao-workingOut-lookAround.webp": "e39bd33cdd4a06ca417e61c7726eec3745b25ab2ec067b7e269db064815ce42f"
+        }
+      },
+      "lookDiagonal": {
+        "source": "c629a4e858f2b8dbbc64dd204bb2450412e63aefd9011dd031c86beb54a1acbc",
+        "strips": {
+          "bao-sick-lookDiagonal.webp": "7b856f2fa33c1813c20b69e3a3ab2a6cd1a9881118ec1a448437dc8cdf002136",
+          "bao-studious-lookDiagonal.webp": "91560fdbf1e87bb34b2f245d702870f6e57fc341d01b741cb1e0daf316f0e800",
+          "bao-workingOut-lookDiagonal.webp": "13d8723f29398c39e176197612109f232ea1a02c14e99d3c3d50163c1e7a588a"
+        }
+      },
+      "moveLeft": {
+        "source": "6e82ebc19256a2150bc7ede9fad3a60587b27e7531b92459a94653f86a056dac",
+        "strips": {
+          "bao-sick-moveLeft.webp": "ff3a6efed320ae71c726aadca2313f0d17b45872c9c9583eeb1aa4df92d4494e",
+          "bao-studious-moveLeft.webp": "0323da33d6189b93e305ada55c618919c6caf586b37d3ccaa1f43abe0c115b01",
+          "bao-workingOut-moveLeft.webp": "58abdc4a74ccb8550cebe1ec54b025fdd9ee135481e8d6c435217a95149be3f5"
+        }
+      },
+      "moveRight": {
+        "source": "87973f025d51dff07c1bc7232fa7f7f4b623dc37e38408ea8864cf166fc5b8bc",
+        "strips": {
+          "bao-sick-moveRight.webp": "9e879438dce38d5b7ccb1273186e7886e56efbf3fd735db9febda4c643d151d2",
+          "bao-studious-moveRight.webp": "c673aa307e293d44168f606d9b14e90cdf633be37e85c60fa2f9243c5246facb",
+          "bao-workingOut-moveRight.webp": "2f38ee6237dc79163068079ab5ae03006d5954d3d47066e511ee8e5a11101d5a"
+        }
+      },
+      "reviewing": {
+        "source": "6f214abf4239cd224b04213e3dd987cd2dae1fce451c4a58e689640bf14e1c69",
+        "strips": {
+          "bao-sick-reviewing.webp": "5853b302ce2b8c2139f60837b08b6e877bfa28d0a585c4ee0c7ed4ee79c6ef5a",
+          "bao-studious-reviewing.webp": "4dbd0850691bbd985894a654b70a12acbe61ef95b8bef5a90e315d6e65e56b1d",
+          "bao-workingOut-reviewing.webp": "d01858b19dd8cf020ebae5dd746a7bc50153901bddfc82b1d71d78cfa3e25f82"
+        }
+      },
+      "thinking": {
+        "source": "22554c926fa6245cd904087e768b1444144dc27f8e918824d1e567d0ab843890",
+        "strips": {
+          "bao-sick-thinking.webp": "d5080b6a3fc54810b0036f85848275eec2bfac41f1d4ea2131501154a5466e08",
+          "bao-studious-thinking.webp": "9efc24ed6424298fa5c12949b2e85df990edafcf195da06f045d86159ce5ca74",
+          "bao-workingOut-thinking.webp": "ba85bec01fbe1b8f3dbf4bedb3bc4f198106461109689bf259bfd020f88cf7f1"
+        }
+      },
+      "waiting": {
+        "source": "dfa0e2a2b3dbd719b1f9431c98aa6940bcd0f42d2dc305205c940d752193b7e0",
+        "strips": {
+          "bao-sick-waiting.webp": "8f1a0376178a90176122c92caea73771f5de274a8b47f2ccdd5c53daf4c55141",
+          "bao-studious-waiting.webp": "ca8f7fdbbbd9b9a4fff236383afe9c3456680a08314f75fdd5806e331b9e9522",
+          "bao-workingOut-waiting.webp": "55515eb598efbdd96395b07c765ca0e86e3795207512ad85aa83d379c14864db"
+        }
+      },
+      "wave": {
+        "source": "733c075175af29040d3a898401ef606303d6b19caf1b924070a21c5022179e12",
+        "strips": {
+          "bao-sick-wave.webp": "2f82f53d62a6fbcbe9934bc4b3fa18aa9d6cbda6d901f8a4c1dc34a8d143c867",
+          "bao-studious-wave.webp": "521506fc981b6069b19e648149cb51c45725050ca42b48aa959d37c9530b5176",
+          "bao-workingOut-wave.webp": "ac188512a0320f7068fd2acd24b708e4406fa9dd9dcc2a87d3f2edcff2007827"
+        }
+      }
+    },
+    "atlas": "130704ffb74e108fb7d224a866c356a16f0cbafbeb841788111bbcfcf5219f65",
+    "standard": {
+      "disappointed": {
+        "bounds": [
+          [
+            50,
+            300,
+            248,
+            464
+          ],
+          [
+            317,
+            300,
+            516,
+            464
+          ],
+          [
+            584,
+            300,
+            782,
+            464
+          ],
+          [
+            851,
+            300,
+            1050,
+            464
+          ],
+          [
+            1119,
+            300,
+            1317,
+            464
+          ],
+          [
+            1386,
+            300,
+            1585,
+            464
+          ],
+          [
+            1653,
+            300,
+            1852,
+            464
+          ],
+          [
+            1921,
+            299,
+            2120,
+            464
+          ]
+        ],
+        "scale": 1.6280487804878048,
+        "source_sha256": "6a4de4543e8c7f39871db462b89da394d0337722c3f0429b7641a28085457ea9"
+      },
+      "hop": {
+        "bounds": [
+          [
+            72,
+            271,
+            374,
+            520
+          ],
+          [
+            496,
+            292,
+            801,
+            522
+          ],
+          [
+            925,
+            194,
+            1228,
+            439
+          ],
+          [
+            1351,
+            250,
+            1656,
+            491
+          ],
+          [
+            1786,
+            271,
+            2091,
+            520
+          ]
+        ],
+        "scale": 1.062295081967213,
+        "source_sha256": "e069a92b1e27a48645b6ce4aece0966da9d4f345196c970db810868640625729"
+      },
+      "idle": {
+        "bounds": [
+          [
+            53,
+            274,
+            322,
+            490
+          ],
+          [
+            414,
+            274,
+            680,
+            490
+          ],
+          [
+            772,
+            274,
+            1040,
+            490
+          ],
+          [
+            1132,
+            274,
+            1399,
+            490
+          ],
+          [
+            1491,
+            274,
+            1758,
+            490
+          ],
+          [
+            1851,
+            274,
+            2118,
+            490
+          ]
+        ],
+        "scale": 1.204460966542751,
+        "source_sha256": "4844fbbd72448a6be39944fd0e0760ff12a3202c034b443cec50f7bd325c7e55"
+      },
+      "look-first": {
+        "bounds": [
+          [
+            28,
+            263,
+            243,
+            448
+          ],
+          [
+            298,
+            263,
+            511,
+            448
+          ],
+          [
+            567,
+            263,
+            780,
+            448
+          ],
+          [
+            835,
+            263,
+            1049,
+            448
+          ],
+          [
+            1105,
+            263,
+            1318,
+            448
+          ],
+          [
+            1374,
+            263,
+            1588,
+            448
+          ],
+          [
+            1644,
+            263,
+            1858,
+            448
+          ],
+          [
+            1914,
+            263,
+            2128,
+            448
+          ]
+        ],
+        "scale": 1.479224376731302,
+        "source_sha256": "2605e1a44d14840dc5d5f1aeb2e8da7ae947b1c909656a0f3fbd72f41b5b037e"
+      },
+      "look-second": {
+        "bounds": [
+          [
+            45,
+            288,
+            250,
+            464
+          ],
+          [
+            315,
+            288,
+            520,
+            464
+          ],
+          [
+            585,
+            288,
+            788,
+            464
+          ],
+          [
+            853,
+            288,
+            1057,
+            464
+          ],
+          [
+            1111,
+            288,
+            1315,
+            464
+          ],
+          [
+            1376,
+            288,
+            1581,
+            463
+          ],
+          [
+            1646,
+            288,
+            1850,
+            464
+          ],
+          [
+            1914,
+            288,
+            2119,
+            464
+          ]
+        ],
+        "scale": 1.479224376731302,
+        "source_sha256": "2ee940ba92de590e4615f78cda72a160d09c567abc41734a18b20f1c52078760"
+      },
+      "move-left": {
+        "bounds": [
+          [
+            44,
+            290,
+            247,
+            462
+          ],
+          [
+            312,
+            306,
+            519,
+            463
+          ],
+          [
+            577,
+            292,
+            779,
+            464
+          ],
+          [
+            846,
+            290,
+            1050,
+            462
+          ],
+          [
+            1111,
+            290,
+            1314,
+            462
+          ],
+          [
+            1380,
+            306,
+            1588,
+            463
+          ],
+          [
+            1647,
+            292,
+            1849,
+            464
+          ],
+          [
+            1916,
+            290,
+            2119,
+            462
+          ]
+        ],
+        "scale": 1.552325581395349,
+        "source_sha256": "2eaab92f0d1fd3277775afa2b3ea8821f9aabe6beac60ba01b4791f1809437fa"
+      },
+      "move-right": {
+        "bounds": [
+          [
+            48,
+            293,
+            245,
+            459
+          ],
+          [
+            313,
+            306,
+            510,
+            461
+          ],
+          [
+            579,
+            292,
+            778,
+            461
+          ],
+          [
+            845,
+            290,
+            1044,
+            459
+          ],
+          [
+            1112,
+            293,
+            1310,
+            459
+          ],
+          [
+            1378,
+            306,
+            1576,
+            461
+          ],
+          [
+            1645,
+            292,
+            1843,
+            461
+          ],
+          [
+            1911,
+            290,
+            2109,
+            458
+          ]
+        ],
+        "scale": 1.598802395209581,
+        "source_sha256": "1f97625a19dac3059b6295d7024d3cb88dcf965f33ea21da08807f32e83c2fdb"
+      },
+      "reviewing": {
+        "bounds": [
+          [
+            56,
+            282,
+            326,
+            496
+          ],
+          [
+            411,
+            274,
+            679,
+            497
+          ],
+          [
+            765,
+            274,
+            1034,
+            497
+          ],
+          [
+            1119,
+            276,
+            1389,
+            497
+          ],
+          [
+            1473,
+            268,
+            1744,
+            495
+          ],
+          [
+            1832,
+            274,
+            2103,
+            497
+          ]
+        ],
+        "scale": 1.1955719557195572,
+        "source_sha256": "e1dded228ef328a8d6c5dbc94f4d0ffe334ca6ae01a9016b90a77ac155e85980"
+      },
+      "thinking": {
+        "bounds": [
+          [
+            56,
+            265,
+            329,
+            494
+          ],
+          [
+            408,
+            266,
+            678,
+            493
+          ],
+          [
+            766,
+            264,
+            1041,
+            494
+          ],
+          [
+            1124,
+            265,
+            1399,
+            494
+          ],
+          [
+            1488,
+            266,
+            1758,
+            493
+          ],
+          [
+            1838,
+            264,
+            2112,
+            494
+          ]
+        ],
+        "scale": 1.165938864628821,
+        "source_sha256": "147ac7d2cc0579c1404012309d251092e57784c6abc4d4f89a8b4a3dc4101690"
+      },
+      "waiting": {
+        "bounds": [
+          [
+            57,
+            265,
+            318,
+            478
+          ],
+          [
+            419,
+            265,
+            678,
+            479
+          ],
+          [
+            776,
+            265,
+            1037,
+            479
+          ],
+          [
+            1131,
+            261,
+            1394,
+            478
+          ],
+          [
+            1490,
+            263,
+            1748,
+            479
+          ],
+          [
+            1850,
+            261,
+            2112,
+            479
+          ]
+        ],
+        "scale": 1.231939163498099,
+        "source_sha256": "2f5e9ec61c1e7c0516ca8a8da508a8569457f64d65c06056420e052393453afa"
+      },
+      "wave": {
+        "bounds": [
+          [
+            88,
+            212,
+            458,
+            516
+          ],
+          [
+            637,
+            201,
+            1010,
+            515
+          ],
+          [
+            1181,
+            194,
+            1552,
+            512
+          ],
+          [
+            1719,
+            212,
+            2088,
+            516
+          ]
+        ],
+        "scale": 0.8640776699029126,
+        "source_sha256": "754f90958e46e3cb0a188b83f0a4d069863406f1ce99a7d92cac0afdc0434b1b"
+      }
+    },
+    "standard_strips": {
+      "CompanionBaoMotionDisappointed.png": "02d3e1eddd4ecb257767967fbc238a7b9deb1e88cf11ba7a40b64d8fd2ec5a78",
+      "CompanionBaoMotionIdle.png": "9c8ad092019308cc6c9897582007bafff13e1f390010bf019ecbfae2efe4e9b5",
+      "CompanionBaoMotionJump.png": "9058128664f2e28c37c56189ff69f4d82bc6ebc96094201fb81ee480ec40d069",
+      "CompanionBaoMotionLookAround.png": "586d29f8b9c15c49570bcb30b40d9a23e16f6a4baa848d80c66b2807d3ac5ad9",
+      "CompanionBaoMotionMoveLeft.png": "f88daf8839bb58784de4aba62a27cc8aa819bb1a701e82a86adb661f59dfca3b",
+      "CompanionBaoMotionMoveRight.png": "5aaa7b232c64e2da02760020d6154e48f09037ba281f979f57bf1e50178c1302",
+      "CompanionBaoMotionReviewing.png": "41a35512ba4c839f9b69ad833091b5d4fbaf85786cc6022ade2f51334a2d3b9c",
+      "CompanionBaoMotionThinking.png": "03f16607330d1dde31c2d85f504e0314b2e436b3b1228f15e0f3baf993b76047",
+      "CompanionBaoMotionWaiting.png": "95e2899510c510e53508bfabcf42442a777fedec4e2bd7d18eafbf5bacac02d8",
+      "CompanionBaoMotionWave.png": "b531b16b5920e14135087b142489ed9f8018f90d288c26c65a1022ab401f773c"
+    },
+    "workout_rgba": "5bf60606c78efd6317e6be73be199eb00c06b97d2e96d445da807d3cd37007a1",
+    "workout_source": "ccd71807842132074ecb4aaeffdd0750f1e4fe5bf713def9270e10a85f1d0a80"
+  },
+  "clover": {
+    "activity": {
+      "disappointed": {
+        "source": "8d671c66ce82852c08880749decbb7701a6977ae60bee38e6a54626153aa3383",
+        "strips": {
+          "clover-sick-disappointed.webp": "6ffddd38a413b9b67e54b935d8de382d50c36100e87775cc12479c5ede0e93ea",
+          "clover-studious-disappointed.webp": "28f092f59b1fdae5e8033074be8019be012709080bdbd747ec52b6c3a7a61ece",
+          "clover-workingOut-disappointed.webp": "acbacf5011b8e72590c54b5ce04adaaa552e310772a3c5da7e354526ed431aae"
+        }
+      },
+      "idle": {
+        "source": "64fff75b377041c99658a3aee64194c60e08c483546f7e5469fc6a6a633e3832",
+        "strips": {
+          "clover-sick-idle.webp": "ed5f0531c1beace010089a28fae210fac17a2a28b5c0eb3b99eb04ef25f81ac7",
+          "clover-studious-idle.webp": "9ba9fe4c4676a80a752cd9033a38522a699b9df6a3f989a0ae0f626736e4dcd2",
+          "clover-workingOut-idle.webp": "b17501a2fe0f621d8f9d6ca797e948b71037f40f9540ea9ad1a0304978ed6de6"
+        }
+      },
+      "jump": {
+        "source": "205c3fafe21780353de21b64e6949f9f8f6058852f0afa20409f93d6b392b524",
+        "strips": {
+          "clover-sick-jump.webp": "64be82b19785fefc4223af4317c79560d188b6878512dea8abde58a29a5c6842",
+          "clover-studious-jump.webp": "c74eed6f5925a81c10819ba410d5e065402216d715cacafc0bf5799bb293e918",
+          "clover-workingOut-jump.webp": "e006a969f89a308107e19328d4b4872f997179244774986b1f00dd44694ef18e"
+        }
+      },
+      "lookAround": {
+        "source": "a7a1e4f971ccc0f6e67378d85b264b4ace0c11596dcb95057344ec14b06c6881",
+        "strips": {
+          "clover-sick-lookAround.webp": "4d8f749e78c14afce66228e0f672e10c4c3b89380b039fa2782a8011224bebeb",
+          "clover-studious-lookAround.webp": "7d98820e5825dbde6f88f8209fb248cf18bc3e02b331929fa079c09c7eb414bf",
+          "clover-workingOut-lookAround.webp": "cd65a7879561f3a70da54d3b5e3b803237e61e711872d888773055a538ece5c0"
+        }
+      },
+      "lookDiagonal": {
+        "source": "e5bbc7ab9d1e67cfa5cb7a8f3cf643b56ca8fcffdbe18fc508b8c72dfa81c2eb",
+        "strips": {
+          "clover-sick-lookDiagonal.webp": "9e7c53e518121d67dbd65124cd1a4a694c593a18b3a183319fb2f5e874e8c7e3",
+          "clover-studious-lookDiagonal.webp": "73651d5f5691d9544b597483d75703e17f8dcd8244ca7f3d7017c9159024637c",
+          "clover-workingOut-lookDiagonal.webp": "50230b2f11a483e48441e77770147cf0f3f061066629c058a485f218d21c2e96"
+        }
+      },
+      "moveLeft": {
+        "source": "093200e2fe3cd41e27b61fd49329c3ef0c46d14fb60e86d1c5508f2dc83342ee",
+        "strips": {
+          "clover-sick-moveLeft.webp": "68143b12d75c8723bf8546a2518583e692d1255bae37b5b941139ffd7c8f1ba4",
+          "clover-studious-moveLeft.webp": "d570d957a72d68ec36d41bceeab6fcce9020d98dc269cffd3baa68f9101bc010",
+          "clover-workingOut-moveLeft.webp": "0aad0aceab5f6b0ca3a9bfa3a8ea0240f5960be0710b174efb8df305fe9a3657"
+        }
+      },
+      "moveRight": {
+        "source": "bb42f478b8feb7ee0ab3c767a0ec886e5cb4a273ca5385ad4a618cb2a5666222",
+        "strips": {
+          "clover-sick-moveRight.webp": "184c19f73a0601945cd83e65cd6782b99e86414e28f3d19f7de5df1c619d1b0e",
+          "clover-studious-moveRight.webp": "f2894be1911e0d3e677ef81dd786b92bf2c4d8bd268a75d38411c172b5b664cd",
+          "clover-workingOut-moveRight.webp": "1823466db7fceb339bb5937835070550592daafd3fb408a344812a4115e848bb"
+        }
+      },
+      "reviewing": {
+        "source": "38d2cad63232fda2b39be69a7a9acd0ffc2216a3ccb9d43710a7de3d9aaebfad",
+        "strips": {
+          "clover-sick-reviewing.webp": "6d1b4ad51bd9b26bf47bdf49d1ff1057c59007ed6d49f5caba2aa15677703fed",
+          "clover-studious-reviewing.webp": "f22a5bd71a573bca5aa9d5f5ae437980fc81d8b5c8e81f45e81fe927853e4ae9",
+          "clover-workingOut-reviewing.webp": "0c81d95917ef97bbe582dae01ceb4718a455ce938bba5e8af8f4eeecbadc2ebb"
+        }
+      },
+      "thinking": {
+        "source": "d1db05baaaabf4b96f1206525e87dc603011ea4526c4ac14ffabe61701cc49f1",
+        "strips": {
+          "clover-sick-thinking.webp": "31922cd6560440933225dd23dcf0e6f7683f0e8a120fbdd36f0ceb32c7add8e5",
+          "clover-studious-thinking.webp": "fa2de4e51cbda889b984949788eb69c2e2d206264c2011fb23d3c0bbb07eb947",
+          "clover-workingOut-thinking.webp": "04f12f103aa2864b7e5f6bcf48ce2987260ec5b4afab19763cebb09a534b1910"
+        }
+      },
+      "waiting": {
+        "source": "462655271c9abca61aa8bd5ab4ef1c369fa00a97e84273a3cf7fcfe27804ff59",
+        "strips": {
+          "clover-sick-waiting.webp": "08a564244d3427d2fbf11b929c7ee9657f91094b9c8245806d393e91c022e4fb",
+          "clover-studious-waiting.webp": "4496b8c94adf468853825069daea37c1229bbcab2b3be2c2171cdcb35af49efe",
+          "clover-workingOut-waiting.webp": "b582a6f504b970da9c02b23b235c40b2d32d908c9079ec3cacfb6f1f0718fa58"
+        }
+      },
+      "wave": {
+        "source": "4a304b93034288d4f4c38ee296bd52a9467e807f1e789cefcc90cbc9e6b8ddb1",
+        "strips": {
+          "clover-sick-wave.webp": "dea6d5b478a9d6ffb8fabd5467e6340005952db7f4c293f6ff2585c6037fe4bc",
+          "clover-studious-wave.webp": "9d4e6c2cb8c031bc989642cdbbe1854901714196022e5af93c89025179edce54",
+          "clover-workingOut-wave.webp": "28e718cb71e7bd86db4c70825abf7e4d6460dcb0727e331b5eb8dda427c86808"
+        }
+      }
+    },
+    "atlas": "1564a366a0199bf0f5af11b1e678f0f7542060682c706e719079bd4c7112c1ba",
+    "standard": {
+      "disappointed": {
+        "bounds": [
+          [
+            43,
+            251,
+            234,
+            475
+          ],
+          [
+            313,
+            258,
+            507,
+            475
+          ],
+          [
+            586,
+            261,
+            779,
+            475
+          ],
+          [
+            857,
+            267,
+            1050,
+            475
+          ],
+          [
+            1129,
+            267,
+            1322,
+            475
+          ],
+          [
+            1401,
+            256,
+            1593,
+            475
+          ],
+          [
+            1673,
+            251,
+            1864,
+            475
+          ],
+          [
+            1944,
+            252,
+            2135,
+            475
+          ]
+        ],
+        "scale": 1.365979381443299,
+        "source_sha256": "a28b0ba6a16912120af068204409ea2461b6e3b297dc946beb005d3b87d4c83c"
+      },
+      "hop": {
+        "bounds": [
+          [
+            97,
+            237,
+            371,
+            560
+          ],
+          [
+            510,
+            261,
+            789,
+            567
+          ],
+          [
+            933,
+            172,
+            1210,
+            487
+          ],
+          [
+            1360,
+            227,
+            1637,
+            533
+          ],
+          [
+            1793,
+            238,
+            2068,
+            561
+          ]
+        ],
+        "scale": 0.9498069498069498,
+        "source_sha256": "cb9477a94bedd151dc29dfdcb2c4ec9f356f70613311ccb4550cc52fdcc36c5b"
+      },
+      "idle": {
+        "bounds": [
+          [
+            81,
+            224,
+            322,
+            507
+          ],
+          [
+            434,
+            220,
+            676,
+            505
+          ],
+          [
+            788,
+            224,
+            1030,
+            507
+          ],
+          [
+            1143,
+            224,
+            1384,
+            507
+          ],
+          [
+            1497,
+            224,
+            1739,
+            507
+          ],
+          [
+            1851,
+            224,
+            2093,
+            507
+          ]
+        ],
+        "scale": 1.0950413223140496,
+        "source_sha256": "968ec787a66cfdf54531bce017276fa3b7931ed168ce2725d9f4b1bb441702f9"
+      },
+      "look-first": {
+        "bounds": [
+          [
+            43,
+            234,
+            241,
+            475
+          ],
+          [
+            316,
+            234,
+            511,
+            475
+          ],
+          [
+            586,
+            234,
+            781,
+            475
+          ],
+          [
+            856,
+            234,
+            1051,
+            475
+          ],
+          [
+            1125,
+            234,
+            1321,
+            475
+          ],
+          [
+            1396,
+            234,
+            1590,
+            475
+          ],
+          [
+            1665,
+            234,
+            1860,
+            475
+          ],
+          [
+            1935,
+            234,
+            2130,
+            475
+          ]
+        ],
+        "scale": 1.3383838383838385,
+        "source_sha256": "3adab01bc5e02092357fcc6670201d34cf4e0ee1066e499c9e0aacdd2a3ed989"
+      },
+      "look-second": {
+        "bounds": [
+          [
+            42,
+            264,
+            238,
+            493
+          ],
+          [
+            312,
+            264,
+            508,
+            493
+          ],
+          [
+            582,
+            264,
+            779,
+            493
+          ],
+          [
+            853,
+            264,
+            1050,
+            493
+          ],
+          [
+            1124,
+            264,
+            1321,
+            493
+          ],
+          [
+            1394,
+            264,
+            1591,
+            493
+          ],
+          [
+            1664,
+            264,
+            1861,
+            493
+          ],
+          [
+            1936,
+            265,
+            2133,
+            493
+          ]
+        ],
+        "scale": 1.3451776649746192,
+        "source_sha256": "d4a4e9d61d132018e5bb4e3c094d65ed9a4a8fdd097f7f8c62369e5e016de1cf"
+      },
+      "move-left": {
+        "bounds": [
+          [
+            51,
+            280,
+            229,
+            481
+          ],
+          [
+            310,
+            265,
+            497,
+            481
+          ],
+          [
+            584,
+            265,
+            765,
+            481
+          ],
+          [
+            853,
+            265,
+            1035,
+            481
+          ],
+          [
+            1121,
+            280,
+            1299,
+            481
+          ],
+          [
+            1380,
+            265,
+            1568,
+            481
+          ],
+          [
+            1652,
+            265,
+            1837,
+            481
+          ],
+          [
+            1925,
+            265,
+            2107,
+            481
+          ]
+        ],
+        "scale": 1.4095744680851063,
+        "source_sha256": "35a8c6d85dd3cc439ee5ce9ce2f20cdfd4811620c4e3c96e01949b64f6a67033"
+      },
+      "move-right": {
+        "bounds": [
+          [
+            47,
+            259,
+            240,
+            484
+          ],
+          [
+            306,
+            273,
+            505,
+            486
+          ],
+          [
+            573,
+            258,
+            776,
+            483
+          ],
+          [
+            856,
+            259,
+            1048,
+            483
+          ],
+          [
+            1125,
+            259,
+            1318,
+            484
+          ],
+          [
+            1383,
+            274,
+            1583,
+            486
+          ],
+          [
+            1650,
+            259,
+            1854,
+            482
+          ],
+          [
+            1934,
+            259,
+            2126,
+            484
+          ]
+        ],
+        "scale": 1.2990196078431373,
+        "source_sha256": "37e4a3e43bedda0bef81316d45669eae73157f8ecebaf69d521047d1770ead5b"
+      },
+      "reviewing": {
+        "bounds": [
+          [
+            83,
+            254,
+            326,
+            530
+          ],
+          [
+            439,
+            239,
+            681,
+            531
+          ],
+          [
+            779,
+            247,
+            1019,
+            530
+          ],
+          [
+            1137,
+            239,
+            1382,
+            531
+          ],
+          [
+            1494,
+            265,
+            1737,
+            531
+          ],
+          [
+            1848,
+            239,
+            2090,
+            531
+          ]
+        ],
+        "scale": 1.0816326530612246,
+        "source_sha256": "6945764c95544e15902cf1a2f8995012ab25a820e2344d11703cf00046c39864"
+      },
+      "thinking": {
+        "bounds": [
+          [
+            68,
+            225,
+            328,
+            530
+          ],
+          [
+            408,
+            226,
+            666,
+            529
+          ],
+          [
+            772,
+            231,
+            1028,
+            530
+          ],
+          [
+            1123,
+            229,
+            1379,
+            530
+          ],
+          [
+            1480,
+            228,
+            1736,
+            530
+          ],
+          [
+            1847,
+            229,
+            2105,
+            530
+          ]
+        ],
+        "scale": 1.0192307692307692,
+        "source_sha256": "77deac7d3e1291b20ebf20165e827069a446b61222904b01ab78dc7d0deba360"
+      },
+      "waiting": {
+        "bounds": [
+          [
+            75,
+            239,
+            308,
+            516
+          ],
+          [
+            427,
+            239,
+            660,
+            516
+          ],
+          [
+            786,
+            239,
+            1019,
+            515
+          ],
+          [
+            1142,
+            236,
+            1376,
+            515
+          ],
+          [
+            1497,
+            236,
+            1730,
+            515
+          ],
+          [
+            1859,
+            236,
+            2093,
+            515
+          ]
+        ],
+        "scale": 1.1324786324786325,
+        "source_sha256": "f8144175c901254e1d554910912ac3e90ee9d517f2457ec451be7f3e64f5fc25"
+      },
+      "wave": {
+        "bounds": [
+          [
+            101,
+            170,
+            451,
+            585
+          ],
+          [
+            644,
+            170,
+            993,
+            585
+          ],
+          [
+            1187,
+            170,
+            1536,
+            585
+          ],
+          [
+            1730,
+            170,
+            2080,
+            585
+          ]
+        ],
+        "scale": 0.7571428571428571,
+        "source_sha256": "6728c0769709aff5b4eb1036f78c000f8599e597fa8800d8465f539bb26919fe"
+      }
+    },
+    "standard_strips": {
+      "CompanionCloverMotionDisappointed.png": "56ea38f34a6c55f0b4d070f300b94dfaff58ebc84c6876a6f6ff43b1a4863418",
+      "CompanionCloverMotionIdle.png": "bb8bb7297816f9bea8b4fad1ac103d3413ad5fdfcee25611c46a5736e33181c6",
+      "CompanionCloverMotionJump.png": "db7404cf3f77c99d6d3ba3d24318dbe670eea5a8fcaf4d5936af842ca33eb241",
+      "CompanionCloverMotionLookAround.png": "7539390becb96a1522389c89b196d06f93d3bf5e49abd5dc875930edb16216c7",
+      "CompanionCloverMotionMoveLeft.png": "6cfaeee64298baa9f43350c3c3102baf92a1bf0c308e56577067189e5f0b6705",
+      "CompanionCloverMotionMoveRight.png": "e24fe1ac99886a735b62f300a5a5b5782b438ad7ac7e88fcbf2be8d6ae926cc4",
+      "CompanionCloverMotionReviewing.png": "0f8d7797e4669f4f626c87dbfc4baee7a1f0fb03b01923c2d71e7af29bbbd0b0",
+      "CompanionCloverMotionThinking.png": "49823997fac4939dfaf0678f20fae2ba6694e1f3eb434ec0fbba7edbe33754b7",
+      "CompanionCloverMotionWaiting.png": "e47ea3ede2d3ddb8850c7b8c11c70ccf68d93da6bfd0bca6ac6d3463a1e3b272",
+      "CompanionCloverMotionWave.png": "0d9bedd8c9df6d8955e3bcd03ac14372b885510bd9454bbe54034def3f165064"
+    },
+    "workout_rgba": "45548aa0a857dd55b84e56b36158fa44b08d15836a123deae38a4c8dd0bf2762",
+    "workout_source": "1b5c64dd1594861e4440ec255063f43b8daeb82094114ecfdc214bc52773c549"
+  },
+  "frond": {
+    "activity": {
+      "disappointed": {
+        "source": "f08b57b997186faf8bb951bc02bcf1c0d67044ffdc794412715a526064c179f1",
+        "strips": {
+          "frond-sick-disappointed.webp": "280c7ee273bf511be8741945039a42038308438950d647d33723c02526926e4e",
+          "frond-studious-disappointed.webp": "9b8a5c5dfc863264cafffe8c7a1f02a9e6c4b3971d345ea2d713398ba7f66703",
+          "frond-workingOut-disappointed.webp": "46065f8cf23a88c593153b7f92305240f15514c7ea09b31a4a92dd405e5f7a08"
+        }
+      },
+      "idle": {
+        "source": "79a946479a21fce595c404c88d354d51b0bb00a66e7b3cf415ab0f3dcbf37476",
+        "strips": {
+          "frond-sick-idle.webp": "43cec83113c5ef4d9f71bec95b01b049fe2c50aa7384bb2749296612b43ca8ac",
+          "frond-studious-idle.webp": "198aee84c3048ad497d87c5d8caa9a320b6d10593c1d77d18f10e84332c2912a",
+          "frond-workingOut-idle.webp": "b2ddb1c19dc6d0c40189523369bf4330b673beb151736567b09091acb66aaa85"
+        }
+      },
+      "jump": {
+        "source": "84d063ec3dea7ecfabbccefbfe41a1f063bcd8962ab3d3260f41b084438b3e16",
+        "strips": {
+          "frond-sick-jump.webp": "9bdc3bdde1c5f90ccb8d0f296834cf399177ba3234dc2ac2de299fd7a9ba0f53",
+          "frond-studious-jump.webp": "49f2302ea048ffe770b2ad382b46b0f2324d30ba2397a5dac029e13fc33c5131",
+          "frond-workingOut-jump.webp": "e2ff286f8d11e98cf9a276a4601e82378d1e9eeeb75be42c60c31f4278e20ed8"
+        }
+      },
+      "lookAround": {
+        "source": "b42a57c1d5ca2386f6c1350e5fbbc1b6b017fb8d6fcf13e6821851929e14dd37",
+        "strips": {
+          "frond-sick-lookAround.webp": "8d64d90a0119ea65fdc06ff499a256033784cd0a438505735d4c6c951d2eef3e",
+          "frond-studious-lookAround.webp": "9af1e3b1831c70e1ba5476bc88152c5d90bb796a82d9496cbfeca9d523a99cea",
+          "frond-workingOut-lookAround.webp": "85966bfa54d1191a6fdbf615514288100852bce985b4c4f020180381a8d45f93"
+        }
+      },
+      "lookDiagonal": {
+        "source": "6645e06080f9de1e6d660a2af2f1d350136e3cb286c5da45c31d6d501bac52f3",
+        "strips": {
+          "frond-sick-lookDiagonal.webp": "742ce953e1bcde5e6f98f435b8aa125ea99bc7db4c8d20be4d7bb5e228eb72ef",
+          "frond-studious-lookDiagonal.webp": "701bbf2f5ec8d7704d8c55e8e510fa624fe8b0363b665fcc0b3a09f36d40f8fc",
+          "frond-workingOut-lookDiagonal.webp": "83c7be93dc181d500a567a657fd9009116f2f0f8b3f7067129947c41d1942f7d"
+        }
+      },
+      "moveLeft": {
+        "source": "09497e2edf3fd146abd812f65864382e16e1a07d2f7ca7924d359ed0f3235ca0",
+        "strips": {
+          "frond-sick-moveLeft.webp": "22055abd4fd4c4f4e0777a5092481eeb3bffcd9688e7ce94bb4fe6ee5d00afd5",
+          "frond-studious-moveLeft.webp": "413d0e6751dee06c45c0971de665da8e7377eac80c069b6c169d6fc094768377",
+          "frond-workingOut-moveLeft.webp": "4fb2aa30d90bc6566f3117ca754345f80242636a29c7e5d3e8058c2693652639"
+        }
+      },
+      "moveRight": {
+        "source": "cd86801c4db36c876ed6bae27424cecd6bdc3eec285cbf809047237db9d371b0",
+        "strips": {
+          "frond-sick-moveRight.webp": "e35064526fdaceab10bf900a341c51fc009ca3ad69e079dbf361c00a1cb05887",
+          "frond-studious-moveRight.webp": "3a2b05edb04e197647d3394f6b8afb0ec64ef50f578d7722a6248cd82c6c393a",
+          "frond-workingOut-moveRight.webp": "7ffd28885a22bfb20fd8821465cf6c47ba1f3aa6032cb44a44f17b8a4ac2ff74"
+        }
+      },
+      "reviewing": {
+        "source": "75c61068cfc0f3a58538b7b33fca81024d0a71378288315768cd61201d135c45",
+        "strips": {
+          "frond-sick-reviewing.webp": "6f533021a8f948bd2b13b06b278393b4e908657242a026ac37c4f241b1f4d16b",
+          "frond-studious-reviewing.webp": "27310b230f4074a4da2c81524ba2039a5c7ad912561b8c7fd680f5189213820f",
+          "frond-workingOut-reviewing.webp": "91f10dc08307f3627d402c81cbd13937a9931b03bb7f45e42d8a5cc45fcf65d3"
+        }
+      },
+      "thinking": {
+        "source": "428c55a75f9ed1a49585ec3fcc526eb7e51168bede5cb6bde4a895e538845ec9",
+        "strips": {
+          "frond-sick-thinking.webp": "2c19af980d0474b2f5e4b6e0d7bcf111f57772a85b735b6f9cf2d2573993d22b",
+          "frond-studious-thinking.webp": "477fc535cf28cd4435a5d525637d20cd08f2496d4d0d8826463787df7d0e82f5",
+          "frond-workingOut-thinking.webp": "e5f98533684e5d96e3d7186e8d6f7934cf77e0fb220deffb8fb29d09fe02b52b"
+        }
+      },
+      "waiting": {
+        "source": "a754acf29b9b09985fa18cdd130bd088f3a126e38c9dc58fbefd409b47829bda",
+        "strips": {
+          "frond-sick-waiting.webp": "c7492c6da152a4869bb7b11b2b1d728744f4640df17ae0ef22da3081802c5b67",
+          "frond-studious-waiting.webp": "ccad6dae65f48e2ccb0d435244d360106f8dbf43440e539d563e000d229a7309",
+          "frond-workingOut-waiting.webp": "0b0163faeab7a651d5cb8b95dd2e27deb3c93878e892eb2bec1fb446c81ba451"
+        }
+      },
+      "wave": {
+        "source": "f12ff74770f99cfacdb22913e0650456156ba14cbba65add8eba2b7f7e537a95",
+        "strips": {
+          "frond-sick-wave.webp": "0a9093310e4552bab4b4a0dff54f41f441f720dcfb5fd8e4d8e583602abd9fd5",
+          "frond-studious-wave.webp": "22d2a300b5870508cec8391d9006a0453d3e15da4a49395f70f85e59436be0a7",
+          "frond-workingOut-wave.webp": "84738d701e194346affc2a13b7fafa0aa46999dfb4a3eac12e81c90886f0eb0e"
+        }
+      }
+    },
+    "atlas": "11a3ed485b6059ab2e2826e50c1726645e6cd8bc6d39a8e7a5c685b356046f39",
+    "standard": {
+      "disappointed": {
+        "bounds": [
+          [
+            30,
+            250,
+            245,
+            482
+          ],
+          [
+            301,
+            249,
+            516,
+            482
+          ],
+          [
+            572,
+            250,
+            787,
+            482
+          ],
+          [
+            844,
+            261,
+            1058,
+            483
+          ],
+          [
+            1115,
+            261,
+            1329,
+            483
+          ],
+          [
+            1386,
+            250,
+            1602,
+            483
+          ],
+          [
+            1658,
+            250,
+            1872,
+            483
+          ],
+          [
+            1928,
+            249,
+            2142,
+            482
+          ]
+        ],
+        "scale": 1.3472222222222223,
+        "source_sha256": "6721e0f08029c1214a58cc923bc677fb05cf350b6add34ed0309e8f45c89e3da"
+      },
+      "hop": {
+        "bounds": [
+          [
+            72,
+            192,
+            376,
+            525
+          ],
+          [
+            507,
+            219,
+            803,
+            527
+          ],
+          [
+            933,
+            144,
+            1229,
+            462
+          ],
+          [
+            1358,
+            192,
+            1653,
+            507
+          ],
+          [
+            1788,
+            194,
+            2091,
+            525
+          ]
+        ],
+        "scale": 0.9572368421052632,
+        "source_sha256": "3012c84b7b47e71e067ae7b922fac58185f6f8c28b19d96f310982ab61228212"
+      },
+      "idle": {
+        "bounds": [
+          [
+            51,
+            213,
+            313,
+            503
+          ],
+          [
+            414,
+            212,
+            674,
+            501
+          ],
+          [
+            776,
+            212,
+            1036,
+            501
+          ],
+          [
+            1137,
+            212,
+            1398,
+            501
+          ],
+          [
+            1500,
+            212,
+            1760,
+            501
+          ],
+          [
+            1861,
+            212,
+            2121,
+            501
+          ]
+        ],
+        "scale": 1.1072664359861593,
+        "source_sha256": "5f7346c38fb2dddd7a211f16dba99dd9ace4c84c90fe9d7ca394f18d57263dcb"
+      },
+      "look-first": {
+        "bounds": [
+          [
+            36,
+            250,
+            239,
+            475
+          ],
+          [
+            308,
+            250,
+            512,
+            475
+          ],
+          [
+            580,
+            250,
+            782,
+            475
+          ],
+          [
+            851,
+            250,
+            1054,
+            475
+          ],
+          [
+            1121,
+            250,
+            1324,
+            475
+          ],
+          [
+            1394,
+            250,
+            1598,
+            475
+          ],
+          [
+            1666,
+            250,
+            1868,
+            475
+          ],
+          [
+            1936,
+            250,
+            2138,
+            475
+          ]
+        ],
+        "scale": 1.3793103448275863,
+        "source_sha256": "b7f43716a8bb69bd0ddc44ccf637fc92ec49e410ee6f54f2f010c8c0571f596e"
+      },
+      "look-second": {
+        "bounds": [
+          [
+            28,
+            244,
+            246,
+            484
+          ],
+          [
+            301,
+            244,
+            518,
+            484
+          ],
+          [
+            572,
+            244,
+            789,
+            484
+          ],
+          [
+            843,
+            244,
+            1060,
+            484
+          ],
+          [
+            1113,
+            245,
+            1332,
+            484
+          ],
+          [
+            1386,
+            244,
+            1604,
+            484
+          ],
+          [
+            1657,
+            244,
+            1874,
+            484
+          ],
+          [
+            1927,
+            244,
+            2145,
+            484
+          ]
+        ],
+        "scale": 1.3287671232876712,
+        "source_sha256": "0f67a4a268b48374cb153eaf8534e89a88ed0e9668b193f21fc88a8a5332ee45"
+      },
+      "move-left": {
+        "bounds": [
+          [
+            57,
+            240,
+            243,
+            462
+          ],
+          [
+            316,
+            257,
+            512,
+            464
+          ],
+          [
+            582,
+            243,
+            771,
+            463
+          ],
+          [
+            849,
+            241,
+            1037,
+            463
+          ],
+          [
+            1117,
+            240,
+            1306,
+            463
+          ],
+          [
+            1381,
+            257,
+            1580,
+            464
+          ],
+          [
+            1649,
+            244,
+            1839,
+            463
+          ],
+          [
+            1917,
+            241,
+            2105,
+            463
+          ]
+        ],
+        "scale": 1.4479638009049773,
+        "source_sha256": "a9b7360bcc3fe7353458304f0e31a5c52ad6c54f5fd5d6207995b85d3a5950b1"
+      },
+      "move-right": {
+        "bounds": [
+          [
+            42,
+            248,
+            246,
+            482
+          ],
+          [
+            309,
+            264,
+            521,
+            482
+          ],
+          [
+            585,
+            247,
+            792,
+            482
+          ],
+          [
+            856,
+            248,
+            1060,
+            482
+          ],
+          [
+            1129,
+            248,
+            1333,
+            482
+          ],
+          [
+            1395,
+            264,
+            1607,
+            482
+          ],
+          [
+            1670,
+            247,
+            1877,
+            482
+          ],
+          [
+            1941,
+            248,
+            2144,
+            482
+          ]
+        ],
+        "scale": 1.3675213675213675,
+        "source_sha256": "5ef8417cf6d1e10ab75024f2675b356a138b3734d049115a25844161662a9b49"
+      },
+      "reviewing": {
+        "bounds": [
+          [
+            71,
+            211,
+            335,
+            495
+          ],
+          [
+            426,
+            202,
+            686,
+            495
+          ],
+          [
+            778,
+            208,
+            1037,
+            495
+          ],
+          [
+            1134,
+            204,
+            1388,
+            495
+          ],
+          [
+            1485,
+            219,
+            1737,
+            496
+          ],
+          [
+            1838,
+            202,
+            2095,
+            495
+          ]
+        ],
+        "scale": 1.1022727272727273,
+        "source_sha256": "765ae6773c31d519f07585b6c807f154994b31602450597fcfa881fe496ffaa1"
+      },
+      "thinking": {
+        "bounds": [
+          [
+            48,
+            213,
+            323,
+            519
+          ],
+          [
+            404,
+            213,
+            674,
+            519
+          ],
+          [
+            763,
+            213,
+            1036,
+            519
+          ],
+          [
+            1124,
+            213,
+            1398,
+            519
+          ],
+          [
+            1481,
+            219,
+            1762,
+            519
+          ],
+          [
+            1847,
+            213,
+            2121,
+            519
+          ]
+        ],
+        "scale": 1.0355871886120998,
+        "source_sha256": "5cfba1a149715ce638ff3309c47e5ce85e7d877e516e6c55e0d9a77428f11304"
+      },
+      "waiting": {
+        "bounds": [
+          [
+            77,
+            213,
+            331,
+            488
+          ],
+          [
+            429,
+            216,
+            692,
+            492
+          ],
+          [
+            784,
+            213,
+            1037,
+            488
+          ],
+          [
+            1136,
+            213,
+            1389,
+            488
+          ],
+          [
+            1484,
+            214,
+            1745,
+            492
+          ],
+          [
+            1844,
+            213,
+            2097,
+            488
+          ]
+        ],
+        "scale": 1.1064638783269962,
+        "source_sha256": "c9ae405bf20787f16155bf7271942a0605584e0ef1cf2f4a93c1c085ce3478c1"
+      },
+      "wave": {
+        "bounds": [
+          [
+            105,
+            165,
+            442,
+            536
+          ],
+          [
+            648,
+            166,
+            991,
+            536
+          ],
+          [
+            1191,
+            165,
+            1531,
+            536
+          ],
+          [
+            1732,
+            166,
+            2070,
+            535
+          ]
+        ],
+        "scale": 0.8483965014577259,
+        "source_sha256": "da9d83de5b7f183752eea64a43254ea16410138e021e212af587cb52315b19aa"
+      }
+    },
+    "standard_strips": {
+      "CompanionFrondMotionDisappointed.png": "0f31ca5c16b2a32076943b8e63df198af5308eb04c2a8560fc05fdcb2098c5e1",
+      "CompanionFrondMotionIdle.png": "477d2d4f0863782721d36dfe13e60e0f868312802d31fdcaa64cca2545e3bd29",
+      "CompanionFrondMotionJump.png": "fc128e6ac8a3060a44396c7c3dd229a2b2cea52c04c5c8dd831729e02280742d",
+      "CompanionFrondMotionLookAround.png": "b354bc402a39b2397eba7a8740d22b9d45c203c942eb95e86707d058f7f468e4",
+      "CompanionFrondMotionMoveLeft.png": "2864c0932c5273acf568641a2606fd40124932c4a47ef1c62302a3fcfe44e4f0",
+      "CompanionFrondMotionMoveRight.png": "2a12042a64ea6fd91c89039ba94bd7d60949f9e6c6f46b7f3f22439cbbb7375d",
+      "CompanionFrondMotionReviewing.png": "f1fa128655bd21490cf3b53d6d71732b87d92cefed6f7fec8effed77ba083da0",
+      "CompanionFrondMotionThinking.png": "b3be768faf2235adf0ffe80427c193270f19432b324d79d863f62b341d54a01b",
+      "CompanionFrondMotionWaiting.png": "ce05d8ed15e10f5761caef4e95da529ecd8919d1240d404eeb873b4066b7b0c3",
+      "CompanionFrondMotionWave.png": "0838117f4249f9d5da3175dfb2c2e5e8ec55ceb63ec047993fc6588ca4cbd368"
+    },
+    "workout_rgba": "355dd4e202ad76002211593821753f18290dcf93ac89d38097842c20a45e904d",
+    "workout_source": "c0c2ddc841e201d975564cd5d9de0851eb331ebbb38d980f18a24989c1e23756"
+  },
+  "miette": {
+    "activity": {
+      "disappointed": {
+        "source": "4aab4388716b2af56c2f6d9e63574f028b14d84042995cd2372b245becf5c955",
+        "strips": {
+          "miette-sick-disappointed.webp": "2d3d8ffae76e875781a648c3d7fd2e6d63eab9c7db3be972a2a21429c5ada7bc",
+          "miette-studious-disappointed.webp": "5850652c1390099604ac32fe5f3f247e920e0a644210aa5535f40d9e7f1b2725",
+          "miette-workingOut-disappointed.webp": "303cd092582add1130fb5d89420c7887661594e03ec71728f614007086ee9b87"
+        }
+      },
+      "idle": {
+        "source": "e483587ac34c29d37585e8be3aa4a0cb620248e08e9da539ab843b7c63fe81b4",
+        "strips": {
+          "miette-sick-idle.webp": "37403223d3d8f20976a14d1a33f5a0cb049978e77217ed6a50171fe177fe0893",
+          "miette-studious-idle.webp": "3b7914e033faa52df3113fc88fbda9461bd350cf8fa3ec9e0c4e869f1a19f523",
+          "miette-workingOut-idle.webp": "f42a044cbc3f160f8616880ed1310154a0ff733e891d8958140980b7dd406428"
+        }
+      },
+      "jump": {
+        "source": "ff6c1cb9131b13e4bcbd7068185e3eb0dac569a73f11daa6b8c682168968fcee",
+        "strips": {
+          "miette-sick-jump.webp": "87cdb82d448b18350f42cc97559a50d80264b330b266a9afb4aa709f97e026db",
+          "miette-studious-jump.webp": "be557ad082115147e625f7425eb2fba960b84d74abd4d0e0ece01c250369641d",
+          "miette-workingOut-jump.webp": "f91e34df4e3fde74a8ea67155512fe24533994a3fb502c2a44a4caad6b9b5436"
+        }
+      },
+      "lookAround": {
+        "source": "ff4a1c3fd22edaa7ef4291ae716021767f930985544ed3e70dcfcd99bb10d462",
+        "strips": {
+          "miette-sick-lookAround.webp": "0a0a2ed553048df89fb020a37a8b2d235a6b4bc7f1b6d1eb9b6cc8bfb69c8a62",
+          "miette-studious-lookAround.webp": "7cf3777c2c2655233967e2d72a5ef2b409d43fe1de15da2bb407b9c37d1187b4",
+          "miette-workingOut-lookAround.webp": "0979cc3c37b587423277f07201a3d813f47c797fcbb19788b75b09f6641ce4aa"
+        }
+      },
+      "lookDiagonal": {
+        "source": "a86306e9eeae5f2a7470e8d52a4b71898b3d72cbdca5e1149926d09d578349ee",
+        "strips": {
+          "miette-sick-lookDiagonal.webp": "f30d4d29849bb2f37728b201b798a01b69a71651ab554727b5bc16386e9c33a5",
+          "miette-studious-lookDiagonal.webp": "9b1eee5e5ac382e49426cb0c6fba1e0bc933a5c86e9cc8d2ae20fe770c020efd",
+          "miette-workingOut-lookDiagonal.webp": "e9476655c2072670f6bf82c2e6fffc790426561c3b6adaba5093b7f040628397"
+        }
+      },
+      "moveLeft": {
+        "source": "d8ffd5d87ab7805078cf27841ad05f9a36df4f884ac3ef1581b15e8315099c32",
+        "strips": {
+          "miette-sick-moveLeft.webp": "16cb5a0899fbcb5d3c1c31940e377a2e5e86df6e1b24937fccc033409f74c79c",
+          "miette-studious-moveLeft.webp": "4d3ef01e9b366df3798e77604c67a8c04200eb0be0d95a8e5bfd5691e5b212b0",
+          "miette-workingOut-moveLeft.webp": "b660b71500481a96b9a2c348d2e5b80eba06030052353e75e98a06ddd76a6978"
+        }
+      },
+      "moveRight": {
+        "source": "8ca10ce47e3844cb666f0d7e5c19b570942bc71fdf9263a1e9285cad3a89b4c4",
+        "strips": {
+          "miette-sick-moveRight.webp": "2cb018bd30f149b9b172cc33439ce1c45e654fea72c88bf6df2722ce85128970",
+          "miette-studious-moveRight.webp": "5dd314a5d19510e11791d7e7c49a316b8262668fd782c896ab37062861238a17",
+          "miette-workingOut-moveRight.webp": "636133f1f392d0a5d7d1389e221bf412dd5966b4d732ac0d301f04402a821be6"
+        }
+      },
+      "reviewing": {
+        "source": "44a59b6d7d2fc93003d425739927af5705a044282069479095c4afa90d6fbae0",
+        "strips": {
+          "miette-sick-reviewing.webp": "100dbf1eae3ba5fed9605c42e15e9f219c9f5c36f343a76662d982ccb584134d",
+          "miette-studious-reviewing.webp": "488f85b02e3021ff7eaddaa73a14db965252782708f7344d0e24d489aeb26446",
+          "miette-workingOut-reviewing.webp": "6d8a1cf878a7d107bd7cb89e1b61ebc28627f10b2cfaaeb1627b802aa00d3a7f"
+        }
+      },
+      "thinking": {
+        "source": "1898fb5612e3b665de036415946736d9c320aa764905d01214e083f3c4884cda",
+        "strips": {
+          "miette-sick-thinking.webp": "70fb090d6b76625594f1ae99495cc379272d3df5bccd23c4ff8c307ab51696cd",
+          "miette-studious-thinking.webp": "ce2ce58d07a638655fb994e44a16bb3ca7c1459cafedcc15a9bd16927c613f62",
+          "miette-workingOut-thinking.webp": "21072a49fcff4a3bb5eb1d1a6231aac01cf3134cfd0498ef1b267909c0b01d54"
+        }
+      },
+      "waiting": {
+        "source": "ceae99e95c0e8c986ec141299f4ab3684b41029e9f2d7ce3445ec42969e92ddc",
+        "strips": {
+          "miette-sick-waiting.webp": "6b0f7dfa5fdccdf77b684b1520fb9f3ebea880529129233c681b8814aa6e82e7",
+          "miette-studious-waiting.webp": "bdd285041e3d2fc5594b98b43804574a65df60efdcf9396aa2369ef63fba26be",
+          "miette-workingOut-waiting.webp": "cbc40e756708572d8735b11d863950bb0c551089322abc14bfe600ef5018ad4e"
+        }
+      },
+      "wave": {
+        "source": "ffd7cb7806e8b1cb8bafb7323db81cba3be4baa53f49583b9bd513e346519b84",
+        "strips": {
+          "miette-sick-wave.webp": "52f9c45073289920bfc6dc323514c098b60fcd6968359dc94b6bb1e857131514",
+          "miette-studious-wave.webp": "b67a44291602b91a5635e88250d3e2cf188f4bcef5f8e9687c9f9acc8534c6d3",
+          "miette-workingOut-wave.webp": "d89784a817fe986ab64a9098b8f0f92e3f7c504f5b78a59cda0e82eae7978b72"
+        }
+      }
+    },
+    "atlas": "49ce483339ff4b87c0057e95f1efdef3acf054dd65085fe9f313915b49d9d9ba",
+    "standard": {
+      "disappointed": {
+        "bounds": [
+          [
+            42,
+            308,
+            246,
+            467
+          ],
+          [
+            310,
+            307,
+            514,
+            467
+          ],
+          [
+            578,
+            312,
+            785,
+            468
+          ],
+          [
+            847,
+            313,
+            1055,
+            469
+          ],
+          [
+            1116,
+            312,
+            1323,
+            469
+          ],
+          [
+            1386,
+            308,
+            1592,
+            468
+          ],
+          [
+            1656,
+            308,
+            1861,
+            467
+          ],
+          [
+            1925,
+            307,
+            2130,
+            467
+          ]
+        ],
+        "scale": 1.509433962264151,
+        "source_sha256": "9b470896cddd576df425c96faa43cf20121e2bbaba1e785c09ff4679bbbd4511"
+      },
+      "hop": {
+        "bounds": [
+          [
+            67,
+            284,
+            384,
+            515
+          ],
+          [
+            489,
+            297,
+            808,
+            517
+          ],
+          [
+            920,
+            212,
+            1233,
+            438
+          ],
+          [
+            1344,
+            265,
+            1661,
+            491
+          ],
+          [
+            1774,
+            284,
+            2092,
+            515
+          ]
+        ],
+        "scale": 1.0188087774294672,
+        "source_sha256": "af5222d9b1cd4e8527752a96cd6b6a921074e113deca92a0e051751c3996668e"
+      },
+      "idle": {
+        "bounds": [
+          [
+            48,
+            287,
+            318,
+            485
+          ],
+          [
+            404,
+            283,
+            674,
+            480
+          ],
+          [
+            763,
+            287,
+            1034,
+            485
+          ],
+          [
+            1122,
+            287,
+            1393,
+            485
+          ],
+          [
+            1482,
+            287,
+            1753,
+            485
+          ],
+          [
+            1843,
+            286,
+            2116,
+            485
+          ]
+        ],
+        "scale": 1.1904761904761905,
+        "source_sha256": "5169f22a477a60cee5929eec59b3e0ef18fed1d095b0fdf78bd74d9338f75f3a"
+      },
+      "look-first": {
+        "bounds": [
+          [
+            26,
+            306,
+            247,
+            473
+          ],
+          [
+            299,
+            306,
+            520,
+            473
+          ],
+          [
+            571,
+            306,
+            790,
+            473
+          ],
+          [
+            842,
+            306,
+            1062,
+            473
+          ],
+          [
+            1113,
+            306,
+            1332,
+            473
+          ],
+          [
+            1383,
+            306,
+            1603,
+            473
+          ],
+          [
+            1654,
+            306,
+            1875,
+            473
+          ],
+          [
+            1926,
+            306,
+            2147,
+            473
+          ]
+        ],
+        "scale": 1.4634146341463414,
+        "source_sha256": "c12339347020dea9f4f88bf85a8f5d7a6ed0d2aef753511f1e9965a2c952961a"
+      },
+      "look-second": {
+        "bounds": [
+          [
+            36,
+            311,
+            246,
+            471
+          ],
+          [
+            307,
+            311,
+            516,
+            471
+          ],
+          [
+            576,
+            311,
+            785,
+            471
+          ],
+          [
+            847,
+            311,
+            1056,
+            471
+          ],
+          [
+            1116,
+            312,
+            1325,
+            471
+          ],
+          [
+            1387,
+            311,
+            1595,
+            471
+          ],
+          [
+            1655,
+            311,
+            1865,
+            471
+          ],
+          [
+            1925,
+            311,
+            2136,
+            472
+          ]
+        ],
+        "scale": 1.4634146341463414,
+        "source_sha256": "542cc80565b3d3f266e654099e0c197e714e43ce780fba5d61b1d50d09030248"
+      },
+      "move-left": {
+        "bounds": [
+          [
+            37,
+            300,
+            236,
+            463
+          ],
+          [
+            302,
+            312,
+            504,
+            465
+          ],
+          [
+            568,
+            298,
+            768,
+            460
+          ],
+          [
+            840,
+            298,
+            1038,
+            462
+          ],
+          [
+            1114,
+            300,
+            1313,
+            463
+          ],
+          [
+            1381,
+            312,
+            1583,
+            466
+          ],
+          [
+            1648,
+            298,
+            1848,
+            461
+          ],
+          [
+            1921,
+            298,
+            2119,
+            462
+          ]
+        ],
+        "scale": 1.4723926380368098,
+        "source_sha256": "c06a1e8eed9762c25002bd24ccbfafc1f6df6bab6b56420128c02a7dfc8c3802"
+      },
+      "move-right": {
+        "bounds": [
+          [
+            46,
+            306,
+            254,
+            473
+          ],
+          [
+            313,
+            314,
+            521,
+            473
+          ],
+          [
+            586,
+            299,
+            792,
+            473
+          ],
+          [
+            849,
+            301,
+            1058,
+            473
+          ],
+          [
+            1115,
+            303,
+            1324,
+            473
+          ],
+          [
+            1381,
+            314,
+            1590,
+            473
+          ],
+          [
+            1654,
+            299,
+            1860,
+            473
+          ],
+          [
+            1917,
+            301,
+            2126,
+            473
+          ]
+        ],
+        "scale": 1.4035087719298245,
+        "source_sha256": "5d1ece34ad14c1d3415168c86547d63bec4919f7f366ea12833139b59a30e0e5"
+      },
+      "reviewing": {
+        "bounds": [
+          [
+            58,
+            292,
+            331,
+            503
+          ],
+          [
+            414,
+            286,
+            684,
+            498
+          ],
+          [
+            762,
+            286,
+            1033,
+            499
+          ],
+          [
+            1116,
+            286,
+            1392,
+            500
+          ],
+          [
+            1473,
+            293,
+            1745,
+            501
+          ],
+          [
+            1825,
+            286,
+            2102,
+            501
+          ]
+        ],
+        "scale": 1.1294117647058823,
+        "source_sha256": "e1bbede2f1ae29ba3b931ee700bdc72a1327cc674054076922595ab11a95efa6"
+      },
+      "thinking": {
+        "bounds": [
+          [
+            71,
+            275,
+            335,
+            485
+          ],
+          [
+            408,
+            278,
+            674,
+            484
+          ],
+          [
+            770,
+            275,
+            1034,
+            484
+          ],
+          [
+            1127,
+            275,
+            1392,
+            485
+          ],
+          [
+            1496,
+            275,
+            1760,
+            485
+          ],
+          [
+            1836,
+            275,
+            2102,
+            485
+          ]
+        ],
+        "scale": 1.1428571428571428,
+        "source_sha256": "cb9136731cc5b568d3ab87fa26b9069cb4632619a92dee601de1c420f75964bf"
+      },
+      "waiting": {
+        "bounds": [
+          [
+            50,
+            285,
+            325,
+            492
+          ],
+          [
+            411,
+            287,
+            682,
+            495
+          ],
+          [
+            763,
+            285,
+            1040,
+            492
+          ],
+          [
+            1123,
+            285,
+            1398,
+            492
+          ],
+          [
+            1480,
+            287,
+            1752,
+            494
+          ],
+          [
+            1839,
+            285,
+            2114,
+            492
+          ]
+        ],
+        "scale": 1.1594202898550725,
+        "source_sha256": "047cba4df9080bb2cc2793d88d9e189ff4b68b7ac750ef8fd8bab712cda89f9a"
+      },
+      "wave": {
+        "bounds": [
+          [
+            79,
+            222,
+            465,
+            515
+          ],
+          [
+            626,
+            219,
+            1007,
+            515
+          ],
+          [
+            1168,
+            217,
+            1546,
+            515
+          ],
+          [
+            1708,
+            222,
+            2093,
+            515
+          ]
+        ],
+        "scale": 0.8149405772495756,
+        "source_sha256": "69c5b74e3dc84dc635fda6fa195bd1fcaf1e51001910725b04ca9dc40b0c93dc"
+      }
+    },
+    "standard_strips": {
+      "CompanionMietteMotionDisappointed.png": "1ec40abd269b491fbb585572442c1969a077ab769d98963a0b0888cdd78135b7",
+      "CompanionMietteMotionIdle.png": "a157056ab3442733d5f64ec814de30248a65922f18f08df57cb68d8c499cb72d",
+      "CompanionMietteMotionJump.png": "d76a84a7a3f58c078a7176ddd5ed51bf5bbc62df58f863a8be716c26fabdc708",
+      "CompanionMietteMotionLookAround.png": "bfd1d5ae1270a8a91e9fa6017e258d0e59f6fd266b89cc038c457a007b5ae2f2",
+      "CompanionMietteMotionMoveLeft.png": "713ac2e51d72325f5be003cb302d68cc480b65c1c3159bb49e758be97a4d8e58",
+      "CompanionMietteMotionMoveRight.png": "76977efaf0e73333ed050e5961342c198e5c3b7ad3e54160170486b99eae8887",
+      "CompanionMietteMotionReviewing.png": "8a04578091afac973558a02d31681f91ea919bdf21bb176907d2009e490aa7ba",
+      "CompanionMietteMotionThinking.png": "d65911a508c61801d5ff489c3c6984cbe1402091ee8b2bb05265b633921a689c",
+      "CompanionMietteMotionWaiting.png": "a785b17edd0666302bb70376682a6b22b7b01d8adf739eac18e98ad39ee0a28d",
+      "CompanionMietteMotionWave.png": "ceecfabd0b7ca15fc9afce524217d7e78eb45843c36e4a57c504f2afa4c0f1ab"
+    },
+    "workout_rgba": "f8e9be08291ff08344d26e269e36a89ed5e2491f22694587fa8e6d18c6315dd1",
+    "workout_source": "c2820b49dbbe4903a082736f7a0e0b64a0f7169a0f0d26de4b9a99599eb5fdd6"
+  },
+  "prickle": {
+    "activity": {
+      "disappointed": {
+        "source": "cc778e5675fec20d18598f212d52cb6d857c58c1c4d4f0603de3840510cabc54",
+        "strips": {
+          "prickle-sick-disappointed.webp": "feea2deafba4f96630d73d285092fef62924f420bd26376bc9a41513cf056049",
+          "prickle-studious-disappointed.webp": "04d7d63fd8fe3a5a2d2ec92627caedccb33fbdac9e5957750acd5e59e95bf4b8",
+          "prickle-workingOut-disappointed.webp": "a30b311c5246c92d1f76b5d6cb17660ddc4706f5a6f16416878d7e08d8043b3e"
+        }
+      },
+      "idle": {
+        "source": "74835c00ca17e0bc20cbfd607706507a3aed95cf69b22db8a4bf60ef8b7f04ad",
+        "strips": {
+          "prickle-sick-idle.webp": "82e4227d8ec36d8ac81656dbc2addcf448882a70e9ccd83fa9ce87a716e15d64",
+          "prickle-studious-idle.webp": "602c1d63925d6a54607d10ae250a70eafc663a63e029e4d583954ec234d58087",
+          "prickle-workingOut-idle.webp": "036163c4063805f40c98ff8266decd338eb2be02fdcb1015a7ac01d79ca7040b"
+        }
+      },
+      "jump": {
+        "source": "e06bcdf8234e5c9f5177de403269d91d5b59000f0a90fcac19871902b537fd54",
+        "strips": {
+          "prickle-sick-jump.webp": "2e890072238d9870e65005d0c13a9e813373ea55b0bfb96fb069b402090af8b4",
+          "prickle-studious-jump.webp": "576a56c5b5f98ea63bb3dec17ba79988c1bf2122c760acc08c3d553766f0e03b",
+          "prickle-workingOut-jump.webp": "0f0492055503e579b8bc768aea5c86ebed7d9fd7e3fff920afa8c6a3e0008711"
+        }
+      },
+      "lookAround": {
+        "source": "5a9b905b12e71ae2e7296805198f4fa694d04b14d0c6d388fc5e914e7ea2ac92",
+        "strips": {
+          "prickle-sick-lookAround.webp": "b7857c873e6a3643647bd975a395c6d0cf29e113e5b927bd1f98229c8b55f300",
+          "prickle-studious-lookAround.webp": "574cbc3c5277791a556becbdb0bba6208991b1803ec76945168ee376b41b8a2b",
+          "prickle-workingOut-lookAround.webp": "19944a51f92db423cefd66adbedb713b567a2e7ab4c88b7f98a6ec14d20fe07f"
+        }
+      },
+      "lookDiagonal": {
+        "source": "ca85db26e44290b52b49a4183a805aaab3df656749cdce624f4d0d9ef7698e28",
+        "strips": {
+          "prickle-sick-lookDiagonal.webp": "aaf190094fad387db9f0e96c8269951890184112ddba680f428bc553197f600d",
+          "prickle-studious-lookDiagonal.webp": "0ed0a263bf0ffa1db9c6ab89178a39f9b87f573fce4bc132131446a5211681d0",
+          "prickle-workingOut-lookDiagonal.webp": "5db17c4800c1b997d74b883e2355e29c9121a2604877d46158e98c1f07763f8e"
+        }
+      },
+      "moveLeft": {
+        "source": "83a82b2f71eae86098844a4cdb3c009a44f6b8b052f0c17ec0876b130037e443",
+        "strips": {
+          "prickle-sick-moveLeft.webp": "0f55840160221432b63c4a1f353bcd5aba3984ded7a35adba6e5225abf693245",
+          "prickle-studious-moveLeft.webp": "cb2339f771588ee5a2566de352248a585ee6a3401834f374a5e0aaf8a3095182",
+          "prickle-workingOut-moveLeft.webp": "4eb840bfee7aa15581ee45546f6e9fb620f8888be32bf5be1eea956f6ec4c0e8"
+        }
+      },
+      "moveRight": {
+        "source": "6561df11d3f44665ea1aaf34f09d70325d231e63ecf6bc80c111a6ba8e5461d7",
+        "strips": {
+          "prickle-sick-moveRight.webp": "0efc056be6e57229f244f69f51d61798d38cce9281e43efe37031a4ade714587",
+          "prickle-studious-moveRight.webp": "c5102622716476c8749ad110c0bd502e7fd72fe70be829897690b726f0696cab",
+          "prickle-workingOut-moveRight.webp": "07a2ac2cd60a6d9185eaea2fa911d504de1964a05271df59839b087b4f6ba1c0"
+        }
+      },
+      "reviewing": {
+        "source": "67ec190164c1ac2407ff9e357d0d9dcc2f07e9eb0d3da78a364e50773e7976b4",
+        "strips": {
+          "prickle-sick-reviewing.webp": "d11554c4b5946143bfda0e7c58f0c350148bdf0da335fa34046b968ec54cf0b7",
+          "prickle-studious-reviewing.webp": "012ecc6eeb920150366b44be42b395385cc07bdc2196917e0e223049c1065f3e",
+          "prickle-workingOut-reviewing.webp": "b0572d211a4356c65afcdd9833ca549781c5d839ff1ade62acfadf297177def3"
+        }
+      },
+      "thinking": {
+        "source": "f3b235145ab7df72d16bc020467e244eddfd9c88c33b9ef358c2d35889d850f2",
+        "strips": {
+          "prickle-sick-thinking.webp": "2d838c685ed74ceb1d773e363563751da8747c2c66efd36b6237e4fe8675213a",
+          "prickle-studious-thinking.webp": "2adbf387ad0ce87fd72773d8b94f2870641e099226571ccce66998c74f7aa186",
+          "prickle-workingOut-thinking.webp": "eab0a8ea9a50b891c854c2ddd5e8e464b0057f8aeba2fa56a6d7c64005ed74b6"
+        }
+      },
+      "waiting": {
+        "source": "d3a80c9e751c5555e358e12cae05e33982a71ca55e4df20f0000d451c522a572",
+        "strips": {
+          "prickle-sick-waiting.webp": "078307d2f25626fc40857186ae63e0854a00fed8421968ef59feb1b1e107a0cf",
+          "prickle-studious-waiting.webp": "4d1e50b9be9ba9e80298c814bf3cce371d633ab1c51f60d95533f967014f1829",
+          "prickle-workingOut-waiting.webp": "bee421b1c4f1c05208d850311b7583403bdc33c41950f581fc04f1ca70828ab6"
+        }
+      },
+      "wave": {
+        "source": "886c01ae4f54542618c94773f99da64500ea0c0435980c4dbb7f303102770636",
+        "strips": {
+          "prickle-sick-wave.webp": "338396b57804b8dba9b29bf3b21ad521bba386f9ef898bc9dda68cc3631ac250",
+          "prickle-studious-wave.webp": "1900fce37493c186bd9a18a9af6dcef432cdd6ac7dd4a09d308ca235a1b3c0bc",
+          "prickle-workingOut-wave.webp": "e0ba83ced0d070cb4f97feaa305f85b082473982f978699fedb50db3eeec9471"
+        }
+      }
+    },
+    "atlas": "69e905028da58a3b43ea84c30436e8fcc971e9839e552df070dda083e248edae",
+    "standard": {
+      "disappointed": {
+        "bounds": [
+          [
+            43,
+            266,
+            242,
+            478
+          ],
+          [
+            311,
+            266,
+            510,
+            478
+          ],
+          [
+            579,
+            266,
+            779,
+            478
+          ],
+          [
+            846,
+            266,
+            1044,
+            478
+          ],
+          [
+            1112,
+            265,
+            1310,
+            478
+          ],
+          [
+            1379,
+            266,
+            1579,
+            478
+          ],
+          [
+            1647,
+            266,
+            1846,
+            478
+          ],
+          [
+            1914,
+            266,
+            2113,
+            478
+          ]
+        ],
+        "scale": 1.509433962264151,
+        "source_sha256": "4a5273cdecf7aeab53b6dadba1bbf02eaf22a9c18fc816a7d6a855e7448f1245"
+      },
+      "hop": {
+        "bounds": [
+          [
+            81,
+            233,
+            351,
+            517
+          ],
+          [
+            508,
+            257,
+            779,
+            519
+          ],
+          [
+            943,
+            173,
+            1212,
+            449
+          ],
+          [
+            1359,
+            218,
+            1629,
+            495
+          ],
+          [
+            1793,
+            241,
+            2063,
+            519
+          ]
+        ],
+        "scale": 1.0695652173913044,
+        "source_sha256": "e972200316d3c3f05b7685129bbf187978792bae99f37cd212db087f3ce41e68"
+      },
+      "idle": {
+        "bounds": [
+          [
+            42,
+            229,
+            324,
+            522
+          ],
+          [
+            401,
+            229,
+            683,
+            523
+          ],
+          [
+            761,
+            229,
+            1043,
+            522
+          ],
+          [
+            1120,
+            229,
+            1402,
+            522
+          ],
+          [
+            1479,
+            229,
+            1762,
+            522
+          ],
+          [
+            1839,
+            229,
+            2122,
+            522
+          ]
+        ],
+        "scale": 1.0921501706484642,
+        "source_sha256": "472699ba870f19a0ecdcfaba6fb394256cd5c27cbbb38792229e85f98aff4ebc"
+      },
+      "look-first": {
+        "bounds": [
+          [
+            32,
+            249,
+            237,
+            463
+          ],
+          [
+            303,
+            250,
+            508,
+            463
+          ],
+          [
+            574,
+            249,
+            779,
+            463
+          ],
+          [
+            845,
+            249,
+            1050,
+            463
+          ],
+          [
+            1116,
+            249,
+            1321,
+            463
+          ],
+          [
+            1387,
+            249,
+            1592,
+            463
+          ],
+          [
+            1658,
+            249,
+            1863,
+            463
+          ],
+          [
+            1929,
+            249,
+            2134,
+            463
+          ]
+        ],
+        "scale": 1.4849187935034802,
+        "source_sha256": "0c089ad317b237482c15499df75d1b924fb057d752517d7a1f6f069f2518c0fb"
+      },
+      "look-second": {
+        "bounds": [
+          [
+            30,
+            270,
+            235,
+            487
+          ],
+          [
+            302,
+            270,
+            506,
+            487
+          ],
+          [
+            573,
+            270,
+            777,
+            487
+          ],
+          [
+            844,
+            270,
+            1048,
+            487
+          ],
+          [
+            1116,
+            270,
+            1319,
+            487
+          ],
+          [
+            1386,
+            269,
+            1589,
+            487
+          ],
+          [
+            1657,
+            270,
+            1860,
+            487
+          ],
+          [
+            1928,
+            270,
+            2132,
+            487
+          ]
+        ],
+        "scale": 1.4849187935034802,
+        "source_sha256": "241b234d08a6fbbd06941e48200202f71f83abcad70d3cf210e7d230006c6b21"
+      },
+      "move-left": {
+        "bounds": [
+          [
+            44,
+            268,
+            236,
+            479
+          ],
+          [
+            310,
+            282,
+            504,
+            481
+          ],
+          [
+            578,
+            267,
+            770,
+            478
+          ],
+          [
+            850,
+            265,
+            1044,
+            479
+          ],
+          [
+            1117,
+            268,
+            1308,
+            479
+          ],
+          [
+            1382,
+            282,
+            1576,
+            481
+          ],
+          [
+            1648,
+            268,
+            1840,
+            478
+          ],
+          [
+            1920,
+            265,
+            2114,
+            479
+          ]
+        ],
+        "scale": 1.5165876777251184,
+        "source_sha256": "34aff5dbc971fd3e4b18fb98115387c347eb40d0f64804c6df30cf0d19e2ee91"
+      },
+      "move-right": {
+        "bounds": [
+          [
+            49,
+            246,
+            251,
+            463
+          ],
+          [
+            312,
+            265,
+            515,
+            463
+          ],
+          [
+            581,
+            244,
+            779,
+            463
+          ],
+          [
+            845,
+            246,
+            1049,
+            463
+          ],
+          [
+            1114,
+            246,
+            1319,
+            463
+          ],
+          [
+            1380,
+            265,
+            1583,
+            463
+          ],
+          [
+            1649,
+            244,
+            1847,
+            463
+          ],
+          [
+            1914,
+            246,
+            2118,
+            463
+          ]
+        ],
+        "scale": 1.4746543778801844,
+        "source_sha256": "59ad407f3c9cfd5376ffee918219b9148961a387506bc94bfe8c2b32577001e9"
+      },
+      "reviewing": {
+        "bounds": [
+          [
+            57,
+            244,
+            311,
+            503
+          ],
+          [
+            413,
+            234,
+            655,
+            502
+          ],
+          [
+            772,
+            241,
+            1030,
+            502
+          ],
+          [
+            1127,
+            235,
+            1376,
+            503
+          ],
+          [
+            1484,
+            234,
+            1736,
+            502
+          ],
+          [
+            1842,
+            234,
+            2095,
+            502
+          ]
+        ],
+        "scale": 1.1940298507462686,
+        "source_sha256": "bbbb434d469c69f697003ef07b1c38a82b2220afd9f59362e65fedadc762a646"
+      },
+      "thinking": {
+        "bounds": [
+          [
+            60,
+            232,
+            322,
+            503
+          ],
+          [
+            414,
+            231,
+            668,
+            503
+          ],
+          [
+            769,
+            231,
+            1028,
+            503
+          ],
+          [
+            1122,
+            232,
+            1382,
+            503
+          ],
+          [
+            1475,
+            232,
+            1735,
+            503
+          ],
+          [
+            1836,
+            232,
+            2096,
+            503
+          ]
+        ],
+        "scale": 1.1808118081180812,
+        "source_sha256": "dc65ce45c212bc2bd937975d4728ce29769bcb271f46ae53adfd80b5df4dc126"
+      },
+      "waiting": {
+        "bounds": [
+          [
+            60,
+            231,
+            302,
+            493
+          ],
+          [
+            424,
+            231,
+            660,
+            493
+          ],
+          [
+            778,
+            232,
+            1025,
+            493
+          ],
+          [
+            1129,
+            231,
+            1371,
+            493
+          ],
+          [
+            1487,
+            232,
+            1720,
+            494
+          ],
+          [
+            1846,
+            231,
+            2085,
+            493
+          ]
+        ],
+        "scale": 1.2213740458015268,
+        "source_sha256": "d4abb847633dd0070c6a2c87fe5ecf2fd65e9e20b611265434cb554f03b6faf5"
+      },
+      "wave": {
+        "bounds": [
+          [
+            91,
+            193,
+            441,
+            562
+          ],
+          [
+            637,
+            188,
+            984,
+            551
+          ],
+          [
+            1186,
+            192,
+            1529,
+            549
+          ],
+          [
+            1720,
+            193,
+            2070,
+            562
+          ]
+        ],
+        "scale": 0.8743169398907104,
+        "source_sha256": "63ff92ed3fa77668fa146333ae34562a706ca9b9047cc3f135a0b59685968ee0"
+      }
+    },
+    "standard_strips": {
+      "CompanionPrickleMotionDisappointed.png": "992c69490f546b2cc6a313984a1ab3b8f7755e4a1a2d5e9ad0201dd580a3f9c8",
+      "CompanionPrickleMotionIdle.png": "df182e43846128bc7b63408abb0d878a2c9a8fdfa6843d60d80ad523d905979f",
+      "CompanionPrickleMotionJump.png": "2179c49898793ff32772dda45449fda4d398a9fd92f3cebf089dadafeb7a4731",
+      "CompanionPrickleMotionLookAround.png": "541361ffed1af5d7bddcc178f1e622e17c63144b37e9de945c7c5d7a35e9438a",
+      "CompanionPrickleMotionMoveLeft.png": "601d90eccd0920c274b904a16ef40f4fe9d5582048862fa0608184a0a94b8a1a",
+      "CompanionPrickleMotionMoveRight.png": "7702a3587cb9b07485ae7c1bd1fe42db654eabb99fbc983f07c1e5bdbba73a0e",
+      "CompanionPrickleMotionReviewing.png": "3f79966aa9866be38305f169e4e1a33ce7069facf7c5ba7ad1266f4999177283",
+      "CompanionPrickleMotionThinking.png": "dde84bbe152f1aa5d1aea17f26f883b9d6caa612f924744a608fd48549b6e766",
+      "CompanionPrickleMotionWaiting.png": "fa25c7366e16c904733ffd8a371d43a83de9e0cba7b41408d23adc6cf590b41f",
+      "CompanionPrickleMotionWave.png": "0536f52de29baa82d065f5e782e484cd5d5487eb664ce69a45b65f0195b08bff"
+    },
+    "workout_rgba": "955c611288d103ebe221d2d5d06720b984e2bfe3d4bb5a96a36a89887a513e93",
+    "workout_source": "00b302e3e6b43079a6dcbe9400901306c0651a750764250c12fc6cf6372307ff"
+  },
+  "teddy": {
+    "activity": {
+      "disappointed": {
+        "source": "bf982a6618c44faacd2aa26a3e65e113864bcb961bf3db4bd0612b1869832f56",
+        "strips": {
+          "teddy-sick-disappointed.webp": "94bf823072261ede865c33486a4e63fa45143083c42c4ad84c5e341163ff4d94",
+          "teddy-studious-disappointed.webp": "24dea3ce245cb1c08cd6e0ecf098590d0e515e13d42e1353b533d15e10174ab0",
+          "teddy-workingOut-disappointed.webp": "935a356ddc4fd86496634f7219e0dd73c7974ef874b1a0f83a3441e9c94f500a"
+        }
+      },
+      "idle": {
+        "source": "acd33edc09975918cd351e3339300d1f3df8b8e51d72c1f090f8bbf12cebe3d9",
+        "strips": {
+          "teddy-sick-idle.webp": "22d514263fbad7419842399cc3014e7c0dbe00aad370bdb91b6b216e0390b460",
+          "teddy-studious-idle.webp": "e7cc046b448b677c95e6afecdbad27b6b58319e5301c43c4866e36dd46af1f89",
+          "teddy-workingOut-idle.webp": "83e56ab70e68fad4987769d38e68d84fbec95c0b015a5a6408fd6bef0c745c8d"
+        }
+      },
+      "jump": {
+        "source": "6781c0ff2acf27b5c9c1aef65262d8369b67cc86160186c7eb7c20d4f9d8cfdb",
+        "strips": {
+          "teddy-sick-jump.webp": "aedbd7009028d93c55105e16659c02bfe01b73a0ce69954bba586d3c69769d8a",
+          "teddy-studious-jump.webp": "c17407a849ef41d7588010926e0cfdbe4632dd33a534abf43a2ccd31016ba9b8",
+          "teddy-workingOut-jump.webp": "f508cac04c8866fafe26c527d68f8a05deb51b27eadabbb3ab5e84868a6ef5db"
+        }
+      },
+      "lookAround": {
+        "source": "229289f4dfde4c2291d041cfa03cc0a7f1d55932a0781d22e94d2acc37c6c82a",
+        "strips": {
+          "teddy-sick-lookAround.webp": "d7178dc577ed9875ba879cebb31aae66d0bf75fd8f097362ca7916a0f12f5449",
+          "teddy-studious-lookAround.webp": "ac8ae0c5ae027215d728e42808a6e1c058a29cf7e8868367a1c8e4ee2a4fc16d",
+          "teddy-workingOut-lookAround.webp": "81b30659af207389fc1deb5151d7ea8f790600088297478de771682b0ccf4ea7"
+        }
+      },
+      "lookDiagonal": {
+        "source": "a6603ecc48befcdb860d14ca223ffaf1b06b3cdbe766b12a638e4cf08794a3a6",
+        "strips": {
+          "teddy-sick-lookDiagonal.webp": "6799b6ad07922db61190588ad817fa7a2292fce189d1af2f468169e82ae4d311",
+          "teddy-studious-lookDiagonal.webp": "aec4f11420a854ea29540b5efcb3bd7268907fd9f92c593cf85eaa927b41cb4d",
+          "teddy-workingOut-lookDiagonal.webp": "2cf024ab708236977eccc5541377d87b30abf65e2a0da9e1aaabe3a2bb6297d7"
+        }
+      },
+      "moveLeft": {
+        "source": "5f9fa9be91a887cf063ebb3b7b73f2b07070e960d169bed477c5c42a61f4f41b",
+        "strips": {
+          "teddy-sick-moveLeft.webp": "b09fa16bbf175fd297e29e15667579eb61801ede8c27ebb723b9f2c106773310",
+          "teddy-studious-moveLeft.webp": "d9d53b02127a571f2002bdd32d5c2174d6405838f884869f7ca4d947484202d0",
+          "teddy-workingOut-moveLeft.webp": "e8ffad25a01bf3006de435ec0b25ebdd31ba06c45c8b3f3af94ba10cbffbae50"
+        }
+      },
+      "moveRight": {
+        "source": "afe66223c2c834d958ac37a45ae4b76599fee5c56378aec0a336470ab6051707",
+        "strips": {
+          "teddy-sick-moveRight.webp": "a8aec8e9da97928c363b44339e58f64925ffc649040bca406ae1acbeb7ab1bb4",
+          "teddy-studious-moveRight.webp": "fdb7a5c4e2a5de087250145b1d0f597951d21b850c57211aa8966390c728fba8",
+          "teddy-workingOut-moveRight.webp": "37a7dc6f9cb54ad46966d04c7e872898419b19c9cd64b764e822d8c2d720e323"
+        }
+      },
+      "reviewing": {
+        "source": "f1fc1143dda76df42135d21e4c230a0046d1044ff883b1c1c079ea36b60a2f69",
+        "strips": {
+          "teddy-sick-reviewing.webp": "e5c35bb6838561eaac66080adc36281eba79b78dbe4ec8c8b5d0c09099b92f6f",
+          "teddy-studious-reviewing.webp": "f02603dd6ed570635046ff087a41651d72bce8a6123ea5d7853afd0b5329236a",
+          "teddy-workingOut-reviewing.webp": "b14c5eb0c9690b60daf0875288eeb9021dbf1574232fee350fd5a8461550523b"
+        }
+      },
+      "thinking": {
+        "source": "ebf10ff6118b7ddc466151da7155c6de379edacf5c21531ad498802d03b7cf9d",
+        "strips": {
+          "teddy-sick-thinking.webp": "7fa6d36042995980369ca8507e987d4e75e9a8613352ceb64126abdb71fec74b",
+          "teddy-studious-thinking.webp": "0ff6212574cb8d21dfcf4909959bf247bb6442bb11ff97e436a021ec67c6ec4e",
+          "teddy-workingOut-thinking.webp": "6e5732e360712c4e9245a5b89dd64875c542d7c6ab6c40aec444fa56935bb3ff"
+        }
+      },
+      "waiting": {
+        "source": "46c43fcfc4c609fb1a344be083032ce2f753948e23c202b942d65127fd2a599d",
+        "strips": {
+          "teddy-sick-waiting.webp": "cfd5e70750297dee753dc99a22b3068de864062ecb07850fd65c10762cf7743e",
+          "teddy-studious-waiting.webp": "4dedc6851b661f39f35b643835f911365258876b1a94eea94c924347c206f2ad",
+          "teddy-workingOut-waiting.webp": "e905f0bb5def114d1cd255ce3115420720baae6ec30dbc58ff58cf04ff037efc"
+        }
+      },
+      "wave": {
+        "source": "cda225a342c409c7a5cbf7aa4678ce01606e4eab84ad05aee08357b930c45e1c",
+        "strips": {
+          "teddy-sick-wave.webp": "d58fd373e5d42903ec6e80eb64970f703db54e01a734520fe8c34a94347d8f57",
+          "teddy-studious-wave.webp": "4eb39ca5919690b29743d77e28666a6a338b2246120b1168b5b09d03ab43be26",
+          "teddy-workingOut-wave.webp": "51587ea56a46b139bba8f9afa2add817f5eac9cc6be628ffcc595eeefaa642ae"
+        }
+      }
+    },
+    "atlas": "0f9a75ac5fa06704766d7c1e28bd570e73ff7daefb3c14a80a0f04d747681804",
+    "standard": {
+      "disappointed": {
+        "bounds": [
+          [
+            41,
+            296,
+            253,
+            485
+          ],
+          [
+            308,
+            297,
+            521,
+            485
+          ],
+          [
+            577,
+            297,
+            791,
+            486
+          ],
+          [
+            846,
+            296,
+            1061,
+            487
+          ],
+          [
+            1111,
+            295,
+            1327,
+            487
+          ],
+          [
+            1384,
+            296,
+            1598,
+            486
+          ],
+          [
+            1653,
+            296,
+            1866,
+            485
+          ],
+          [
+            1921,
+            296,
+            2134,
+            485
+          ]
+        ],
+        "scale": 1.4761904761904763,
+        "source_sha256": "9a84ff9385fdaa519079a230bdc4a98cabfde65a8d9642e789cd0570936a054f"
+      },
+      "hop": {
+        "bounds": [
+          [
+            77,
+            252,
+            384,
+            518
+          ],
+          [
+            501,
+            271,
+            809,
+            518
+          ],
+          [
+            931,
+            201,
+            1232,
+            460
+          ],
+          [
+            1356,
+            236,
+            1659,
+            496
+          ],
+          [
+            1783,
+            252,
+            2090,
+            518
+          ]
+        ],
+        "scale": 1.0487012987012987,
+        "source_sha256": "9cba2aed06a22be789c21ed5bfa9eec54c411826da08f9a486e5075c26686699"
+      },
+      "idle": {
+        "bounds": [
+          [
+            41,
+            250,
+            322,
+            491
+          ],
+          [
+            402,
+            248,
+            683,
+            488
+          ],
+          [
+            764,
+            250,
+            1045,
+            491
+          ],
+          [
+            1126,
+            250,
+            1407,
+            491
+          ],
+          [
+            1488,
+            250,
+            1769,
+            491
+          ],
+          [
+            1850,
+            250,
+            2131,
+            491
+          ]
+        ],
+        "scale": 1.1494661921708185,
+        "source_sha256": "ebd16fd0de12b6bc9dd46cf99a9f413a0df427ed98506581c10ab6fb7220025a"
+      },
+      "look-first": {
+        "bounds": [
+          [
+            33,
+            286,
+            252,
+            476
+          ],
+          [
+            301,
+            285,
+            521,
+            476
+          ],
+          [
+            570,
+            286,
+            791,
+            476
+          ],
+          [
+            840,
+            285,
+            1060,
+            476
+          ],
+          [
+            1109,
+            285,
+            1329,
+            476
+          ],
+          [
+            1378,
+            285,
+            1598,
+            476
+          ],
+          [
+            1647,
+            286,
+            1868,
+            476
+          ],
+          [
+            1916,
+            285,
+            2137,
+            476
+          ]
+        ],
+        "scale": 1.4234693877551021,
+        "source_sha256": "70d89cfe019e0706864ffba649d25ea335f394b6fb54338399d57bed6243de49"
+      },
+      "look-second": {
+        "bounds": [
+          [
+            25,
+            279,
+            248,
+            480
+          ],
+          [
+            297,
+            278,
+            520,
+            479
+          ],
+          [
+            568,
+            278,
+            791,
+            479
+          ],
+          [
+            840,
+            277,
+            1061,
+            479
+          ],
+          [
+            1110,
+            277,
+            1331,
+            479
+          ],
+          [
+            1381,
+            277,
+            1603,
+            479
+          ],
+          [
+            1652,
+            277,
+            1874,
+            479
+          ],
+          [
+            1923,
+            277,
+            2147,
+            479
+          ]
+        ],
+        "scale": 1.4234693877551021,
+        "source_sha256": "3bf7eacb5981dbab4fffd98c11a1d24db0c04d462cc2340774947c3185168bad"
+      },
+      "move-left": {
+        "bounds": [
+          [
+            55,
+            274,
+            249,
+            465
+          ],
+          [
+            310,
+            292,
+            510,
+            465
+          ],
+          [
+            571,
+            269,
+            771,
+            466
+          ],
+          [
+            845,
+            273,
+            1043,
+            465
+          ],
+          [
+            1112,
+            273,
+            1308,
+            465
+          ],
+          [
+            1374,
+            292,
+            1574,
+            465
+          ],
+          [
+            1635,
+            269,
+            1835,
+            466
+          ],
+          [
+            1909,
+            272,
+            2106,
+            467
+          ]
+        ],
+        "scale": 1.453125,
+        "source_sha256": "0c503a72234b855d76f89fad91ccf0137703ff83c76360539421350bdcb50c0f"
+      },
+      "move-right": {
+        "bounds": [
+          [
+            41,
+            264,
+            256,
+            455
+          ],
+          [
+            304,
+            284,
+            523,
+            456
+          ],
+          [
+            585,
+            264,
+            793,
+            456
+          ],
+          [
+            850,
+            264,
+            1066,
+            455
+          ],
+          [
+            1118,
+            264,
+            1336,
+            456
+          ],
+          [
+            1386,
+            284,
+            1606,
+            456
+          ],
+          [
+            1668,
+            264,
+            1876,
+            456
+          ],
+          [
+            1933,
+            264,
+            2149,
+            455
+          ]
+        ],
+        "scale": 1.4607329842931938,
+        "source_sha256": "23c43cd8c7ceb22ffe0ce003b7fa15f12fe4b4f91eff669b670be0d63538dae5"
+      },
+      "reviewing": {
+        "bounds": [
+          [
+            66,
+            273,
+            325,
+            502
+          ],
+          [
+            428,
+            258,
+            678,
+            502
+          ],
+          [
+            769,
+            259,
+            1020,
+            502
+          ],
+          [
+            1122,
+            265,
+            1381,
+            502
+          ],
+          [
+            1478,
+            263,
+            1736,
+            502
+          ],
+          [
+            1833,
+            265,
+            2092,
+            502
+          ]
+        ],
+        "scale": 1.1722689075630253,
+        "source_sha256": "ec1bd0663d33d5b44f380668592975117ece1dea89bd5ce09f0616e0c38b47b6"
+      },
+      "thinking": {
+        "bounds": [
+          [
+            69,
+            255,
+            325,
+            478
+          ],
+          [
+            419,
+            249,
+            672,
+            478
+          ],
+          [
+            778,
+            256,
+            1035,
+            478
+          ],
+          [
+            1134,
+            255,
+            1390,
+            478
+          ],
+          [
+            1495,
+            251,
+            1746,
+            478
+          ],
+          [
+            1850,
+            255,
+            2106,
+            478
+          ]
+        ],
+        "scale": 1.251121076233184,
+        "source_sha256": "ec6a45695bc085de884837c7a105d288dc740255e84b6c0d64e0cb121e9a8c6b"
+      },
+      "waiting": {
+        "bounds": [
+          [
+            61,
+            267,
+            313,
+            489
+          ],
+          [
+            423,
+            263,
+            670,
+            490
+          ],
+          [
+            782,
+            268,
+            1033,
+            489
+          ],
+          [
+            1132,
+            266,
+            1384,
+            489
+          ],
+          [
+            1497,
+            263,
+            1743,
+            490
+          ],
+          [
+            1847,
+            266,
+            2100,
+            489
+          ]
+        ],
+        "scale": 1.251121076233184,
+        "source_sha256": "1b5037aec7ff4b0f2896ceb13e1e131e52922f62c15fae79b7f97ac033d2fd3f"
+      },
+      "wave": {
+        "bounds": [
+          [
+            95,
+            209,
+            448,
+            525
+          ],
+          [
+            641,
+            208,
+            995,
+            525
+          ],
+          [
+            1183,
+            200,
+            1537,
+            525
+          ],
+          [
+            1726,
+            209,
+            2078,
+            525
+          ]
+        ],
+        "scale": 0.8815165876777251,
+        "source_sha256": "31a39d98ecf910341a17a29749814952f9b4632262c2a3df55166c197385dfbf"
+      }
+    },
+    "standard_strips": {
+      "CompanionTeddyMotionDisappointed.png": "674bb982a6ed2c7846b412c0c70da6c35cc51f2abc3cf8cb85383c3ac68278ca",
+      "CompanionTeddyMotionIdle.png": "85c5002304fa24d4fe1a1cda694570ffe28a35b57027e3bd8470836b28032992",
+      "CompanionTeddyMotionJump.png": "b2847cef44cac7e5923adb85ea0cc1dc263b16aaf1d5ff4717bf4a86f7a4feec",
+      "CompanionTeddyMotionLookAround.png": "ac176d9d757b2dbecc4a9d5fc0838d5848def4ff5887d4dfa3c6e401e48acece",
+      "CompanionTeddyMotionMoveLeft.png": "8f11c8a0872394b8b0918919acc1ffe8023bcd74399c6d5179be116a87ab4a4c",
+      "CompanionTeddyMotionMoveRight.png": "b36c370d90230793e9dd737b94ac19f99f1176768715238eafc67d4e6391d08f",
+      "CompanionTeddyMotionReviewing.png": "e9232eabfb928cc34737961ed3fa29fddffba4a7c25de13e18fedeead855ec86",
+      "CompanionTeddyMotionThinking.png": "2f1c3c365fead8f4923bab1810768d038a4954a5813547351b43ba82123477a3",
+      "CompanionTeddyMotionWaiting.png": "3b48089ce723b0375de0b94c31be1621ff9411f7b7d27687a9e4d856c0b83603",
+      "CompanionTeddyMotionWave.png": "709bfab3fdd9e8539b8f2a3c3406d1ff379508ee66d59c1919ef2741b102e121"
+    },
+    "workout_rgba": "29d1adf91b9e36a968e54afd98bbb207ce252ca470620631ad17d44b9671be77",
+    "workout_source": "dfc218c1dd22161879e4a84e4b4f2c0e851c320eaced888b1ceaee23324441e1"
+  },
+  "wisp": {
+    "activity": {
+      "disappointed": {
+        "source": "563ca884a06e5bf75eb8dea317666174e898f4b1a416997d586b8bb4a0feb3af",
+        "strips": {
+          "wisp-sick-disappointed.webp": "f218a14a040cf57a01d14bf47ac2bedc6219bcc4bf09eaac5850f7cd666f3423",
+          "wisp-studious-disappointed.webp": "9dda1d14a36831ea56dc7cd4ebf9005c30a02109d738da20ff4df3b09c3fca8e",
+          "wisp-workingOut-disappointed.webp": "e74b3eab341c5adb0c30253832953fc6c18480fe1ee71739502689ea15c0a401"
+        }
+      },
+      "idle": {
+        "source": "277252bcb5657b719291b636557eb65b24fa38275e814202e504625abb266f2f",
+        "strips": {
+          "wisp-sick-idle.webp": "9dc4fc521908c37cc20d21556420b731cb8fca713915c7de54846d194e08797e",
+          "wisp-studious-idle.webp": "8475543c810a1abc289fb91cc60bee76e2fa7edecfa38317222c85061722e0e9",
+          "wisp-workingOut-idle.webp": "963ba5c8c3c9bb0613e5ce566d38939646617a51e74529a4f926b56e60566261"
+        }
+      },
+      "jump": {
+        "source": "8c2d4a071d1022c1ea0f961ae82a01de4e618c4f939a54155f0bfec1c307faf4",
+        "strips": {
+          "wisp-sick-jump.webp": "157163a472a6a35d93fcdf866961334b348f3ccaffc291eebf3010cd5e5018b4",
+          "wisp-studious-jump.webp": "4f33c70f8ae1f5195b5ea41eadc5bcf2a1ede002a111e8a11df06f3349327254",
+          "wisp-workingOut-jump.webp": "9d8587734b348d616c04173e0fdc13b67f6abcb78928bf5ce7c938e52984bda7"
+        }
+      },
+      "lookAround": {
+        "source": "3f10aea15a457cbcc4bc102e5778979d47723c167efb987c5f85a35753edec95",
+        "strips": {
+          "wisp-sick-lookAround.webp": "af2fc3a9e9647824fa20ad89aee95eb38a2ac3e2d887db046ce8bc250c3d9238",
+          "wisp-studious-lookAround.webp": "4d714e947e94eecd95104a53f0ffba468519783ef2723ca9b0a835305059cd2d",
+          "wisp-workingOut-lookAround.webp": "3b2b1e7f734fee90f90b64bc3243ba804d73db949ab4d04bd1c32b3657cc5de9"
+        }
+      },
+      "lookDiagonal": {
+        "source": "3bab858d7114d8a93a90278cff3e93da7a145a08c4d4b72b2b610456a7a6247c",
+        "strips": {
+          "wisp-sick-lookDiagonal.webp": "26deded158eccd32dc24fe24f693bc1f055f2cdd8b60860104f71cf71beddadc",
+          "wisp-studious-lookDiagonal.webp": "115ecca309b99dc3e5d1d7db690ccc808e80b94141e9e2d18c3d5c223e22410c",
+          "wisp-workingOut-lookDiagonal.webp": "c2dd281abde903f9ef3c681775410ed4fe467b941b6df0610fc57f8ba79913b8"
+        }
+      },
+      "moveLeft": {
+        "source": "db8d4f1341e0e08da0bddbde56d13f2d5fe65009909b06d1068c12abc066e6c0",
+        "strips": {
+          "wisp-sick-moveLeft.webp": "d5df82ac3a9d93541b23a8809495a224e175188485881cded9d26110e6abc249",
+          "wisp-studious-moveLeft.webp": "283040f2e76e49d842c929cb06e93c4fad11434053137af9c66124c63bcb3c3c",
+          "wisp-workingOut-moveLeft.webp": "c63d61e09520b4a69c7542ea2939e8f2c407674d430f042c87a5254639647fa3"
+        }
+      },
+      "moveRight": {
+        "source": "e5770fe12805f9767b1fd52950c053ec41c9f4af8cab6927e53a3337e40a49c0",
+        "strips": {
+          "wisp-sick-moveRight.webp": "0a3217d13d281285f0ebde095f45d190161866b7e63ab39f013ba0df997b6490",
+          "wisp-studious-moveRight.webp": "fa469d5c2404d345ccb0170fa9f3daa0584816e11c903e12c5e4780c0596d7f1",
+          "wisp-workingOut-moveRight.webp": "ce82c73772eeb0a67e60b09a639e859e85c02e79ee146bd1d85b8dd86e7b8242"
+        }
+      },
+      "reviewing": {
+        "source": "120e3ac3f86371aab567fd10fde8aa401ae4e0c8990bebeb02f1b367f5160a92",
+        "strips": {
+          "wisp-sick-reviewing.webp": "ebf25687c9e3c6f15066875f7d45ebcde3c627458008b88c55e1a040499569a4",
+          "wisp-studious-reviewing.webp": "8ae2549381f5d0e5ab47c1710e0b5835211add5a72cbd3f15200f87a1f44da29",
+          "wisp-workingOut-reviewing.webp": "9f92380872c4e1df11d5b09a79dd97311a9f263d5fa7a49622813f5eab928ef5"
+        }
+      },
+      "thinking": {
+        "source": "fe0cf1aa77a539cac38e97989bbd8ab0edb617e74c48ad060ddbc0e74bd46744",
+        "strips": {
+          "wisp-sick-thinking.webp": "52c66c82732db613ec37ca2f00f164760f095bb173e4a9bbc37823cf0a4ab03f",
+          "wisp-studious-thinking.webp": "6c486a80c0b114b00f475b6d418349b8840280226d5fe95fdf26c1c4ae12ef77",
+          "wisp-workingOut-thinking.webp": "9b1f24a19ccdd471fdb1c2c2fd3aa2384f144bbbefa3163602b709766fb40998"
+        }
+      },
+      "waiting": {
+        "source": "dedf5fe30e6b2cba96c9cd44ed041ea71f8b725864e406e1b51138f8f6db6b59",
+        "strips": {
+          "wisp-sick-waiting.webp": "4d51f992f5e5b6dc7c61c97f351bc5969d175ad82d35348dd31c9a744e3c000c",
+          "wisp-studious-waiting.webp": "549ddb7018ea12b3fad4269f47f916b837cb07747fa7f408ababf959f52fe17a",
+          "wisp-workingOut-waiting.webp": "a653c387aadc5d91c8d45ee66cb3754fd5c15a899426df8ca34f556cd2ade886"
+        }
+      },
+      "wave": {
+        "source": "c493c968fff48ee95ea7aa574c6160fa34f2360e7aef3f2b6d4654899377b657",
+        "strips": {
+          "wisp-sick-wave.webp": "5007612b2ef260f58c0d3ceb36e74600e983e0161d46a1b00aea7c76dfec29f5",
+          "wisp-studious-wave.webp": "fd15f29d84b7db08d9f035448cff3bbec538d7479a2272e057c9bfc76ceaddd4",
+          "wisp-workingOut-wave.webp": "7a93c09ec1ab864ff660c76137f95f69a289b0894faae2c584ba1406e0a1ee64"
+        }
+      }
+    },
+    "atlas": "ddc51b36d1357bf9d831093e4034313470edb6713458bba83c22f1a89a44231f",
+    "standard": {
+      "disappointed": {
+        "bounds": [
+          [
+            42,
+            299,
+            245,
+            484
+          ],
+          [
+            311,
+            300,
+            514,
+            484
+          ],
+          [
+            578,
+            300,
+            781,
+            485
+          ],
+          [
+            846,
+            301,
+            1049,
+            485
+          ],
+          [
+            1114,
+            301,
+            1318,
+            486
+          ],
+          [
+            1382,
+            300,
+            1586,
+            484
+          ],
+          [
+            1651,
+            300,
+            1854,
+            484
+          ],
+          [
+            1920,
+            299,
+            2123,
+            484
+          ]
+        ],
+        "scale": 1.5931372549019607,
+        "source_sha256": "8d0de0a8e28c7511ee0818028b22d654e46efd204484797975262abc9742941a"
+      },
+      "hop": {
+        "bounds": [
+          [
+            66,
+            259,
+            378,
+            546
+          ],
+          [
+            494,
+            283,
+            808,
+            542
+          ],
+          [
+            922,
+            196,
+            1230,
+            453
+          ],
+          [
+            1347,
+            240,
+            1655,
+            504
+          ],
+          [
+            1780,
+            260,
+            2093,
+            546
+          ]
+        ],
+        "scale": 1.035031847133758,
+        "source_sha256": "d96c98718b64a4fc1c3be09419dfa0b185563227dfd536cc5f3301b533f44f6f"
+      },
+      "idle": {
+        "bounds": [
+          [
+            58,
+            279,
+            307,
+            511
+          ],
+          [
+            417,
+            273,
+            666,
+            501
+          ],
+          [
+            775,
+            279,
+            1026,
+            511
+          ],
+          [
+            1136,
+            279,
+            1386,
+            511
+          ],
+          [
+            1497,
+            279,
+            1747,
+            511
+          ],
+          [
+            1857,
+            279,
+            2108,
+            511
+          ]
+        ],
+        "scale": 1.294820717131474,
+        "source_sha256": "209f208e1ef8d9099a00995abe64506ac2c935244d1b6896989420db987c332e"
+      },
+      "look-first": {
+        "bounds": [
+          [
+            42,
+            297,
+            232,
+            476
+          ],
+          [
+            313,
+            297,
+            504,
+            476
+          ],
+          [
+            583,
+            297,
+            775,
+            476
+          ],
+          [
+            854,
+            297,
+            1046,
+            476
+          ],
+          [
+            1125,
+            297,
+            1316,
+            476
+          ],
+          [
+            1396,
+            296,
+            1587,
+            476
+          ],
+          [
+            1667,
+            297,
+            1858,
+            476
+          ],
+          [
+            1938,
+            296,
+            2130,
+            476
+          ]
+        ],
+        "scale": 1.6927083333333333,
+        "source_sha256": "389bbbdd8f3044d00cdb40ca7722401976a305644e79ca3d67cead7ac3dad5e6"
+      },
+      "look-second": {
+        "bounds": [
+          [
+            33,
+            306,
+            239,
+            485
+          ],
+          [
+            301,
+            305,
+            506,
+            485
+          ],
+          [
+            568,
+            304,
+            773,
+            485
+          ],
+          [
+            838,
+            304,
+            1042,
+            485
+          ],
+          [
+            1104,
+            302,
+            1310,
+            485
+          ],
+          [
+            1377,
+            302,
+            1582,
+            485
+          ],
+          [
+            1648,
+            302,
+            1852,
+            485
+          ],
+          [
+            1918,
+            302,
+            2122,
+            485
+          ]
+        ],
+        "scale": 1.5776699029126213,
+        "source_sha256": "c953282daa93ec0577efd4d4d47d0ae797523bed5ab32a0f753c9febd36c228c"
+      },
+      "move-left": {
+        "bounds": [
+          [
+            49,
+            297,
+            232,
+            473
+          ],
+          [
+            316,
+            310,
+            498,
+            472
+          ],
+          [
+            577,
+            295,
+            762,
+            469
+          ],
+          [
+            851,
+            294,
+            1039,
+            473
+          ],
+          [
+            1117,
+            294,
+            1305,
+            473
+          ],
+          [
+            1386,
+            309,
+            1569,
+            472
+          ],
+          [
+            1649,
+            295,
+            1833,
+            468
+          ],
+          [
+            1923,
+            294,
+            2110,
+            473
+          ]
+        ],
+        "scale": 1.7287234042553192,
+        "source_sha256": "1859d904386adb944e35a2da8c2102ab2674a426e6def9d4e37145fc7dfba481"
+      },
+      "move-right": {
+        "bounds": [
+          [
+            47,
+            298,
+            237,
+            478
+          ],
+          [
+            317,
+            309,
+            506,
+            478
+          ],
+          [
+            586,
+            291,
+            774,
+            466
+          ],
+          [
+            854,
+            295,
+            1045,
+            475
+          ],
+          [
+            1122,
+            298,
+            1312,
+            478
+          ],
+          [
+            1392,
+            307,
+            1580,
+            478
+          ],
+          [
+            1660,
+            291,
+            1847,
+            466
+          ],
+          [
+            1924,
+            296,
+            2114,
+            476
+          ]
+        ],
+        "scale": 1.7015706806282722,
+        "source_sha256": "f164bcbfdccb02368315020b5c4ac3308a2459812a7373465e0580c3df19ec4c"
+      },
+      "reviewing": {
+        "bounds": [
+          [
+            65,
+            274,
+            321,
+            500
+          ],
+          [
+            422,
+            264,
+            674,
+            500
+          ],
+          [
+            770,
+            264,
+            1021,
+            500
+          ],
+          [
+            1124,
+            265,
+            1382,
+            506
+          ],
+          [
+            1479,
+            277,
+            1736,
+            501
+          ],
+          [
+            1834,
+            264,
+            2093,
+            506
+          ]
+        ],
+        "scale": 1.2548262548262548,
+        "source_sha256": "31c9b1ccaf6718288433dcf721e01eb2db62aa034542118ab474edcaf7062c42"
+      },
+      "thinking": {
+        "bounds": [
+          [
+            72,
+            267,
+            315,
+            499
+          ],
+          [
+            412,
+            267,
+            655,
+            499
+          ],
+          [
+            778,
+            267,
+            1022,
+            499
+          ],
+          [
+            1142,
+            267,
+            1386,
+            499
+          ],
+          [
+            1506,
+            265,
+            1747,
+            498
+          ],
+          [
+            1857,
+            267,
+            2101,
+            500
+          ]
+        ],
+        "scale": 1.3319672131147542,
+        "source_sha256": "496362588d625ee6a3c03ebffbf5c5a275f753c40aa694627d7d310e8ae95f4c"
+      },
+      "waiting": {
+        "bounds": [
+          [
+            59,
+            277,
+            309,
+            511
+          ],
+          [
+            424,
+            277,
+            671,
+            511
+          ],
+          [
+            778,
+            277,
+            1028,
+            512
+          ],
+          [
+            1134,
+            277,
+            1385,
+            512
+          ],
+          [
+            1490,
+            278,
+            1738,
+            511
+          ],
+          [
+            1852,
+            277,
+            2101,
+            512
+          ]
+        ],
+        "scale": 1.294820717131474,
+        "source_sha256": "c2eebb89ba08b89e97141907bf70b95ac73ffda8406050e1010d6fc2d181fe30"
+      },
+      "wave": {
+        "bounds": [
+          [
+            95,
+            211,
+            446,
+            555
+          ],
+          [
+            640,
+            211,
+            987,
+            550
+          ],
+          [
+            1184,
+            207,
+            1528,
+            549
+          ],
+          [
+            1724,
+            211,
+            2076,
+            555
+          ]
+        ],
+        "scale": 0.9232954545454546,
+        "source_sha256": "24130b67f121be6f5b85b81903a33702d11d207d83567cef778ae0306b171c21"
+      }
+    },
+    "standard_strips": {
+      "CompanionWispMotionDisappointed.png": "d101e707fb43e998c52a0c9ab93e3b64bcb1a337892752bcfed99c77a9622e18",
+      "CompanionWispMotionIdle.png": "a680217b91a91004bc3f29257669f170bce227c6074d5d1b37f503b3d688047b",
+      "CompanionWispMotionJump.png": "7640dce2c4d2e3e291562acf426ad42834881f24f46685197f7d5d242151059d",
+      "CompanionWispMotionLookAround.png": "0e8be04668a26dd978ae12c98e801a01c609812b6fbd5636f7c8af95d654b2c5",
+      "CompanionWispMotionMoveLeft.png": "43dfa76a06c91d9ef9b43c33576f81d4d741fb209f91c9af0a44d73501562dcc",
+      "CompanionWispMotionMoveRight.png": "99ac627da9c18cd7da7d9cefd1cbcc931d742ef17c41dbbffbf87e4c3ee5ffdb",
+      "CompanionWispMotionReviewing.png": "8b087e5284e51282f345daf23d2aaede7bc15b2066269fc22a252e767ebfe88a",
+      "CompanionWispMotionThinking.png": "9c4a6ae2fbd05410c9ec311c04117e7a097c83b5e3a1a267b5316c886c6d4a5c",
+      "CompanionWispMotionWaiting.png": "589cdae1847c9b5e002506fb4b80c89d0063fc0b9d8d5f4446939cc881bbb2c0",
+      "CompanionWispMotionWave.png": "25bdfc22600f32f03067f161ef41f334c932e7ad9685e0966b30127b6fe1029c"
+    },
+    "workout_rgba": "b8988419cb7acd5256b8310198d6d226284da870fb1ba75ce3bceeb35d6f0fb2",
+    "workout_source": "33f4394959fd7d4815a643227f6de38aacc29a206ee8ab91dbb77b5cb8f9acc8"
+  }
+}

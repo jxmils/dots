@@ -86,7 +86,7 @@ for filename, entry in motion_sources.items():
         assert data[:4] == b"RIFF" and data[8:12] == b"WEBP"
         assert hashlib.sha256(data).hexdigest() == digest, name
         mood_files.add(name)
-assert mood_files == {p.name for p in (ROOT / "Resources/MoodMotion").iterdir() if not p.name.startswith(".")}
+
 print("Verified all ten illustrated movements for 29 Dotlings in three moods, including eight gaze directions")
 
 # The December characters draw gestures from their own illustrated mood sheets.
@@ -101,20 +101,45 @@ catalog_names = {k.strip() for line in re.findall(r"^    case (.+)$", swift, re.
 assert catalog_names == kinds | set(records), "A shipping kind lacks a checked artwork collection"
 assert set(records) == {name.lower() for name in json.loads((season / "approved.json").read_text())}
 assert len(recipe["moods"]) == 9
-bundled = set()
+painted = json.loads((season / "Painted/manifest.json").read_text())
+assert set(painted) == set(records)
+masters = season / "Painted/Sources"
+fingerprints = json.loads((season/"Painted/source-hashes.json").read_text())
+for filename, expected in fingerprints.items():
+    assert hashlib.sha256((masters/filename).read_bytes()).hexdigest() == expected, filename
+standard_actions = {"Idle":6,"MoveRight":8,"MoveLeft":8,"Wave":4,"Jump":5,"Disappointed":8,
+                    "Waiting":6,"Thinking":6,"Reviewing":6,"LookAround":16}
 for name in recipe["names"]:
     kind = name.lower()
     entry = records[kind]
     assert entry["reference"] == hashlib.sha256((season / f"{name}.png").read_bytes()).hexdigest()
     assert entry["accessories"] == hashlib.sha256((season / "Accessories.png").read_bytes()).hexdigest()
     assert entry["shell"] == hashlib.sha256((season / "OpenShell.png").read_bytes()).hexdigest()
-    sprites = {f"MoodPoses/{kind}-{m}-{i}.webp" for m in recipe["moods"] for i in range(1,20)}
-    stills = {f"Companion{name}Atlas.png", f"Companion{name}TouchAtlas.png", f"EggHatch{name}Strip.png"}
-    assert set(entry["files"]) == sprites | stills
-    for path, digest in entry["files"].items():
-        assert hashlib.sha256((ROOT / "Resources" / path).read_bytes()).hexdigest() == digest, path
-    bundled.update(sprites)
-assert bundled == {str(p.relative_to(ROOT / "Resources")) for p in (ROOT / "Resources/MoodPoses").glob("*.webp")}
+    for filename in (f"Companion{name}TouchAtlas.png", f"EggHatch{name}Strip.png"):
+        assert hashlib.sha256((ROOT/"Resources"/filename).read_bytes()).hexdigest() == entry["files"][filename]
+    current = painted[kind]
+    assert hashlib.sha256((ROOT/"Resources"/f"Companion{name}Atlas.png").read_bytes()).hexdigest() == current["atlas"]
+    jobs = json.loads((season/"Painted"/f"{name}.json").read_text())
+    assert len(jobs) == 22 and len({(job["mode"], job["action"]) for job in jobs}) == 22
+    for job in jobs:
+        assert job["pet"] == name and all(path in fingerprints for path in job["refs"])
+        action = job["action"]
+        actual = current["standard"][action]["source_sha256"] if job["mode"] == "standard" else current["activity"][action]["source"]
+        assert actual == fingerprints[job["dest"]], (name, action, job["mode"])
+    assert set(current["activity"]) == illustrated_actions
+    for action, receipt in current["activity"].items():
+        expected = {f"{kind}-{mood}-{action}.webp" for mood in ("sick","studious","workingOut")}
+        assert set(receipt["strips"]) == expected
+        for filename, fingerprint in receipt["strips"].items():
+            assert hashlib.sha256((ROOT/"Resources/MoodMotion"/filename).read_bytes()).hexdigest() == fingerprint, filename
+        mood_files.update(expected)
+    for suffix, count in standard_actions.items():
+        filename = f"Companion{name}Motion{suffix}.png"
+        data = (ROOT/"Resources"/filename).read_bytes()
+        assert struct.unpack(">II", data[16:24]) == (384*count,416), filename
+        assert hashlib.sha256(data).hexdigest() == current["standard_strips"][filename], filename
+    assert current["standard"]["move-left"]["source_sha256"] != current["standard"]["move-right"]["source_sha256"]
+assert mood_files == {p.name for p in (ROOT/"Resources/MoodMotion").glob("*.webp")}
 app_resources = {project[project[i]["fileRef"]]["path"] for phase in targets["Dots"]["buildPhases"]
                  if project[phase]["isa"] == "PBXResourcesBuildPhase" for i in project[phase]["files"]}
 assert "Resources/MoodPoses" not in app_resources

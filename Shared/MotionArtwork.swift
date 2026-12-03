@@ -35,11 +35,6 @@ enum MotionArtwork {
     }
 
     static func paths(_ action: DotlingAnimation, kind: CompanionKind, mood: Mood) -> [String] {
-        if kind.hasMoodPoses {
-            return Set(action.moodPoseIndices).sorted().filter { $0 != 0 }.map {
-                "MoodPoses/\(kind.rawValue)-\(mood.rawValue)-\($0).webp"
-            }
-        }
         if [.studious, .sick, .workingOut].contains(mood) {
             let actions = action == .lookAround ? [action.rawValue, "lookDiagonal"] : [action.rawValue]
             return actions.map { "MoodMotion/\(kind.rawValue)-\(mood.rawValue)-\($0).webp" }

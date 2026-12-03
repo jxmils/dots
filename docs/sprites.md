@@ -41,7 +41,7 @@ The older Dusk trial is preserved for provenance. Widgets display still images.
 
 Sick, Studious and Working Out occupy the third row of each character’s mood atlas. Sick holds a thermometer at the mouth. Studious wears reading glasses and holds an open book. Working Out wears a headband and holds a pair of small dumbbells. All three use the same resting scale, gestures and timing as the other moods. Their movements are painted with the matching props throughout. Exact prompts and export settings are in `Art/MoodPortraits/v001/`.
 
-The seven December companions shipped with a separate [registered-portrait implementation](../Art/NewCompanions/December-2026/README.md). Its fixed-portrait transform checks apply to assets still on that path. That implementation is retained for existing assets during repair; it is not the authoring default for new Dotlings. The older 29 companions retain their original illustrated artwork.
+The [seven December companions](../Art/NewCompanions/December-2026/README.md) use the same illustrated playback as the original 29. Their individual sources, fitted workout gear and file fingerprints are retained with the art. Their previously approved Happy, reading, and hatch artwork remains the identity reference.
 
 ## Interaction
 

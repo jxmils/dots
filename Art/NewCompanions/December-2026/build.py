@@ -153,10 +153,7 @@ def build(name):
 
 
 if __name__ == "__main__":
-    DEST.mkdir(exist_ok=True)
-    manifest = HERE / "manifest.json"
-    records = json.loads(manifest.read_text()) if manifest.exists() else {}
-    for name in sys.argv[1:] or FEATURES:
-        records[name.lower()] = build(name)
-        manifest.write_text(json.dumps(records, indent=2, sort_keys=True) + "\n")
-        print(f"Packed {name}", flush=True)
+    # Keep existing rebuild commands on the same painted path as the app.
+    import runpy
+    painted = runpy.run_path(str(HERE / "Painted/build.py"))
+    painted["run"](HERE / "Painted/Sources", sys.argv[1:] or painted["NAMES"])

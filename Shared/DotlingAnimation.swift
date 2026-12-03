@@ -60,22 +60,6 @@ enum DotlingAnimation: String, CaseIterable, Identifiable {
         }
     }
 
-    // Positions on each illustrated five-column mood sheet, in playback order.
-    var moodPoseIndices: [Int] {
-        switch self {
-        case .idle: [0, 0, 1, 2, 1, 0]
-        case .moveRight: [0, 14, 15, 5, 16, 15, 5, 0]
-        case .moveLeft: [0, 19, 18, 6, 19, 18, 6, 0]
-        case .wave: [0, 3, 4, 3]
-        case .jump: [0, 7, 8, 7, 0]
-        case .disappointed: [0, 11, 9, 1, 2, 1, 9, 0]
-        case .waiting: [0, 10, 1, 10, 13, 0]
-        case .thinking: [0, 11, 1, 2, 10, 0]
-        case .reviewing: [0, 12, 18, 1, 12, 0]
-        case .lookAround: [13, 13, 14, 14, 15, 15, 16, 16, 17, 17, 18, 18, 6, 6, 19, 19]
-        }
-    }
-
     func frame(at elapsed: Double) -> Int {
         var time = max(0, elapsed).truncatingRemainder(dividingBy: duration)
         for (index, hold) in durations.enumerated() {

@@ -48,7 +48,7 @@ def extract(cell):
     return cell.crop(bounds)
 
 
-def render_sheet(job):
+def render_sheet(job, destination=DEST):
     path, kind, action, resting = job
     with Image.open(path) as src:
         sheet = src.convert("RGBA")
@@ -95,7 +95,7 @@ def render_sheet(job):
             y = max(2,min(HEIGHT-h-2,baseline-h-lift))
             strip.paste(pose,(index*WIDTH+x,y))
         name = f"{kind}-{mood}-{action}.webp"
-        dest = DEST / name
+        dest = destination / name
         pending = dest.with_suffix(".tmp")
         strip.save(pending, "WEBP", quality=91, method=3, exact=False)
         pending.replace(dest)

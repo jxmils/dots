@@ -40,8 +40,8 @@ def extract(path,count):
   boxes.append((max(0,int(l)-2),max(0,int(ys.min())-2),min(rgb.shape[1],int(r)+2),min(rgb.shape[0],int(ys.max())+3)))
  return alpha,rgba,boxes
 
-def build(c,partial=False,export=False):
- d=P/c['id'];(d/'frames').mkdir(exist_ok=True);(d/'gifs').mkdir(exist_ok=True)
+def build(c,partial=False,export=False,*,source_dir=None,anchor=None,previews=True):
+ d=source_dir or P[c['id']];(d/'frames').mkdir(exist_ok=True);(d/'gifs').mkdir(exist_ok=True)
  if c['id']=='dusk':
   old=ROOT/'Art/Dusk/SpritePreview/complete-v001'
   frames={name:[Image.open(f).convert('RGBA') for f in sorted((old/'frames').glob(name+'-*.png'))] for name in COUNTS}
@@ -58,22 +58,33 @@ def build(c,partial=False,export=False):
   if not raw:return False
   reference=Image.open(d/'reference.png').convert('RGBA');bbox=reference.getbbox();rw=bbox[2]-bbox[0];rh=bbox[3]-bbox[1]
   target_height=min(250,330*rh/rw)
+  target_width=330
+  baseline=365
+  if anchor is not None:
+   left,top,right,baseline=anchor.getchannel('A').point(lambda a: 255 if a>=32 else 0).getbbox()
+   target_height=baseline-top
+   target_width=right-left
   look_heights=[b[3]-b[1] for name,(_,_,boxes) in raw.items() if name.startswith('look-') for b in boxes]
   for name,(alpha,rgba,boxes) in raw.items():
    selected=[boxes[0],boxes[-1]] if name=='hop' else boxes
    h=np.median([b[3]-b[1] for b in selected])
    if name.startswith('look-'):h=np.median(look_heights)
-   scale=min(target_height/h,330/max(b[2]-b[0] for b in boxes))
+   scale=min(target_height/h,target_width/max(b[2]-b[0] for b in boxes))
    restbase=np.median([b[3] for b in selected]);out=[]
+   if anchor is not None and name=='hop':
+    scale=min(scale,(baseline-3)/max(restbase-b[1] for b in boxes))
    for i,(x0,y0,x1,y1) in enumerate(boxes):
     region=alpha[y0+int((y1-y0)*.72):y1,x0:x1];weights=region.sum(axis=0)
     cx=x0+float(np.dot(np.arange(len(weights)),weights)/weights.sum())
     crop=Image.fromarray(rgba[y0:y1,x0:x1]).resize((round((x1-x0)*scale),round((y1-y0)*scale)),Image.Resampling.LANCZOS)
-    bottom=365+(y1-restbase)*scale if name=='hop' else 365
+    bottom=baseline+(y1-restbase)*scale if name=='hop' else baseline
     x=round(192-(cx-x0)*scale);y=round(bottom-crop.height)
     x=max(8,min(376-crop.width,x))
     assert y>=0 and y+crop.height<=416,(c['id'],name,i,'vertical crop',y,crop.size)
     cell=Image.new('RGBA',(384,416));cell.alpha_composite(crop,(x,y));out.append(cell)
+   if name=='idle' and anchor is not None:
+    out[0]=anchor.copy()
+    out[-1]=anchor.copy()
    frames[name]=out;metadata[name]={'scale':scale,'bounds':boxes,'source_sha256':hashlib.sha256((d/f'{name}-source.png').read_bytes()).hexdigest()}
   if 'move-right' in frames and 'move-left' not in frames:
    # Explicit left poses are required for the asymmetrical designs in jobs.json.
@@ -83,9 +94,10 @@ def build(c,partial=False,export=False):
   frames['look-around']=frames['look-first']+frames['look-second']
   frames['cardinals']=[frames['look-around'][i] for i in [0,4,8,12]]
  for name,ims in frames.items():
+  if not previews:continue
   for i,im in enumerate(ims):im.save(d/'frames'/f'{name}-{i+1:02}.png')
  for name,times in TIMES.items():
-  if name not in frames:continue
+  if not previews or name not in frames:continue
   ims=[]
   for im in frames[name]:
    canvas=Image.new('RGB',(384,446),BG);canvas.paste(im,(0,0),im)
@@ -98,7 +110,7 @@ def build(c,partial=False,export=False):
    canvas=Image.new('RGB',(384,446),BG);canvas.paste(im,(0,0),im)
    ImageDraw.Draw(canvas).text((192,423),c['name']+' · Up / right / down / left',font=SMALL,anchor='mm',fill=INK)
    anchors.append(canvas)
-  anchors[0].save(d/'gifs/cardinals.gif',save_all=True,append_images=anchors[1:],duration=800,loop=0,disposal=2)
+  if previews:anchors[0].save(d/'gifs/cardinals.gif',save_all=True,append_images=anchors[1:],duration=800,loop=0,disposal=2)
   assert sum(len(frames[n]) for n in TIMES)==73
   # Dedicated strips avoid decoding a giant atlas for each small reaction.
   for name,suffix in NAMES.items():
@@ -108,7 +120,7 @@ def build(c,partial=False,export=False):
    if export and c['id']!='dusk':
     strip.save(ROOT/'Resources'/f'Companion{c["id"].capitalize()}Motion{suffix}.png')
   overview=[]
-  for f in range(80):
+  for f in range(80 if previews else 0):
    canvas=Image.new('RGB',(960,1220),BG);draw=ImageDraw.Draw(canvas)
    draw.text((30,25),c['name']+' · complete animation set',font=FONT,fill=INK)
    for j,name in enumerate(TIMES):
@@ -118,8 +130,8 @@ def build(c,partial=False,export=False):
     im=frames[name][idx].resize((254,275),Image.Resampling.LANCZOS);canvas.paste(im,(x+(w-254)//2,y-15),im)
     draw.text((x+w/2,y+245),LABELS[name],font=SMALL,anchor='mm',fill=INK)
    draw.text((480,1200),'73 sprite frames · closed mouths',font=SMALL,anchor='mm',fill=INK);overview.append(canvas)
-  overview[0].save(d/'all-animations.gif',save_all=True,append_images=overview[1:],duration=40,loop=0,disposal=2)
-  overview[0].save(d/'poster.png')
+  if previews:overview[0].save(d/'all-animations.gif',save_all=True,append_images=overview[1:],duration=40,loop=0,disposal=2)
+  if previews:overview[0].save(d/'poster.png')
  receipt={'id':c['id'],'name':c['name'],'complete':complete,'frames':sum(len(frames[n]) for n in TIMES if n in frames),'states':{n:len(frames[n]) for n in TIMES if n in frames},'metadata':metadata,'app_exported':complete and export}
  (d/'manifest.json').write_text(json.dumps(receipt,indent=2)+'\n')
  print(c['id'],receipt['frames'],'frames', 'complete' if complete else 'partial',flush=True)

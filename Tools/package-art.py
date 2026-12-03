@@ -15,8 +15,6 @@ LIMIT = 300_000_000
 
 def destination(path):
     name = path.name
-    if path.parent.name == "MoodPoses":
-        return "Dots" if path.stem.rsplit("-", 1)[1] in ("1", "2") else "download"
     if path.parent.name == "MoodMotion":
         return "Dots" if name.endswith("-idle.webp") else "download"
     if "TouchAtlas" in name:
@@ -29,7 +27,7 @@ def destination(path):
 
 
 def files():
-    for pattern in ("*.png", "MoodPoses/*.webp", "MoodMotion/*.webp"):
+    for pattern in ("*.png", "MoodMotion/*.webp"):
         yield from sorted(SOURCE.glob(pattern))
 
 

@@ -205,9 +205,27 @@ def check_regressions(anchor):
     must_reject(check_rest, "Bao", "overwhelmed", anchor, changed)
 
 
+def check_painted_strip(path, count):
+    with Image.open(path) as sheet:
+        sheet = sheet.convert("RGBA")
+    check(sheet.size == (384 * count, 416), path.name, "unexpected strip dimensions")
+    fingerprints = set()
+    for i in range(count):
+        frame = sheet.crop((384*i, 0, 384*(i+1), 416))
+        bounds = frame.getchannel("A").point(lambda alpha: 255 if alpha >= 32 else 0).getbbox()
+        check(bounds and 0 < bounds[0] < bounds[2] < 384 and 0 < bounds[1] < bounds[3] < 416,
+              (path.name, i), "clipped or empty painted frame")
+        thumb = frame.resize((96, 104), Image.Resampling.BOX)
+        key_pixels = sum(a > 180 and min(r,b) > 200 and g < 82 for r,g,b,a in thumb.getdata())
+        check(key_pixels < 3, (path.name, i), "visible magenta background remains")
+        fingerprints.add(thumb.tobytes())
+    check(len(fingerprints) >= 3, path.name, "missing distinct painted poses")
+
+
 def main():
     locks = json.loads((SEASON / "approved.json").read_text())
     check(set(locks) == set(EYES), "approved.json", "expected seven approved characters")
+    painted = json.loads((SEASON / "Painted/manifest.json").read_text())
     for name, lock in locks.items():
         check(
             hashlib.sha256((SEASON / (name + ".png")).read_bytes()).hexdigest() == lock["portrait"],
@@ -226,11 +244,22 @@ def main():
             check_regressions(anchor)
         for j, mood in enumerate(MOODS):
             rest = cell(atlas, j)
-            check_rest(name, mood, anchor, rest)
-            for i in range(1, 20):
-                with Image.open(RES / f"MoodPoses/{name.lower()}-{mood}-{i}.webp") as pose:
-                    check_pose(name, mood, i, rest, pose.convert("RGBA"))
-    print("Verified seven approved portraits, 63 mood cells, and 1,197 decoded motion poses.")
+            if mood == "workingOut":
+                record = painted[name.lower()]
+                check(hashlib.sha256(rest.tobytes()).hexdigest() == record["workout_rgba"],
+                      name, "registered workout portrait changed")
+                check(hashlib.sha256((SEASON/"Workout"/f"{name}.png").read_bytes()).hexdigest() == record["workout_source"],
+                      name, "painted workout master changed")
+            else:
+                check_rest(name, mood, anchor, rest)
+        for action in painted[name.lower()]["activity"].values():
+            for filename in action["strips"]:
+                check_painted_strip(RES/"MoodMotion"/filename, 4)
+        for filename in painted[name.lower()]["standard_strips"]:
+            with Image.open(RES/filename) as strip:
+                count = strip.width // 384
+            check_painted_strip(RES/filename, count)
+    print("Verified seven approved identities and all 63 registered mood portraits.")
 
 
 if __name__ == "__main__":

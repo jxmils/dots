@@ -101,6 +101,32 @@ private final class TestCircleKeys: CircleKeys {
     print("Mutual iCloud invitation behavior passed with three simulated accounts")
 }
 
+// Read the independently packed strip directly. This catches a runner that returns
+// the right number of images but decodes a different action or a retired pose.
+private func verifyPaintedSwipe(_ frames: [UIImage], kind: CompanionKind, mood: Mood, action: DotlingAnimation) {
+    let activity = [.sick, .studious, .workingOut].contains(mood)
+    let path = activity ? "MoodMotion/\(kind.rawValue)-\(mood.rawValue)-\(action.rawValue).webp" : action.asset(for: kind) + ".png"
+    precondition(MotionArtwork.paths(action, kind: kind, mood: mood) == [path])
+    guard let url = MotionArtwork.url(path), let strip = UIImage(contentsOfFile: url.path)?.cgImage else {
+        preconditionFailure("Missing swipe strip " + path)
+    }
+    func pixels(_ image: CGImage) -> Data {
+        var bytes = Data(count: 384 * 416 * 4)
+        bytes.withUnsafeMutableBytes { buffer in
+            let context = CGContext(data: buffer.baseAddress, width: 384, height: 416, bitsPerComponent: 8,
+                                    bytesPerRow: 384 * 4, space: CGColorSpaceCreateDeviceRGB(),
+                                    bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!
+            context.draw(image, in: CGRect(x: 0, y: 0, width: 384, height: 416))
+        }
+        return bytes
+    }
+    for (index, frame) in frames.enumerated() {
+        let tile = activity ? action.illustratedPoseOrder[index] : index
+        let expected = strip.cropping(to: CGRect(x: tile * 384, y: 0, width: 384, height: 416))!
+        precondition(pixels(frame.cgImage!) == pixels(expected), "Wrong gesture frame for " + path)
+    }
+}
+
 @main struct Checks {
     @MainActor static func main() async throws {
         let now = Date(timeIntervalSince1970: 1_792_540_000)
@@ -532,6 +558,9 @@ private final class TestCircleKeys: CircleKeys {
                         precondition(frames.count == action.durations.count,
                                      "Missing illustrated frames for \(kind)/\(mood)/\(action)")
                         precondition(frames.allSatisfy { $0.size == CGSize(width: 384, height: 416) })
+                        if (kind.hasMoodPoses || kind == .storm) && (action == .moveLeft || action == .moveRight) {
+                            verifyPaintedSwipe(frames, kind: kind, mood: mood, action: action)
+                        }
                         let painted = Set(frames.compactMap { $0.cgImage.map(ObjectIdentifier.init) })
                         precondition(painted.count >= (action == .lookAround ? 8 : 3),
                                      "Missing distinct poses for \(kind)/\(mood)/\(action)")
