@@ -489,7 +489,10 @@ private final class TestCircleKeys: CircleKeys {
                              "Resting moods must not grow beyond Happy: \(kind)/\(mood)")
                 precondition(min(abs(bounds.width - target.width), abs(bounds.height - target.height)) <= 2,
                              "Resting moods must fit Happy without arbitrary shrinking: \(kind)/\(mood): \(bounds) vs \(target)")
-                precondition(abs(bounds.midX - target.midX) <= 2, "Mood changes must not shift sideways")
+                // Folding the forepaws inward can shift the outline's midpoint even though
+                // the face and baseline stay fixed. The identity check pins those pixels.
+                let centerTolerance: CGFloat = kind.hasMoodPoses && mood == .studious ? 6 : 2
+                precondition(abs(bounds.midX - target.midX) <= centerTolerance, "Mood changes must not shift sideways")
                 if mood == .happy {
                     precondition(portrait.pngData() == anchor.pngData(), "Happy must remain pixel-identical to its approved anchor")
                 }

@@ -128,8 +128,7 @@ enum CompanionArt {
         case .sick, .studious, .workingOut:
             func illustratedStrip(_ action: String) -> [UIImage] {
                 let name = "\(kind.rawValue)-\(mood.rawValue)-\(action)"
-                let url = directory?.appendingPathComponent("MoodMotion/\(name).webp")
-                    ?? Bundle.main.url(forResource: name, withExtension: "webp", subdirectory: "MoodMotion")
+                let url = MotionArtwork.url("MoodMotion/\(name).webp")
                 return stripFrames(url: url, columns: 4)
             }
             var poses = illustratedStrip(motion.rawValue)
@@ -160,17 +159,14 @@ enum CompanionArt {
         let name = "\(kind.rawValue)-\(mood.rawValue)-\(index)"
         let key = ((directory?.path ?? "bundle") + "/MoodPoses/" + name) as NSString
         if let cached = cache.object(forKey: key) { return cached }
-        let url = directory?.appendingPathComponent("MoodPoses/\(name).webp")
-            ?? Bundle.main.url(forResource: name, withExtension: "webp", subdirectory: "MoodPoses")
+        let url = MotionArtwork.url("MoodPoses/\(name).webp")
         guard let url, let image = UIImage(contentsOfFile: url.path) else { return nil }
         cache.setObject(image, forKey: key, cost: 384 * 416 * 4)
         return image
     }
 
     private static func stripFrames(asset: String, columns: Int) -> [UIImage] {
-        let url = directory?.appendingPathComponent(asset + ".png")
-            ?? Bundle.main.url(forResource: asset, withExtension: "png")
-            ?? Bundle.main.url(forResource: asset, withExtension: "png", subdirectory: "Resources")
+        let url = MotionArtwork.url(asset + ".png")
         return stripFrames(url: url, columns: columns)
     }
     private static func stripFrames(url: URL?, columns: Int) -> [UIImage] {
@@ -211,9 +207,7 @@ enum CompanionArt {
         guard (0..<(columns * rows)).contains(index) else { return nil }
         let key = (directory?.path ?? "bundle") + asset + "/\(columns)x\(rows)/\(index)"
         if let cached = cache.object(forKey: key as NSString) { return cached }
-        let url = directory?.appendingPathComponent(asset + ".png")
-            ?? Bundle.main.url(forResource: asset, withExtension: "png")
-            ?? Bundle.main.url(forResource: asset, withExtension: "png", subdirectory: "Resources")
+        let url = MotionArtwork.url(asset + ".png")
         guard let url, let data = try? Data(contentsOf: url), let source = UIImage(data: data)?.cgImage else { return nil }
         guard source.width % columns == 0, source.height % rows == 0 else { return nil }
         let width = source.width / columns, height = source.height / rows
@@ -240,9 +234,10 @@ struct CompanionView: View {
     var mood: Mood
     var kind: CompanionKind = .lavender
     var animate = false
+    var allowMotionDownload = false
     @ViewBuilder var body: some View {
         if animate {
-            DotlingAnimationView(kind: kind, mood: mood)
+            DotlingAnimationView(kind: kind, mood: mood, allowMotionDownload: allowMotionDownload)
                 .id(kind.rawValue + "/" + mood.rawValue)
         } else {
             Group {

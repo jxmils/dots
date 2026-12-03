@@ -63,8 +63,12 @@ enum CompanionKind: String, Codable, CaseIterable, Identifiable {
 
     var hasMoodPoses: Bool {
         switch self {
-        case .bao, .frond, .prickle, .wisp, .clover, .teddy, .miette: true
-        default: false
+        // Only the original collection uses independently painted action strips.
+        case .lavender, .blue, .pillow, .pebble, .sprout, .twinkle, .pudding, .bean,
+             .ember, .moss, .luna, .bubble, .snow, .sunny, .dusk, .petal, .nimbus, .toast,
+             .puff, .ripple, .onion, .cumulus, .bonsai, .droplet, .drizzle, .storm,
+             .bowling, .coffee, .coconut: false
+        default: true
         }
     }
     var id: String { rawValue }

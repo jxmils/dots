@@ -32,8 +32,8 @@ for name, folder in [("Dots", "Dots"), ("DotsWidget", "DotsWidget")]:
     manifest = plistlib.loads((ROOT / "Shared/PrivacyInfo.xcprivacy").read_bytes())
     assert {"NSPrivacyAccessedAPIType": "NSPrivacyAccessedAPICategorySystemBootTime",
             "NSPrivacyAccessedAPITypeReasons": ["35F9.1"]} in manifest["NSPrivacyAccessedAPITypes"]
-    expected_art = {str(p.relative_to(ROOT)) for p in (ROOT / "Resources").glob("*.png")}
-    assert expected_art <= resources, f"{name}: missing sprite resources: {expected_art - resources}"
+    assert not any(p.startswith("Resources/") for p in resources), f"{name}: duplicate artwork"
+    assert any(project[i].get("name") == "Stage Dotling artwork" for i in targets[name]["buildPhases"])
     assert not any(p.endswith(".usdz") or "Archive3D" in p or "Resources/Models/" in p
                    for p in sources | resources), f"{name}: includes a retired 3D prototype"
     for path in sources | resources:
@@ -42,7 +42,7 @@ for name, folder in [("Dots", "Dots"), ("DotsWidget", "DotsWidget")]:
 strip = ROOT / "Resources/CompanionDuskBlink.png"
 assert struct.unpack(">II", strip.read_bytes()[16:24]) == (3072, 512)
 assert strip.read_bytes() == (ROOT / "Art/Dusk/SpriteTrial/idle.png").read_bytes(), "Dusk export differs from retained source"
-print("App and widget use only 2D sources, bundle every sprite, and include Dusk's retained strip")
+print("App and widget use only 2D sources, stage shared artwork once, and include Dusk's retained strip")
 
 egg = json.loads((ROOT / "Art/EggHatch/v001/verification.json").read_text())
 kinds = {c['id'] for c in json.loads((ROOT / "Art/CollectionMotion/v001/catalog.json").read_text())}
@@ -94,6 +94,12 @@ season = ROOT / "Art/NewCompanions/December-2026"
 recipe = json.loads((season / "PoseSources/recipe.json").read_text())
 records = json.loads((season / "manifest.json").read_text())
 assert set(records) == {name.lower() for name in recipe["names"]} and not set(records) & kinds
+# Every kind added after the original 29 must have approved masters and checked poses.
+import re
+swift = (ROOT / "Shared/Companion.swift").read_text().split("enum CompanionKind:", 1)[1].split("var hasMoodPoses", 1)[0]
+catalog_names = {k.strip() for line in re.findall(r"^    case (.+)$", swift, re.M) for k in line.split(",")}
+assert catalog_names == kinds | set(records), "A shipping kind lacks a checked artwork collection"
+assert set(records) == {name.lower() for name in json.loads((season / "approved.json").read_text())}
 assert len(recipe["moods"]) == 9
 bundled = set()
 for name in recipe["names"]:
@@ -111,5 +117,5 @@ for name in recipe["names"]:
 assert bundled == {str(p.relative_to(ROOT / "Resources")) for p in (ROOT / "Resources/MoodPoses").glob("*.webp")}
 app_resources = {project[project[i]["fileRef"]]["path"] for phase in targets["Dots"]["buildPhases"]
                  if project[phase]["isa"] == "PBXResourcesBuildPhase" for i in project[phase]["files"]}
-assert "Resources/MoodPoses" in app_resources
+assert "Resources/MoodPoses" not in app_resources
 print(f"Verified nine illustrated moods, movement drawings and personalized hatches for {len(records)} additional Dotlings")

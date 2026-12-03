@@ -1,30 +1,37 @@
 {
   "Bao": {
     "portrait": "55a8f12ba259b1765e46b419ded57d1b8d379ed3ef869c04b7c80b9f083e1426",
-    "happyRGBA": "a7a2e9ca1729991abe39bc8ed9cb562dbda11b776a706601e45448126fe42737"
+    "happyRGBA": "a7a2e9ca1729991abe39bc8ed9cb562dbda11b776a706601e45448126fe42737",
+    "reading": "a15fcda246b2bc57463923c0ac52fe94073a7cec3565749a58ef6ef5f66ced8a"
   },
   "Frond": {
     "portrait": "e377d6e3929179eab754b806a1dd427cc69d9481d04ba566ab2efda296b5c3c2",
-    "happyRGBA": "dc76f8584fa923696634c4e9d8625bfafaa94bf1bbc3fd358e50d1adbe223886"
+    "happyRGBA": "dc76f8584fa923696634c4e9d8625bfafaa94bf1bbc3fd358e50d1adbe223886",
+    "reading": "2ab0b09407b3bc0ed4104107455a8c20ec14d4efb365a0d66d1a7f6416365f4a"
   },
   "Prickle": {
     "portrait": "bc5c737fc05801cb512d52c8b1bad6d20c2690927ec431c8692b331a2a7b3c6b",
-    "happyRGBA": "e6c31dd18142c918fb0cee164533691a910336bf12d519d7638425b08be2eef2"
+    "happyRGBA": "e6c31dd18142c918fb0cee164533691a910336bf12d519d7638425b08be2eef2",
+    "reading": "d6bc92a9f08adca30b731ff9aad572679bc090f1334bf0673ee5a4046f8a9c9d"
   },
   "Wisp": {
     "portrait": "8c40b89ea2a781a0f60e137a83aaa98013181e24eae6e4ce739f0a0197e62c94",
-    "happyRGBA": "0bb0e356a6eadabd1e41e683a86f6194be6a9c799f0b2ecedf0b2c6d602a1314"
+    "happyRGBA": "0bb0e356a6eadabd1e41e683a86f6194be6a9c799f0b2ecedf0b2c6d602a1314",
+    "reading": "9fdad1866576908fc3657b9158dbcb5243e6dacd675072cb5a895b74e191363c"
   },
   "Clover": {
-    "portrait": "30de9624d587feb69f374170514aa0f143a6a84a02b94868028788c84705d9b2",
-    "happyRGBA": "80cbfae5189e28d2e723a9bce6e47a759189b2432b027b960cf9b7ee72ae403c"
+    "portrait": "5e353ae3dbadb1e254cf0717184044f73bcc09a9ba5f818801d6569e5d137aff",
+    "happyRGBA": "a516d3b55ec586a3381c43f35a84060bab90b870202e5d92cf01c46945fc8917",
+    "reading": "1bba8ef0f7fcd9349388a6f2553d6355235ef3207ee452661f84a90f3fd4276b"
   },
   "Teddy": {
     "portrait": "9035d5b2976a504cd67ec4fc4c3c37503d4ca03fe98abe0d19a69bc8bf1eb232",
-    "happyRGBA": "ad4b438842de1cb494b2db7f04e509258bb04188d4ba8ab75b25a57fed268f4b"
+    "happyRGBA": "ad4b438842de1cb494b2db7f04e509258bb04188d4ba8ab75b25a57fed268f4b",
+    "reading": "3d1a8377dec8f7b153dd458976d48732d5bf29fb69e9d054c644319e361594de"
   },
   "Miette": {
     "portrait": "cf52b5bc429c8c1f9836c8b873432eaa4bd4498e14d774b3a42573a822e59494",
-    "happyRGBA": "9295ce57c9a21eb3872e3738f3817917c4256059c62db74b0276b7c850c95a4d"
+    "happyRGBA": "9295ce57c9a21eb3872e3738f3817917c4256059c62db74b0276b7c850c95a4d",
+    "reading": "db8bbd501e135bb88de9e76309fb6ed45004dbcf23a94fc918e9255ecf933bf3"
   }
 }

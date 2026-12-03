@@ -1,5 +1,8 @@
 # Dotlings
 
+New Dotlings use the [approved portrait and movement workflow](docs/sprites.md#default-for-new-dotlings).
+
+
 A small companion for your feelings, and a quiet way to keep your friends close.
 
 Native iPhone app, iOS 18 and later. Hatch one of 29 original squishy companions for free, give it a name,

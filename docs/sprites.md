@@ -5,7 +5,13 @@ Home, friend details, profile, collection, hatching and widgets share `Companion
 There is no live 3D character view or model resource in either target. App identifiers, saved names,
 owned pets, mood choices, sharing, widgets, streak rewards and lifetime restores keep their existing format.
 
-## Creating artwork
+## Default for new Dotlings
+
+Build each new pet from its approved, transparent front portrait using the [portrait builder and checks](../Art/NewCompanions/December-2026/README.md). Register the face once. Derive expressions, blinks, gestures and the hatch from that same portrait. When a prop needs a different grip, keep a reviewed master of the hands and prop together. For Studious both paws overlap the book covers, the lenses show the original eyes, and the hands travel with the book during motion. Clover’s resting paws are empty.
+
+Add the character to the portrait recipe, identity checks and approved fingerprints. Review the nine moods at phone size and compare the movement preview to the reference. CI checks the shipped sprite pixels and rejects a collection entry that lacks checked artwork.
+
+## Original collection production notes
 
 1. Start with the original identity reference. Generate one canonical, front-facing character.
 2. Attach that approved character to every later generation. Make one horizontal strip per action or
@@ -62,6 +68,10 @@ Hatching retains its illustrated warming, cracking and reveal sequence. No app-g
 reaction captions or floating icons are used.
 
 ## Checks and delivery
+
+The app and widget share one offline copy of the portraits and original idle anchors in the embedded widget. The app also includes blink frames, hatching and the activity idle strips. When a user views an owned pet, its other movements are fetched as needed over HTTPS from the public repository at the exact build commit. Downloads use the existing PNG and WebP files, with their hashes checked before caching. An unowned friend's detail uses local artwork. The on-disk movement cache evicts the least recently used files above 64 MB. If the network is unavailable the pet can still blink and play its local signature reaction.
+
+`Tools/package-art.py` runs in both Xcode targets. Release from a commit that is available on the public origin. CI compares the archived artwork to the source bytes and enforces a 300 MB limit for the app including the widget.
 
 Run `bash Tools/check.sh`. It checks the app/widget source and resource lists, type-checks both targets,
 exercises persistence, rewards, hatching and sprite playback, inspects all mood/touch and egg frames,

@@ -182,6 +182,8 @@ class Portrait:
                         2,
                         (70, 42, 34),
                     )
+        # Studious begins with the registered lower-body painting. The face and
+        # eyelids above the hands still come from the approved portrait.
         result = Image.fromarray(rgb).convert("RGBA")
         result.putalpha(self.alpha)
         return self.accessorize(result, mood)
@@ -216,7 +218,11 @@ class Portrait:
                 width=2 * scale,
             )
             image.alpha_composite(overlay.resize(image.size, Image.Resampling.LANCZOS))
-            composite_prop(image, book, 89, (x, min(327, y + 58)))
+            with Image.open(HERE / "Reading" / (self.name + ".png")) as reading:
+                original = np.asarray(self.anchor)
+                painted = np.asarray(reading.convert("RGBA"))
+                changed = np.any(painted != original, axis=2)
+                image.paste(reading, mask=Image.fromarray(np.uint8(changed) * 255))
         else:
             bx, by, bw = self.band
             composite_prop(
@@ -297,10 +303,10 @@ def turn(image, name, dx, dy):
     return Image.fromarray(remap, "RGBa").convert("RGBA")
 
 
-def move(image, index, name):
+def move(image, index, name, mood):
     if index in GAZE:
         image = turn(image, name, *GAZE[index])
-    if index in (3, 4) and name in ARM:
+    if index in (3, 4) and name in ARM and mood != "studious":
         x, y = ARM[name]
         yy, xx = np.indices((image.height, image.width), dtype=np.float32)
         local = np.exp(-(((xx - x) / 28) ** 2) - ((yy - y) / 33) ** 2)

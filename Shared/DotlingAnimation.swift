@@ -108,6 +108,7 @@ enum DotlingPose: Equatable {
 struct DotlingAnimationView: View {
     var kind: CompanionKind
     var mood: Mood
+    var allowMotionDownload = false
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.scenePhase) private var scenePhase
     @State private var signature = false
@@ -263,13 +264,17 @@ struct DotlingAnimationView: View {
         }
         let currentKind = kind, currentMood = mood
         loadingAction = Task {
+            if allowMotionDownload {
+                await MotionDownloader.shared.prepare(MotionArtwork.paths(next, kind: currentKind, mood: currentMood))
+            }
+            guard !Task.isCancelled, requestID == request else { return }
             // Decode a complete strip once off the main thread before starting its clock.
             let frames = await Task.detached(priority: .userInitiated) {
                 CompanionArt.motionFrames(next, kind: currentKind, mood: currentMood)
             }.value
             guard !Task.isCancelled, requestID == request else { return }
             loadingAction = nil
-            guard frames.count == next.durations.count else { return }
+            guard frames.count == next.durations.count else { playSignature(); return }
             actionImages = frames
             motion = next
             startedAt = ProcessInfo.processInfo.systemUptime

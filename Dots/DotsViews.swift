@@ -185,7 +185,8 @@ struct CompanionHome: View {
                         Circle().fill(RadialGradient(colors: [companion.mood.color.opacity(0.36), companion.mood.color.opacity(0.12)],
                             center: .center, startRadius: 20, endRadius: 88)).frame(width: 176, height: 176)
                         Ellipse().fill(DotsStyle.plum.opacity(0.06)).frame(width: 112, height: 12).offset(y: 85).blur(radius: 10)
-                        CompanionView(mood: companion.mood, kind: companion.kind, animate: true)
+                        CompanionView(mood: companion.mood, kind: companion.kind, animate: true,
+                              allowMotionDownload: model.availableCollection.owned.contains(companion.kind))
                             .frame(width: 218, height: 218)
                     }
                     Text(companion.petName).font(DotsStyle.round(26, weight: .bold)).padding(.top, 3)
@@ -517,7 +518,8 @@ struct FriendDetail: View {
         let friend = currentFriend
         NavigationStack {
             VStack(spacing: 18) {
-                CompanionView(mood: friend.mood, kind: friend.kind, animate: true).frame(width: 240, height: 240)
+                CompanionView(mood: friend.mood, kind: friend.kind, animate: true,
+                              allowMotionDownload: model.availableCollection.owned.contains(friend.kind)).frame(width: 240, height: 240)
                 Text(friend.ownerName).font(DotsStyle.round(30, weight: .bold))
                 MoodBadge(mood: friend.mood)
                 if let message = friend.message {

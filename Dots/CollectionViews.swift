@@ -364,7 +364,8 @@ struct CollectionView: View {
         }
         .sheet(item: $selected) { kind in
             VStack(spacing: 20) {
-                CompanionView(mood: .happy, kind: kind, animate: true).frame(width: 250, height: 250)
+                CompanionView(mood: .happy, kind: kind, animate: true,
+                              allowMotionDownload: model.availableCollection.owned.contains(kind)).frame(width: 250, height: 250)
                 Text(model.state.collection.names[kind.rawValue] ?? kind.defaultName).font(DotsStyle.round(30, weight: .bold))
                 Text(kind.title).font(DotsStyle.round(13)).foregroundStyle(DotsStyle.muted)
                 Button { model.activate(kind); selected = nil } label: {

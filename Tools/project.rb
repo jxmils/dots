@@ -11,10 +11,6 @@ shared = Dir[File.join(root, 'Shared/*.swift')].sort.map { |path| project.main_g
   files = Dir[File.join(root, folder, '*.swift')].sort.map { |path| project.main_group.new_file(path.delete_prefix(root + '/')) }
   target.add_file_references(shared + files)
   target.resources_build_phase.add_file_reference(project.main_group.new_file("Shared/PrivacyInfo.xcprivacy"))
-  Dir[File.join(root, 'Resources', '*.png')].sort.each do |path|
-    resource = project.main_group.new_file(path.delete_prefix(root + '/'))
-    target.resources_build_phase.add_file_reference(resource)
-  end
   target.build_configurations.each do |configuration|
     s = configuration.build_settings
     s['SWIFT_VERSION'] = '5.0'
@@ -42,11 +38,8 @@ project.files.select { |file| file.path&.end_with?('Foundation.framework') }.eac
 end
 app.resources_build_phase.add_file_reference(project.main_group.new_file('Dots/Assets.xcassets'))
 app.resources_build_phase.add_file_reference(project.main_group.new_file('Brand/Fonts/Nunito-ExtraBold.ttf'))
-%w[MoodMotion MoodPoses].each do |folder|
-  reference = project.main_group.new_file("Resources/#{folder}")
-  reference.last_known_file_type = 'folder'
-  app.resources_build_phase.add_file_reference(reference)
-end
+require_relative 'art-phase'
+[app, widget].each { |t| configure_dotling_art(t) }
 app.add_dependency(widget)
 embed = app.new_copy_files_build_phase('Embed App Extensions')
 embed.dst_subfolder_spec = '13'

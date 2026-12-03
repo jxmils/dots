@@ -122,7 +122,7 @@ def build(name):
     for index, mood in enumerate(MOODS):
         rest = portrait.expression(mood, 0)
         # The entire original alpha must survive. Accessories may cover or extend it.
-        if np.any(np.asarray(rest.getchannel("A")) < np.asarray(anchor.getchannel("A"))):
+        if mood != "studious" and np.any(np.asarray(rest.getchannel("A")) < np.asarray(anchor.getchannel("A"))):
             raise ValueError(f"{name}/{mood}: lost approved silhouette")
         put(static, index, rest)
         partial = portrait.expression(mood, 1)
@@ -133,7 +133,7 @@ def build(name):
             for i, im in enumerate([rest, partial, closed, closed, partial, rest]):
                 put(touch, i, im)
         for slot in range(1, 20):
-            pose = partial if slot == 1 else closed if slot == 2 else move(rest, slot, name)
+            pose = partial if slot == 1 else closed if slot == 2 else move(rest, slot, name, mood)
             path = DEST / f"{name.lower()}-{mood}-{slot}.webp"
             pose.save(path, "WEBP", quality=94, method=4)
             files[str(path.relative_to(RES))] = digest(path)
@@ -145,6 +145,7 @@ def build(name):
     files[path.name] = digest(path)
     return {
         "reference": digest(HERE / f"{name}.png"),
+        "reading": digest(HERE / "Reading" / f"{name}.png"),
         "accessories": digest(HERE / "Accessories.png"),
         "shell": digest(HERE / "OpenShell.png"),
         "files": files,

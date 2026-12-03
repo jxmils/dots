@@ -78,8 +78,12 @@ def eye_boxes(name):
 
 def check_rest(name, mood, anchor, rest):
     where = f"{name}/{mood}"
+    body = anchor
+    if mood == "studious":
+        with Image.open(SEASON / "Reading" / (name + ".png")) as master:
+            body = master.convert("RGBA")
     check(
-        silhouette(anchor, rest) > 0.98,
+        silhouette(body, rest) > 0.98,
         where,
         "body outline differs from the approved happy portrait",
     )
@@ -96,15 +100,13 @@ def check_rest(name, mood, anchor, rest):
     protected = Image.new("L", rest.size, 255)
     draw = ImageDraw.Draw(protected)
     draw.rectangle((left - 34, y - 52, right + 34, y + 47), fill=0)
-    if mood == "studious":
-        draw.rectangle((137, y + 6, 247, min(371, y + 118)), fill=0)
     if mood == "sick":
         draw.rectangle((182, y, 261, y + 66), fill=0)
     if mood == "workingOut":
         draw.rectangle((54, y - 99, 330, y - 10), fill=0)
         draw.rectangle((25, y + 4, 155, 357), fill=0)
         draw.rectangle((224, y + 4, 369, 357), fill=0)
-    diff = ImageChops.difference(anchor.convert("RGB"), rest.convert("RGB"))
+    diff = ImageChops.difference(body.convert("RGB"), rest.convert("RGB"))
     check(
         not ImageChops.multiply(diff, protected.convert("RGB")).getbbox(),
         where,
@@ -196,6 +198,8 @@ def check_regressions(anchor):
         must_reject(check_rest, "Bao", "overwhelmed", anchor, old.convert("RGBA"))
     with Image.open(fixtures / "bao-happy-stride-1.0.4.webp") as old:
         must_reject(check_pose, "Bao", "happy", 6, anchor, old.convert("RGBA"))
+    with Image.open(fixtures / "bao-floating-book.png") as old:
+        must_reject(check_rest, "Bao", "studious", anchor, old.convert("RGBA"))
     changed = anchor.copy()
     ImageDraw.Draw(changed).ellipse(eye_boxes("Bao")[0], fill="white")
     must_reject(check_rest, "Bao", "overwhelmed", anchor, changed)
@@ -210,6 +214,7 @@ def main():
             name,
             "approved source changed",
         )
+        check(hashlib.sha256((SEASON / "Reading" / (name + ".png")).read_bytes()).hexdigest() == lock["reading"], name, "approved reading grip changed")
         atlas = Image.open(RES / f"Companion{name}Atlas.png").convert("RGBA")
         anchor = cell(atlas, 0)
         check(
