@@ -99,8 +99,8 @@ struct MoodWidgetView: View {
                 FriendWidgetView(friend: entry.friend, circular: true)
             case .accessoryInline:
                 FriendWidgetView(friend: entry.friend, inline: true)
-            case .systemSmall:
-                HomeFriendWidgetView(friend: entry.friend)
+            case .systemSmall, .systemMedium:
+                HomeFriendWidgetView(friend: entry.friend, wide: family == .systemMedium)
             default:
                 FriendWidgetView(friend: entry.friend)
             }
@@ -123,6 +123,7 @@ struct DotsWidget: Widget {
         AppIntentConfiguration(kind: kind, intent: FriendMoodIntent.self, provider: MoodProvider()) { MoodWidgetView(entry: $0) }
             .configurationDisplayName("A little closer")
             .description("See a friend’s mood and their latest message.")
-            .supportedFamilies([.accessoryCircular, .accessoryRectangular, .accessoryInline, .systemSmall])
+            .supportedFamilies([.accessoryCircular, .accessoryRectangular, .accessoryInline, .systemSmall, .systemMedium])
+            .contentMarginsDisabled()
     }
 }

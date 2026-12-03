@@ -81,6 +81,19 @@ enum CompanionArt {
         return result
     }
 
+    // Keep a few edge pixels of soft fur while removing the animation canvas gutters.
+    static func widgetPortrait(_ friend: Companion) -> UIImage? {
+        let key = ((directory?.path ?? "bundle") + "/widget/" + friend.kind.rawValue + "/" + friend.mood.rawValue) as NSString
+        if let cached = cache.object(forKey: key) { return cached }
+        guard let image = displayImage(friend.mood, kind: friend.kind), let cg = image.cgImage,
+              let bounds = opaqueBounds(image) else { return nil }
+        let rect = bounds.insetBy(dx: -4, dy: -4).intersection(CGRect(x: 0, y: 0, width: cg.width, height: cg.height))
+        guard let crop = cg.cropping(to: rect) else { return image }
+        let portrait = UIImage(cgImage: crop)
+        cache.setObject(portrait, forKey: key, cost: crop.width * crop.height * 4)
+        return portrait
+    }
+
     static func opaqueBounds(_ image: UIImage) -> CGRect? {
         guard let cg = image.cgImage else { return nil }
         let width = cg.width, height = cg.height
@@ -284,42 +297,61 @@ struct MoodBadge: View {
 
 struct HomeFriendWidgetView: View {
     let friend: Companion?
+    var wide = false
+
+    @ViewBuilder private func pet(_ friend: Companion) -> some View {
+        if let portrait = CompanionArt.widgetPortrait(friend) {
+            Image(uiImage: portrait).resizable().scaledToFit().accessibilityHidden(true)
+        } else {
+            CompanionView(mood: friend.mood, kind: friend.kind)
+        }
+    }
+
     var body: some View {
         Group {
-            if let friend, let message = friend.message {
-                VStack(alignment: .leading, spacing: 6) {
-                    HStack(spacing: 7) {
-                        CompanionView(mood: friend.mood, kind: friend.kind).frame(width: 35, height: 35)
-                        VStack(alignment: .leading, spacing: 1) {
-                            Text(friend.ownerName).font(DotsStyle.round(15, weight: .bold)).lineLimit(1)
-                            Text(friend.mood.title).font(.caption).foregroundStyle(DotsStyle.muted).lineLimit(1)
+            if let friend {
+                let message = friend.widgetMessage(.home)
+                if wide {
+                    GeometryReader { geometry in
+                        HStack(spacing: 8) {
+                            pet(friend).frame(width: geometry.size.width * 0.54)
+                                .frame(maxHeight: .infinity)
+                            VStack(alignment: .leading, spacing: 4) {
+                                Text(verbatim: friend.ownerName).font(DotsStyle.round(16, weight: .bold)).lineLimit(1)
+                                Text(friend.mood.title).font(.caption).foregroundStyle(DotsStyle.muted)
+                                if let message {
+                                    Text(verbatim: message).font(DotsStyle.round(15, weight: .semibold))
+                                        .lineLimit(3).minimumScaleFactor(0.85).padding(.top, 3)
+                                }
+                            }.frame(maxWidth: .infinity, alignment: .leading)
                         }
                     }
-                    Spacer(minLength: 0)
-                    ViewThatFits(in: .vertical) {
-                        Text(verbatim: message).font(.system(.body, design: .rounded, weight: .semibold))
-                            .fixedSize(horizontal: false, vertical: true)
-                        Text(verbatim: message).font(.system(.subheadline, design: .rounded, weight: .semibold))
-                            .fixedSize(horizontal: false, vertical: true)
-                        Text(verbatim: message).font(.footnote.weight(.semibold))
-                    }.frame(maxWidth: .infinity, alignment: .leading)
+                } else {
+                    VStack(spacing: 3) {
+                        HStack(spacing: 4) {
+                            Text(verbatim: friend.ownerName).font(DotsStyle.round(12, weight: .bold))
+                            Spacer(minLength: 0)
+                            Text(friend.mood.title).font(DotsStyle.round(10, weight: .semibold))
+                                .foregroundStyle(DotsStyle.muted).layoutPriority(1)
+                        }.lineLimit(1)
+                        pet(friend).frame(maxWidth: .infinity, maxHeight: .infinity)
+                        if let message {
+                            Text(verbatim: message).font(DotsStyle.round(12, weight: .semibold))
+                                .lineLimit(2).minimumScaleFactor(0.85).multilineTextAlignment(.center)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                    }
                 }
             } else {
-                VStack(alignment: .leading, spacing: 5) {
-                    HStack {
-                        Text(friend?.ownerName ?? "Your little circle").font(DotsStyle.round(15, weight: .bold)).lineLimit(1)
-                        Spacer(); Image(systemName: "heart.fill").font(.system(size: 10)).foregroundStyle(DotsStyle.plum)
-                    }
-                    if let friend {
-                        CompanionView(mood: friend.mood, kind: friend.kind).frame(maxWidth: .infinity, maxHeight: .infinity)
-                        HStack { Text(friend.mood.title); Spacer(); Text(friend.updatedAt, style: .relative) }.font(.system(size: 10)).lineLimit(1)
-                    } else {
-                        Spacer(); Text("A small hello goes a long way.").font(DotsStyle.round(14)); Spacer()
-                        Text("Add a friend in Dotlings").font(.caption2)
-                    }
-                }
+                VStack(spacing: 8) {
+                    Image(systemName: "person.2")
+                    Text("Add a friend in Dotlings").font(DotsStyle.round(14, weight: .semibold))
+                }.frame(maxWidth: .infinity, maxHeight: .infinity)
             }
-        }.foregroundStyle(DotsStyle.ink)
+        }
+        .padding(.horizontal, wide ? 14 : 11).padding(.vertical, 9)
+        .foregroundStyle(DotsStyle.ink)
+        .accessibilityElement(children: .combine)
     }
 }
 
@@ -329,7 +361,7 @@ struct FriendWidgetView: View {
     var inline = false
     var body: some View {
         if inline {
-            Label(friend.map { "\($0.ownerName) · \($0.message ?? $0.mood.title)" } ?? "Open Dotlings to add a friend", systemImage: friend?.mood.symbol ?? "heart")
+            Label(friend.map { "\(String($0.ownerName.prefix(10))) · \($0.widgetMessage(.inline) ?? $0.mood.title)" } ?? "Open Dotlings to add a friend", systemImage: friend?.mood.symbol ?? "heart")
                 .font(.system(size: 12, weight: .medium, design: .rounded)).lineLimit(1)
         } else if circular {
             VStack(spacing: 1) {
@@ -342,7 +374,7 @@ struct FriendWidgetView: View {
                 } else { Image(systemName: "person.2").font(.system(size: 20, weight: .medium)) }
                 Text(friend?.ownerName ?? "Dotlings").font(.system(size: 10, weight: .semibold)).lineLimit(1)
             }.accessibilityLabel(friend.map { "\($0.ownerName) is \($0.mood.statusPhrase). \($0.message ?? "")" } ?? "No friend selected")
-        } else if let friend, let message = friend.message {
+        } else if let friend, let message = friend.widgetMessage(.lock) {
             HStack(spacing: 6) {
                 VStack(spacing: 0) {
                     CompanionView(mood: friend.mood, kind: friend.kind)
@@ -355,7 +387,7 @@ struct FriendWidgetView: View {
                     ViewThatFits(in: .vertical) {
                         Text(verbatim: message).font(.system(size: 14, weight: .medium, design: .rounded))
                             .fixedSize(horizontal: false, vertical: true)
-                        Text(verbatim: message).font(.system(size: 12, weight: .medium, design: .rounded)).lineLimit(3)
+                        Text(verbatim: message).font(.system(size: 12, weight: .medium, design: .rounded)).lineLimit(2).minimumScaleFactor(0.85)
                     }
                 }.frame(maxWidth: .infinity, alignment: .leading)
             }.accessibilityElement(children: .combine)

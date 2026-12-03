@@ -28,7 +28,7 @@ import CoreText
                 HStack(alignment: .top, spacing: 18) {
                     VStack(alignment: .leading, spacing: 9) {
                         Text("Home Screen").font(DotsStyle.round(15, weight: .bold))
-                        HomeFriendWidgetView(friend: friend).padding(14).frame(width: 155, height: 155)
+                        HomeFriendWidgetView(friend: friend).frame(width: 155, height: 155)
                             .background(DotsStyle.paper, in: RoundedRectangle(cornerRadius: 22))
                     }
                     VStack(alignment: .leading, spacing: 9) {
@@ -40,6 +40,8 @@ import CoreText
                             .background(DotsStyle.plum.gradient, in: RoundedRectangle(cornerRadius: 22))
                     }
                 }
+                HomeFriendWidgetView(friend: friend, wide: true).frame(width: 347, height: 155)
+                    .background(DotsStyle.paper, in: RoundedRectangle(cornerRadius: 22))
             }.foregroundStyle(DotsStyle.ink).padding(20).frame(width: 395)
                 .background(Color(red: 0.92, green: 0.90, blue: 0.94))
             try save(preview, to: out.appendingPathComponent("circle-message.png"), scale: 2)

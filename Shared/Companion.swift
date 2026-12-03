@@ -108,6 +108,33 @@ struct Companion: Codable, Identifiable, Equatable {
     var recordName: String?
     var message: String?
 
+    enum WidgetMessageSpace {
+        case home, lock, inline
+
+        var limits: (words: Int, characters: Int) {
+            switch self {
+            case .home: (5, 28)
+            case .lock: (4, 22)
+            case .inline: (2, 12)
+            }
+        }
+    }
+
+    func widgetMessage(_ space: WidgetMessageSpace) -> String? {
+        guard let text = Self.cleanMessage(message) else { return nil }
+        let limits = space.limits
+        let words = text.split(separator: " ")
+        if words.count <= limits.words && text.count <= limits.characters { return text }
+        var preview = ""
+        for word in words.prefix(limits.words) {
+            let candidate = preview.isEmpty ? String(word) : preview + " " + word
+            if candidate.count >= limits.characters { break }
+            preview = candidate
+        }
+        if preview.isEmpty { preview = String(words[0].prefix(limits.characters - 1)) }
+        return preview + "…"
+    }
+
     static let messageLimit = 40
 
     static func cleanMessage(_ text: String?) -> String? {

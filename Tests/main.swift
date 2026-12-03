@@ -70,6 +70,15 @@ private final class TestCircleKeys: CircleKeys {
     let cleared = try await bob.friends()
     precondition(cleared[0].message == nil && cleared[0].mood == .studious)
     precondition(Companion.cleanMessage("  Tea\nafter work? ") == "Tea after work?")
+    var widgetFriend = a
+    widgetFriend.message = "Meet me by the old oak tree"
+    precondition(widgetFriend.widgetMessage(.home) == "Meet me by the old…")
+    precondition(widgetFriend.widgetMessage(.lock) == "Meet me by the…")
+    precondition(widgetFriend.widgetMessage(.inline) == "Meet me…")
+    widgetFriend.message = String(repeating: "🧑🏽‍🍳", count: 40)
+    precondition(widgetFriend.widgetMessage(.lock)?.count == 22)
+    widgetFriend.message = "  See  you! "
+    precondition(widgetFriend.widgetMessage(.home) == "See you!")
     precondition(Companion.cleanMessage(" \t") == nil)
     precondition(Companion.cleanMessage(String(repeating: "🧑🏽‍🍳", count: 45))?.count == Companion.messageLimit)
     let alicePasses = try await alice.sent()
