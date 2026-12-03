@@ -7,9 +7,11 @@ owned pets, mood choices, sharing, widgets, streak rewards and lifetime restores
 
 ## Default for new Dotlings
 
-Build each new pet from its approved, transparent front portrait using the [portrait builder and checks](../Art/NewCompanions/December-2026/README.md). Register the face once. Derive expressions, blinks, gestures and the hatch from that same portrait. When a prop needs a different grip, keep a reviewed master of the hands and prop together. For Studious both paws overlap the book covers, the lenses show the original eyes, and the hands travel with the book during motion. Clover’s resting paws are empty.
+Use the original illustrated workflow. Start from an approved transparent portrait for the new pet. Feed that actual portrait into every generation to preserve the pet's identity. Also attach an approved shipping reference for the same mood or action. Reuse the original prompts, pose order, registration and packing rather than creating a parallel style. The [art acceptance contract](../Art/NewCompanions/STYLE-CONTRACT.md) defines the visual and playback checks.
 
-Add the character to the portrait recipe, identity checks and approved fingerprints. Review the nine moods at phone size and compare the movement preview to the reference. CI checks the shipped sprite pixels and rejects a collection entry that lacks checked artwork.
+Use [CollectionMotion](../Art/CollectionMotion/v001/README.md) for the standard action strips and [MoodPortraits](../Art/MoodPortraits/v001/README.md) with [MoodMotion](../Art/MoodMotion/v001/README.md) for illustrated activity moods. Follow the original action-specific poses, including independently drawn left and right turns. A fixed Happy portrait is the identity reference, not a source to tilt or slide in place of separate paintings. For Working Out, use Zippy's shipped band and dumbbell treatment. For Studious, keep both paws visibly on the book as it moves. Preserve each pet's silhouette and existing asymmetries.
+
+Prove one pet in the app before scaling up a collection. Check that the app reads the intended files, compare both swipes and return to rest at phone size, and retain the exact prompts and source renders. Run the native artwork and packaging checks before release. Those checks supplement visual approval; they cannot replace it.
 
 ## Original collection production notes
 
@@ -39,7 +41,7 @@ The older Dusk trial is preserved for provenance. Widgets display still images.
 
 Sick, Studious and Working Out occupy the third row of each character’s mood atlas. Sick holds a thermometer at the mouth. Studious wears reading glasses and holds an open book. Working Out wears a headband and holds a pair of small dumbbells. All three use the same resting scale, gestures and timing as the other moods. Their movements are painted with the matching props throughout. Exact prompts and export settings are in `Art/MoodPortraits/v001/`.
 
-The seven December companions use the [approved-portrait workflow](../Art/NewCompanions/December-2026/README.md). Each mood, gesture and hatch starts with the same character. The build checks the decoded eye pixels and silhouette against the approved portrait before signing. The older 29 companions retain their original artwork.
+The seven December companions shipped with a separate [registered-portrait implementation](../Art/NewCompanions/December-2026/README.md). Its fixed-portrait transform checks apply to assets still on that path. That implementation is retained for existing assets during repair; it is not the authoring default for new Dotlings. The older 29 companions retain their original illustrated artwork.
 
 ## Interaction
 
