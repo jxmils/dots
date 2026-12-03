@@ -380,7 +380,7 @@ struct FriendWidgetView: View {
                     CompanionView(mood: friend.mood, kind: friend.kind)
                         .frame(width: 41, height: 37).accessibilityHidden(true)
                     Text(friend.mood.title).font(.system(size: 10, weight: .semibold, design: .rounded))
-                        .lineLimit(2).multilineTextAlignment(.center)
+                        .lineLimit(1).minimumScaleFactor(0.65).allowsTightening(true)
                 }.frame(width: 49)
                 VStack(alignment: .leading, spacing: 1) {
                     Text(friend.ownerName).font(.caption2.weight(.bold)).lineLimit(1)
